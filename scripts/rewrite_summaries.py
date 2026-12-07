@@ -47,6 +47,8 @@ except Exception:
 
 DRY = os.environ.get("DRY", "").strip().lower() in ("1", "true", "yes", "on")
 LIMIT = int(os.environ.get("LIMIT", "0") or 0)
+# IDS=rec1,rec2 -> preview just these stories (theme-page cards included). Only with DRY=1.
+IDS = [i.strip() for i in os.environ.get("IDS", "").split(",") if i.strip()]
 MIN_BODY = 200          # below this the fetch is too thin to rewrite from — keep old copy
 COPY_SLEEP = 5          # qwen TPM pacing (8K/min at ~650 tok/call)
 HDRS = {"Authorization": f"Bearer {H.AIRTABLE_TOKEN}"}
@@ -95,9 +97,14 @@ def patch(batch):
 
 
 def main():
+    if IDS and not DRY:
+        sys.exit("IDS only works with DRY=1 (preview, no writes).")
     keep_as_is = theme_page_ids()
-    rows = [r for r in published_rows() if r["id"] not in keep_as_is
-            and r.get("fields", {}).get("Theme") != "Even the experts are worried"]
+    if IDS:
+        rows = [r for r in published_rows() if r["id"] in IDS]
+    else:
+        rows = [r for r in published_rows() if r["id"] not in keep_as_is
+                and r.get("fields", {}).get("Theme") != "Even the experts are worried"]
     if LIMIT and LIMIT < len(rows):
         import random
         rows = random.Random(1).sample(rows, LIMIT)
