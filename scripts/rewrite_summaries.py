@@ -133,8 +133,8 @@ def main():
             stats["skip_thin"] += 1
             print(f"  · SKIP ({note}) {short}")
             continue
-        if post.get("swapped_from"):
-            print(f"  ↪ {note}: {post['external_url']}")
+        if post.get("copy_from"):
+            print(f"  ↪ {note}: {post['copy_from']}")
         new_title, new, same_event, _tok, copy_hold = H.write_copy(post, body)
         time.sleep(COPY_SLEEP)
         if not new:
@@ -157,8 +157,6 @@ def main():
         fx = {"Title": new_title[:250], "Summary": new}
         if copy_hold:
             fx.update({"Hold reason": copy_hold, "Status": "Candidate"})
-        if post.get("swapped_from"):
-            fx["Source URL"] = post["external_url"]
         if not f.get("Source headline"):
             fx["Source headline"] = headline[:250]
         updates.append({"id": r["id"], "fields": fx})

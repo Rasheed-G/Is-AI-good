@@ -1315,9 +1315,9 @@ def copy_body(post):
     body is "" when there is nothing good enough to write from: the card is then held, not written.
       * YouTube: the video's full description from the API (the watch page only gives a cut-down one).
       * Other social clips and Reddit threads: their own text, as before.
-      * Articles: the post's text if it is already the article, else the page itself; if the page is blocked or
-        empty, the same event at an approved outlet we can read (the post's link is then swapped to it, the old
-        link kept in swapped_from). A site's bot check is never got around."""
+      * Articles: the post's text if it is already the article, else the page itself. If the page blocks automated
+        reading (readers can still open it), the card keeps its link and is written from the same event at an
+        approved outlet we can read (kept in copy_from). A site's bot check is never got around."""
     body = (post.get("selftext") or "").strip()
     url = article_url(post)
     if _YT_ANY.search(url):
@@ -1343,9 +1343,8 @@ def copy_body(post):
     except Exception:
         new_url, text = "", ""
     if new_url and len(text or "") >= COPY_MIN_BODY:
-        post["swapped_from"] = post.get("swapped_from") or url
-        post["external_url"] = new_url
-        return text, "article blocked, same event found at " + outlets.host(new_url)
+        post["copy_from"] = new_url
+        return text, "article blocked, written from the same event at " + outlets.host(new_url)
     return "", "article blocked or empty, no readable copy found"
 
 def write_copy(post, body=None):
@@ -1643,8 +1642,6 @@ def retry_held_summaries(deadline):
             later = "Title and summary differ" if not same else (copy_hold or None)
             fx = {"Title": title[:250], "Summary": summary, "Summary tries": tries,
                   "Hold reason": later, "Held since": datetime.date.today().isoformat() if later else None}
-            if post.get("swapped_from"):
-                fx["Source URL"] = post["external_url"]
         elif tries >= 2:
             fx = {"Status": "Archived", "Summary tries": tries}
         else:

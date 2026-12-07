@@ -93,6 +93,9 @@ def main():
             continue
         fields = H.build_fields(it["p"], it["t"], title, summary, same_event, copy_hold)
         fields["Editor notes"] = notes(it["q"])
+        if it["p"].get("copy_from"):
+            fields["Editor notes"] = (fields["Editor notes"] + " Copy written from " + it["p"]["copy_from"]
+                                      + " (the source page blocks automated reading).")[:900]
         dedup_sigs.append((H.norm_title(it["p"]["title"]), (summary or "").lower().strip()))
         kept.append({"fields": fields})
         kept_posts.append(it["p"])

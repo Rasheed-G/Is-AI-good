@@ -206,10 +206,10 @@ source headline stays stored.
 - **Suicide and self-harm:** follow safe reporting (say "died by suicide", never describe the method).
 - **Videos and social posts:** describe only what the caption or the video's own description tells us; never invent
   what the video shows.
-- **Never written from a feed snippet alone.** The card is written from the article itself. If the page can't be read
-  (blocked or empty), the same event is looked for at an approved outlet we can read, and the card links there. If
-  none is found, or a video's description is too thin, the card is **held, not written**. We never get around a
-  site's bot check.
+- **Never written from a feed snippet alone.** The card is written from the article itself. Some sites block
+  automated reading while readers can still open them: the card keeps its link and is written from a report of the
+  same event at an approved outlet we can read. If none is found, or a video's description is too thin, the card is
+  **held, not written**. We never get around a site's bot check.
 - **If the summary can't be written** (the AI fails or refuses, or the article can't be read), the card is **held,
   not published**, and retried in the next sweep. After 2 failed tries the story goes to the archive. Raw article
   text never goes on a card.
