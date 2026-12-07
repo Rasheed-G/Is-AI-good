@@ -1,15 +1,15 @@
 """Re-write the title and summary of PUBLISHED cards with the rulebook's card copy rules.
 
 Uses the same copy prompt as the live harvester (harvest_reddit.write_copy, built from rulebook.md
-section 7), so rewritten cards read like new ones: our own title, 2 or 3 sentences of at most 50
-words, facts only. Release 3 step 5 runs it on the stories that stay after the re-judge.
+section 7), so rewritten cards read like new ones: our own title, 2 or 3 sentences of at most about
+70 words, facts only. Release 3 step 5 runs it on the stories that stay after the re-judge.
 
 Process: re-fetch each story's real article body, ask for our own title + summary, PATCH Title and
 Summary. The source's own headline is kept in "Source headline" (filled from the old Title the
 first time).
 
 Safety:
-  * SKIPS a row (keeps its copy) when the article fetch is blocked or thin (< MIN_BODY chars).
+  * SKIPS a row (keeps its copy) when nothing readable is found (the same reader as the live copy step).
   * SKIPS when the copy can't be written (Groq error or a refusal) — never writes a fallback.
   * FLAGS, and doesn't write, a row whose source headline and summary are about different events
     (rulebook section 7: flagged, not patched).
@@ -47,6 +47,8 @@ except Exception:
 
 DRY = os.environ.get("DRY", "").strip().lower() in ("1", "true", "yes", "on")
 LIMIT = int(os.environ.get("LIMIT", "0") or 0)
+# IDS=rec1,rec2 -> preview just these stories (theme-page cards included). Only with DRY=1.
+IDS = [i.strip() for i in os.environ.get("IDS", "").split(",") if i.strip()]
 MIN_BODY = 200          # below this the fetch is too thin to rewrite from — keep old copy
 COPY_SLEEP = 5          # qwen TPM pacing (8K/min at ~650 tok/call)
 HDRS = {"Authorization": f"Bearer {H.AIRTABLE_TOKEN}"}
@@ -95,9 +97,14 @@ def patch(batch):
 
 
 def main():
+    if IDS and not DRY:
+        sys.exit("IDS only works with DRY=1 (preview, no writes).")
     keep_as_is = theme_page_ids()
-    rows = [r for r in published_rows() if r["id"] not in keep_as_is
-            and r.get("fields", {}).get("Theme") != "Even the experts are worried"]
+    if IDS:
+        rows = [r for r in published_rows() if r["id"] in IDS]
+    else:
+        rows = [r for r in published_rows() if r["id"] not in keep_as_is
+                and r.get("fields", {}).get("Theme") != "Even the experts are worried"]
     if LIMIT and LIMIT < len(rows):
         import random
         rows = random.Random(1).sample(rows, LIMIT)
@@ -116,16 +123,19 @@ def main():
         old = (f.get("Summary") or "").strip()
         src = (f.get("Source URL") or "").strip()
 
-        body, fstatus = fetch_body(src)
         short = f"[{r['id']}] {title[:48]!r}"
-        if len(body) < MIN_BODY:
-            stats["skip_thin"] += 1
-            print(f"  · SKIP (thin fetch {fstatus}, {len(body)}c) {short}")
-            continue
-
         post = {"title": headline, "subreddit": None, "external_url": src, "created": f.get("Date", ""),
                 "provenance": f.get("Source type", "") or "", "source_label": f.get("Source name", "") or ""}
-        new_title, new, same_event, _tok = H.write_copy(post, body)
+        # The same reader as the live copy step: the article, a video's full description, or the same event
+        # at a readable approved outlet when the page is blocked. Nothing readable: keep the old copy.
+        body, note = H.copy_body(post)
+        if len(body) < MIN_BODY:
+            stats["skip_thin"] += 1
+            print(f"  · SKIP ({note}) {short}")
+            continue
+        if post.get("copy_from"):
+            print(f"  ↪ {note}: {post['copy_from']}")
+        new_title, new, same_event, _tok, copy_hold = H.write_copy(post, body)
         time.sleep(COPY_SLEEP)
         if not new:
             stats["skip_copy"] += 1
@@ -134,14 +144,19 @@ def main():
         if not same_event:
             stats["flag_event"] += 1
             print(f"  ⚑ FLAG (headline and summary about different events, not written) {short}\n"
-                  f"      HEADLINE: {headline}\n      SUMMARY:  {new}")
+                  f"      OLD: {title}\n           {old}\n"
+                  f"      HEADLINE: {headline}\n      NEW: {new_title}\n           {new}")
             continue
 
+        if copy_hold:
+            print(f"  ⚑ HELD ({copy_hold}), would be held for the owner {short}")
         stats["rewritten"] += 1
         print(f"  ✎ {short}")
         print(f"      OLD: {title}\n           {old} ({len(old.split())}w)")
         print(f"      NEW: {new_title}\n           {new} ({len(new.split())}w)\n")
         fx = {"Title": new_title[:250], "Summary": new}
+        if copy_hold:
+            fx.update({"Hold reason": copy_hold, "Status": "Candidate"})
         if not f.get("Source headline"):
             fx["Source headline"] = headline[:250]
         updates.append({"id": r["id"], "fields": fx})

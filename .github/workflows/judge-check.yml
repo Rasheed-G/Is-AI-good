@@ -19,6 +19,9 @@ on:
       cards:
         description: "Cards to rewrite"
         default: "4"
+      ids:
+        description: "Only these stories (comma-separated record ids); skips the re-judge"
+        default: ""
 
 concurrency:
   group: judge-check
@@ -35,6 +38,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Re-judge a sample of live stories (print only)
+        if: github.event.inputs.ids == '' || github.event.inputs.ids == null
         env:
           AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
@@ -46,7 +50,9 @@ jobs:
         env:
           AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           DRY: "1"
           LIMIT: ${{ github.event.inputs.cards || '4' }}
+          IDS: ${{ github.event.inputs.ids || '' }}
           PYTHONUNBUFFERED: "1"
         run: python -u scripts/rewrite_summaries.py

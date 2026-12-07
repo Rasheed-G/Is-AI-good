@@ -1138,6 +1138,8 @@ META_MARKERS = (
     "boilerplate", "this item describes", "this does not", "lacks a specific",
     "no specific incident", "insufficient information", "unable to summarize",
     "impossible to write", "lacks specific", "lacks the necessary", "summary criteria",
+    "insufficient detail", "not enough detail", "not enough information", "held:", "held for",
+    "card is held", "cannot be written", "can't be written",
 )
 
 def looks_like_meta(text):
@@ -1230,12 +1232,15 @@ def _article_text(url, raw=None):
         body = " ".join(_strip_tags(p) for p in re.findall(r"(?is)<p\b[^>]*>(.*?)</p>", raw))
     return re.sub(r"\s+", " ", (desc + " " + body).strip())
 
+BLOCKED_SEARCHES = rulebook.setting_int("Blocked-page searches")   # per day, best stories first
 READ_WORKERS = 8           # pages opened at once before judging (no AI cost; bounded by the slowest page)
 
 def read_articles(posts, deadline):
     """Before the judge: open each item's article and give the judge the story itself, not the feed's
     snippet (about 150 characters for a Google Alert). Social clips and Reddit threads keep their own
-    text. A page that is blocked or empty keeps the snippet. The card copy then reuses the same text.
+    text. A page that is blocked or empty (and no feed text long enough) is looked for at an approved outlet we
+    can read: found, the judge reads that report (the story keeps its own link); not found, the story is set
+    aside, never judged from a snippet (rulebook section 7). The card copy then reuses the same text.
     The page also settles two automatic checks (rulebook section 3) in code rather than by the judge:
     its own published date replaces the feed's, and a story older than the age limit or on a page
     that declares a language other than English is dropped. Returns the posts that go on to the judge."""
@@ -1260,9 +1265,33 @@ def read_articles(posts, deadline):
             drop.add(id(p))
         elif published and published < oldest:
             drop.add(id(p))
-    print(f"  Read the article for {read} of {len(todo)} items before judging "
-          f"({len(todo) - read} blocked or empty: the judge reads their feed text); "
+    pipeline_data.note_blocked_reads(
+        [(outlets.host(article_url(p)), len(text) >= COPY_MIN_BODY) for p, (text, _d, _l) in zip(todo, pages)])
+    print(f"  Read the article for {read} of {len(todo)} items before judging; "
           f"{redated} dates corrected from the page; {len(drop)} dropped as not in English or too old")
+    # Blocked or empty pages: look for a readable report of the same event before judging, or set the story aside.
+    unreadable = judge_order([p for p in todo if id(p) not in drop
+                              and len((p.get("selftext") or "").strip()) < COPY_MIN_BODY])
+    found, searched, aside = 0, 0, []
+    for p in unreadable:
+        text = ""
+        if searched < BLOCKED_SEARCHES and time.time() < deadline:
+            searched += 1
+            try:
+                url, text, _tok = better_source.find({"p": p}, _triage_chat, _google_text, _google_post, _read_page)
+            except Exception:
+                url, text = "", ""
+            time.sleep(1)
+        if len(text or "") >= COPY_MIN_BODY:
+            p["selftext"], p["copy_from"] = text, url
+            found += 1
+        else:
+            drop.add(id(p))
+            aside.append(p)
+    pipeline_data.save_set_aside(aside)
+    if unreadable:
+        print(f"  Blocked or empty pages: {len(unreadable)}; {searched} looked for at a readable outlet, {found} found "
+              f"(judged from that report, link kept); {len(aside)} set aside, not judged (saved to set-aside/)")
     return [p for p in posts if id(p) not in drop]
 
 def copy_prompt(post, body):
@@ -1274,48 +1303,101 @@ def copy_prompt(post, body):
             "of harm from AI. Follow these rules exactly:\n\n"
             f"{COPY_RULES}\n\n"
             'Return STRICT JSON only: {"title": "our own title", "summary": "the summary", '
-            '"same_event": true or false}. "same_event" is false when the source headline below is '
-            "about a different event from what the body (and so the summary) describes.\n"
+            '"same_event": true or false, "when_where_known": true or false}. "same_event" is false when the '
+            "source headline below is about a different event from what the body (and so the summary) "
+            'describes. "when_where_known" is false when the body gives neither when the harm happened '
+            "(at least the month and year) nor where (at least the country).\n"
             # The model doesn't know today's date: without the published date it invents one when it
             # turns "Wednesday" or "last week" into a date (seen in the first judge check).
             "Work out dates only from the published date below and what the body says; if a date "
-            "can't be worked out exactly, leave it out rather than guess.\n\n"
+            "can't be worked out exactly, leave it out rather than guess. If the body doesn't give enough to "
+            'write the card, return "title": "" and "summary": "" (never a note about the source).\n\n'
             f"{_origin_line(post)}\nPublished: {(post.get('created') or 'unknown')[:10]}\n"
             f"Source headline: {post['title']}\n"
             f"Body: {body[:JUDGE_READ] or '(no body text)'}")
 
 COPY_RULES = rulebook.plain(rulebook.section(7))
 
+YT_MIN_BODY = COPY_MIN_BODY   # a video's own description shorter than this is too thin to write a card from
+
+def youtube_description(url):
+    """A YouTube video's title and full description from the YouTube API ("" without a key or on any error).
+    The watch page itself only gives a cut-down description, too short to write a card from."""
+    m = _YT_ANY.search(url or "")
+    if not (m and YOUTUBE_KEY):
+        return ""
+    params = urllib.parse.urlencode({"key": YOUTUBE_KEY, "part": "snippet", "id": m.group(1)})
+    try:
+        items = http_json("https://www.googleapis.com/youtube/v3/videos?" + params,
+                          headers={"User-Agent": UA}).get("items") or []
+    except Exception:
+        return ""
+    sn = (items[0].get("snippet") or {}) if items else {}
+    return " ".join(x for x in ((sn.get("title") or "").strip(), (sn.get("description") or "").strip()) if x)
+
+def copy_body(post):
+    """The text a card is written from (rulebook section 7: never a feed snippet alone). Returns (body, note).
+    body is "" when there is nothing good enough to write from: the card is then held, not written.
+      * YouTube: the video's full description from the API (the watch page only gives a cut-down one).
+      * Other social clips and Reddit threads: their own text, as before.
+      * Articles: the post's text if it is already the article, else the page itself. If the page blocks automated
+        reading (readers can still open it), the card keeps its link and is written from the same event at an
+        approved outlet we can read (kept in copy_from). A site's bot check is never got around."""
+    body = (post.get("selftext") or "").strip()
+    url = article_url(post)
+    if _YT_ANY.search(url):
+        desc = youtube_description(url)
+        if len(desc) > len(body):
+            body = desc
+        return (body, "video") if len(body) >= YT_MIN_BODY else ("", "video description too thin")
+    if is_social_clip(url) or "reddit.com" in url.lower() or not url.lower().startswith("http"):
+        return body, "own text"
+    if len(body) >= COPY_MIN_BODY:
+        return body, "article"
+    full = _article_text(url)
+    if len(full) >= COPY_MIN_BODY:
+        return full, "article"
+    try:
+        # Look back to the story's own date (a fresh story: the usual window; an older card being rewritten: further).
+        try:
+            age = (datetime.date.today() - datetime.date.fromisoformat((post.get("created") or "")[:10])).days
+        except ValueError:
+            age = 0
+        new_url, text, _tok = better_source.find({"p": post}, _triage_chat, _google_text, _google_post, _read_page,
+                                                 window=max(better_source.WINDOW_DAYS, age + 7))
+    except Exception:
+        new_url, text = "", ""
+    if new_url and len(text or "") >= COPY_MIN_BODY:
+        post["copy_from"] = new_url
+        return text, "article blocked, written from the same event at " + outlets.host(new_url)
+    return "", "article blocked or empty, no readable copy found"
+
 def write_copy(post, body=None):
-    """Stage C — our own title and the card summary for a KEPT item, on the qwen bucket.
-    Returns (title, summary, same_event, tokens). title and summary are "" when the copy can't be
-    written (the AI fails or refuses): the card is then HELD, never filled with raw article text
-    (rulebook section 7), and the summary is retried next sweep. `body` overrides the post's own
-    text (rewrite_summaries.py passes the article it fetched)."""
-    body = (post.get("selftext") or "").strip() if body is None else body
-    # A thin feed snippet is what made qwen refuse and leak meta-text onto live cards. When the
-    # body is too short, fetch the real article body first (best-effort, skipped for social clips
-    # whose "body" is the video itself). enrich_media re-opens the page later for media only.
-    if len(body) < COPY_MIN_BODY:
-        url = article_url(post)
-        if url.lower().startswith("http") and not is_social_clip(url):
-            full = _article_text(url)
-            if len(full) > len(body):
-                body = full
+    """Stage C: our own title and the card summary for a KEPT item, on the qwen bucket.
+    Returns (title, summary, same_event, tokens, hold). title and summary are "" when the copy can't be
+    written (no readable article, or the AI fails or refuses): the card is then HELD, never filled with raw
+    article text or written from a feed snippet (rulebook section 7), and retried next sweep. hold is
+    "When or where unknown" when the source gives neither, else "". `body` overrides copy_body (tests)."""
+    if body is None:
+        body, note = copy_body(post)
+        if not body:
+            print(f"    held, not written ({note}): {(post.get('title') or '')[:60]}")
+            return "", "", True, 0, ""
     # reasoning_effort='none' → qwen answers directly instead of thinking first (far fewer tokens).
     content, tokens, status = groq_chat(COPY_MODEL, copy_prompt(post, body), reasoning_effort="none")
     if status != "ok" or not content:
-        return "", "", True, tokens
+        return "", "", True, tokens, ""
     try:
         data = json.loads(content)
     except Exception:
-        return "", "", True, tokens
+        return "", "", True, tokens, ""
     title = (data.get("title") or "").strip().strip('"').strip()
     summary = (data.get("summary") or "").strip().strip('"').strip()
     # Store the copy only if it's real — never a refusal/meta-comment about the source.
     if not title or not summary or looks_like_meta(summary) or looks_like_meta(title):
-        return "", "", True, tokens
-    return title, summary, data.get("same_event") is not False, tokens
+        return "", "", True, tokens, ""
+    hold = "When or where unknown" if data.get("when_where_known") is False else ""
+    return title, summary, data.get("same_event") is not False, tokens, hold
 
 def _is_clip_item(it):
     """True if a passed item is an embeddable social clip (its external link is an
@@ -1513,10 +1595,10 @@ def queue_item(p, t):
             "event": p.get("event", ""), "twin_of": p.get("twin_of", "")}
 
 # --- main -------------------------------------------------------------------
-def build_fields(p, t, title, summary, same_event=True):
+def build_fields(p, t, title, summary, same_event=True, copy_hold=""):
     """The new Stories row for a kept item. Holds (rulebook sections 6 and 7) keep it out of the
     gallery: a risky picture or identifiable child (the judge's flag), a summary that couldn't be
-    written (retried next sweep), or a title and summary about different events."""
+    written (retried next sweep), a title and summary about different events, or no when or where."""
     theme = t.get("theme") if t.get("theme") in THEMES else None
     fmt, media = detect_format_and_media(p)
     fmt, media = enrich_media(p, fmt, media)   # open the page for a heading image / embedded video
@@ -1539,6 +1621,8 @@ def build_fields(p, t, title, summary, same_event=True):
         hold, fields["Summary tries"] = "Summary failed", 1
     elif not same_event:
         hold = "Title and summary differ"
+    elif copy_hold:
+        hold = copy_hold
     if hold:
         fields["Hold reason"] = hold
         fields["Held since"] = datetime.date.today().isoformat()
@@ -1575,14 +1659,14 @@ def retry_held_summaries(deadline):
                 "permalink": f.get("Source URL", ""), "external_url": f.get("Source URL", ""),
                 "provenance": f.get("Source type", ""), "source_label": f.get("Source name", ""),
                 "subreddit": None, "created": f.get("Date", "")}
-        title, summary, same, tok = write_copy(post)
+        title, summary, same, tok, copy_hold = write_copy(post)
         spent += tok
         time.sleep(COPY_SLEEP)
         tries = int(f.get("Summary tries") or 1) + 1
         if summary:
+            later = "Title and summary differ" if not same else (copy_hold or None)
             fx = {"Title": title[:250], "Summary": summary, "Summary tries": tries,
-                  "Hold reason": None if same else "Title and summary differ",
-                  "Held since": None if same else datetime.date.today().isoformat()}
+                  "Hold reason": later, "Held since": datetime.date.today().isoformat() if later else None}
         elif tries >= 2:
             fx = {"Status": "Archived", "Summary tries": tries}
         else:
