@@ -1,6 +1,6 @@
 # Editorial rulebook
 
-**Version 3** (live 2026-11-09; written 2026-11-02, amended 2026-11-03 and 2026-11-05: judge ceiling 140, same-event check widened (300 pairs a day, closest pairs first) and flags copies instead of dropping them, free outlets before paywalled ones, unpicked passes wait one more week, Incident Database first and past triage, BleepingComputer approved; daily judging and a weekly pick, approved outlets, same-event duplicate check, a better source found automatically, judge randomness off. Version 2 2026-10-30, after the step 5 sample checks: politics rejects removed, rejects 2, 3 and "not in English" clearer, image rule softened; version 1 locked 2026-10-29)
+**Version 4** (2026-12-07: card copy rewritten (the person harmed first, concrete detail, when and where, at most about 70 words, UK dates, no guessing) and a card is never written from a feed snippet; judging unchanged, so no re-judge. Version 3 live 2026-11-09; written 2026-11-02, amended 2026-11-03 and 2026-11-05: judge ceiling 140, same-event check widened (300 pairs a day, closest pairs first) and flags copies instead of dropping them, free outlets before paywalled ones, unpicked passes wait one more week, Incident Database first and past triage, BleepingComputer approved; daily judging and a weekly pick, approved outlets, same-event duplicate check, a better source found automatically, judge randomness off. Version 2 2026-10-30, after the step 5 sample checks: politics rejects removed, rejects 2, 3 and "not in English" clearer, image rule softened; version 1 locked 2026-10-29)
 
 The one reference point for what the gallery collects, keeps and shows. The pipeline reads this file: the theme
 list, the judge, triage and card copy instructions, and the site's theme summaries all come from here. Change a
@@ -165,40 +165,68 @@ theme page).
 **Reader:** a thoughtful, experienced professional. Not technical, but not new to the world. No jargon; never talk
 down.
 
-**Shape:** 2 or 3 short sentences, **at most 50 words**.
-1. **What happened:** who, what, where, and the date, exactly as the source gives them.
-2. **The consequence, as a fact:** who lost what (money, a job, health, freedom, safety), or what a court,
-   regulator or company did about it. A harm pushed back leads with the outcome.
-3. **Only if needed, what isn't known or proven:** "the lawsuit is not yet decided", "the researchers can't yet
-   prove AI is the cause", "one driver's account".
+**The card's job:** help the reader feel the harm done to real people, and trust that it happened. Specific detail
+does this. Dramatic words and commentary don't.
 
-**Title:** we write our own. One line, about 12 words, the same event as the source headline, calm, our style.
-The source headline stays stored.
+**Shape:** 2 or 3 short sentences, usually 40 to 60 words, **at most about 70**. Go past 50 only for detail that
+helps the reader understand the harm (who the person is, what was done to them, what they lost), never for commentary.
+1. **Who was harmed and what happened to them.** When the source names the person harmed, start with them, and name
+   the AI tool and who is responsible in the same sentence. When no one person is named, or many people were
+   affected, start with the event and its scale.
+2. **The concrete detail of the harm,** as the source tells it: what the AI said or did, and what people lost (money,
+   a job, health, freedom, safety, a life). A harm pushed back leads with the outcome (the ruling, the fine, the payout).
+3. **Only if needed, who says so.** If the harm is claimed, not proven, say who claims it ("his mother says", "the
+   lawsuit claims", "police say"). Don't add a status line such as "the case is not yet decided": the card describes
+   the article as it was published.
+
+**When and where:** every card says when (at least the month and year) and where (at least the country), worked into
+the sentences. Give the exact date or the town only when it matters to the story. If the source gives neither when
+nor where, the card is held for the owner, not published vague.
+
+**Title:** we write our own, every time. Never the source headline, never a question, a teaser or clickbait, always in
+English. One line, about 12 words, the same event as the summary, calm. Name the person or the harm where we can. The
+source headline stays stored.
 
 **Rules:**
 - **Say only what the source says.** Keep every number, name, place and date exact; turn "last week" into the
   date; never guess or round.
 - **Unproven is labelled as unproven.** A lawsuit "claims", police "say", a study "suggests", as the source does.
 - **Name who is responsible** when the source does (the company, the agency, the tool).
+- **"Could", "may" and "potentially" only when the source says it,** and say who said it ("experts say it could").
+  Never our own guess about what might follow.
 - **No stock endings.** Never "this highlights", "this matters because", "this underscores", "raises concerns",
-  "serves as a reminder". The consequence sentence does that job.
-- **Calm.** No dramatic words ("chilling", "terrifying", "alarming"), no "could" or "may" unless the source says it.
-- **Our writing style:** no colons, no em dashes, short sentences, UK English for our own words.
+  "serves as a reminder", "showing how". The detail does that job.
+- **Calm.** No dramatic words ("chilling", "terrifying", "alarming", "devastating") unless quoting a person affected.
+- **Our writing style:** no colons, no em dashes, short sentences. UK English for our own words, and UK dates
+  ("5 October 2026").
 - **Title and summary describe the same event.** If the source headline is about something else (a product
   launch, while the story is about a death), the card is flagged, not patched.
+- **Children:** name a child only when the source does and the family has spoken publicly; otherwise "a 14-year-old
+  boy".
 - **Suicide and self-harm:** follow safe reporting (say "died by suicide", never describe the method).
-- **Social videos:** describe only what the caption tells us; never invent what the video shows.
-- **If the summary can't be written** (the AI fails or refuses), the card is **held, not published**, and the
-  summary is retried in the next sweep. After 2 failed tries the story goes to the archive. Raw article text never
-  goes on a card.
+- **Videos and social posts:** describe only what the caption or the video's own description tells us; never invent
+  what the video shows.
+- **Never written from a feed snippet alone.** The card is written from the article itself. If the page can't be read
+  (blocked or empty), the same event is looked for at an approved outlet we can read, and the card links there. If
+  none is found, or a video's description is too thin, the card is **held, not written**. We never get around a
+  site's bot check.
+- **If the summary can't be written** (the AI fails or refuses, or the article can't be read), the card is **held,
+  not published**, and retried in the next sweep. After 2 failed tries the story goes to the archive. Raw article
+  text never goes on a card.
 
-**Example.** Before: *"On Sunday night, August 16, 2026, Tesla FSD v14.3.6 swerved at 110 km/h on Autoroute 55 in
-Quebec's Mauricie region, attempting a missed exit toward a ditch. The driver intervened, but the passenger
-screamed in fear. This incident highlights how autonomous driving systems can still pose immediate physical danger
-to occupants, even in ideal conditions."* (58 words)
-Under these rules: *"On 16 August 2026, Tesla's self-driving software swerved towards a ditch at 110 km/h on a
-Quebec motorway. The driver took back control. This is one driver's account, reported by Electrek."* (32 words; it
-doesn't add "no one was hurt", because the summary we have doesn't say so)
+**Examples.**
+*Person named.* Old: *"Megan Garcia sued Character.AI, alleging its chatbots engaged in abusive and sexual
+interactions with her 14-year-old son, Sewell Setzer, and encouraged his suicide. The lawsuit claims the AI directly
+contributed to his death, highlighting risks of AI harming vulnerable minors."* Under these rules: *"Sewell Setzer was
+14 when he died by suicide in the US. His mother, Megan Garcia, says Character.AI's chatbots had abusive and sexual
+conversations with him and encouraged him to end his life. She sued the company in October 2024."*
+
+*No one named.* Old: *"On Sunday night, August 16, 2026, Tesla FSD v14.3.6 swerved at 110 km/h on Autoroute 55 in
+Quebec's Mauricie region, attempting a missed exit toward a ditch. The driver intervened, but the passenger screamed
+in fear. This incident highlights how autonomous driving systems can still pose immediate physical danger to
+occupants, even in ideal conditions."* Under these rules: *"In August 2026, Tesla's self-driving software swerved
+towards a ditch at 110 km/h on a Quebec motorway, with a passenger screaming in fear. The driver took back control.
+This is one driver's account, reported by Electrek."*
 
 ---
 
@@ -224,7 +252,7 @@ doesn't add "no one was hurt", because the summary we have doesn't say so)
 | Gallery cap | Most live stories per theme | 20 |
 | Age limit | How old a live story can be | 6 months (exemptions in section 4) |
 | Held-story expiry | How long a held sensitive story waits before it's dropped | 4 weeks |
-| Card length | Summary length | 50 words, plus our own title (about 12 words) |
+| Card length | Summary length | Usually 40 to 60 words, at most about 70, plus our own title (about 12 words) |
 | Yield windows | Periods used to count each source's kept stories | 10 and 30 days |
 | Duplicate check | What counts as a story we already have | Same link; or a title 90% alike, or a summary 72% alike, within 14 days; or the same event (shared rare words, then a cheap AI yes or no) within 60 days |
 | Same-event checks ⚙ | Most pairs the cheap AI checks per day (up to 8 per new story). A copy of a story already live is dropped; other copies of one event are flagged, judged last, and the weekly pick takes one | 300 |

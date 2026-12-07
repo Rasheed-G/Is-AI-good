@@ -177,6 +177,30 @@ def note_source_failures(failed, read_ok_names):
     _write("source-failures.json", streaks)
 
 
+def note_blocked_reads(reads):
+    """Per outlet, how many article pages we tried to read today and how many were blocked or empty.
+    reads = [(outlet host, read ok?)]. Kept per day in blocked-reads/; the weekly health check sums a week."""
+    day = _read(f"blocked-reads/{today()}.json", {})
+    for host, ok in reads:
+        if not host:
+            continue
+        tried, blocked = day.get(host, [0, 0])
+        day[host] = [tried + 1, blocked + (0 if ok else 1)]
+    _write(f"blocked-reads/{today()}.json", day)
+
+
+def load_blocked_reads(days=7):
+    """{outlet host: [tried, blocked]} summed over the last `days` days."""
+    out = {}
+    for k in range(days):
+        d = (datetime.date.today() - datetime.timedelta(days=k)).isoformat()
+        for host, (tried, blocked) in _read(f"blocked-reads/{d}.json", {}).items():
+            a = out.setdefault(host, [0, 0])
+            a[0] += tried
+            a[1] += blocked
+    return out
+
+
 def load_source_failures():
     return _read("source-failures.json", {})
 

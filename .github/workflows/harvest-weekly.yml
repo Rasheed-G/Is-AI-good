@@ -32,6 +32,7 @@ jobs:
         env:
           AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           PIPELINE_DATA: pipeline-data
           PYTHONUNBUFFERED: "1"
         run: python -u scripts/weekly_pick.py

@@ -1,15 +1,15 @@
 """Re-write the title and summary of PUBLISHED cards with the rulebook's card copy rules.
 
 Uses the same copy prompt as the live harvester (harvest_reddit.write_copy, built from rulebook.md
-section 7), so rewritten cards read like new ones: our own title, 2 or 3 sentences of at most 50
-words, facts only. Release 3 step 5 runs it on the stories that stay after the re-judge.
+section 7), so rewritten cards read like new ones: our own title, 2 or 3 sentences of at most about
+70 words, facts only. Release 3 step 5 runs it on the stories that stay after the re-judge.
 
 Process: re-fetch each story's real article body, ask for our own title + summary, PATCH Title and
 Summary. The source's own headline is kept in "Source headline" (filled from the old Title the
 first time).
 
 Safety:
-  * SKIPS a row (keeps its copy) when the article fetch is blocked or thin (< MIN_BODY chars).
+  * SKIPS a row (keeps its copy) when nothing readable is found (the same reader as the live copy step).
   * SKIPS when the copy can't be written (Groq error or a refusal) — never writes a fallback.
   * FLAGS, and doesn't write, a row whose source headline and summary are about different events
     (rulebook section 7: flagged, not patched).
@@ -123,16 +123,19 @@ def main():
         old = (f.get("Summary") or "").strip()
         src = (f.get("Source URL") or "").strip()
 
-        body, fstatus = fetch_body(src)
         short = f"[{r['id']}] {title[:48]!r}"
-        if len(body) < MIN_BODY:
-            stats["skip_thin"] += 1
-            print(f"  · SKIP (thin fetch {fstatus}, {len(body)}c) {short}")
-            continue
-
         post = {"title": headline, "subreddit": None, "external_url": src, "created": f.get("Date", ""),
                 "provenance": f.get("Source type", "") or "", "source_label": f.get("Source name", "") or ""}
-        new_title, new, same_event, _tok = H.write_copy(post, body)
+        # The same reader as the live copy step: the article, a video's full description, or the same event
+        # at a readable approved outlet when the page is blocked. Nothing readable: keep the old copy.
+        body, note = H.copy_body(post)
+        if len(body) < MIN_BODY:
+            stats["skip_thin"] += 1
+            print(f"  · SKIP ({note}) {short}")
+            continue
+        if post.get("swapped_from"):
+            print(f"  ↪ {note}: {post['external_url']}")
+        new_title, new, same_event, _tok, copy_hold = H.write_copy(post, body)
         time.sleep(COPY_SLEEP)
         if not new:
             stats["skip_copy"] += 1
@@ -141,14 +144,21 @@ def main():
         if not same_event:
             stats["flag_event"] += 1
             print(f"  ⚑ FLAG (headline and summary about different events, not written) {short}\n"
-                  f"      HEADLINE: {headline}\n      SUMMARY:  {new}")
+                  f"      OLD: {title}\n           {old}\n"
+                  f"      HEADLINE: {headline}\n      NEW: {new_title}\n           {new}")
             continue
 
+        if copy_hold:
+            print(f"  ⚑ HELD ({copy_hold}), would be held for the owner {short}")
         stats["rewritten"] += 1
         print(f"  ✎ {short}")
         print(f"      OLD: {title}\n           {old} ({len(old.split())}w)")
         print(f"      NEW: {new_title}\n           {new} ({len(new.split())}w)\n")
         fx = {"Title": new_title[:250], "Summary": new}
+        if copy_hold:
+            fx.update({"Hold reason": copy_hold, "Status": "Candidate"})
+        if post.get("swapped_from"):
+            fx["Source URL"] = post["external_url"]
         if not f.get("Source headline"):
             fx["Source headline"] = headline[:250]
         updates.append({"id": r["id"], "fields": fx})

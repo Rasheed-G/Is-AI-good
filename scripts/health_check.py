@@ -25,6 +25,9 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like
       "Chrome/124.0 Safari/537.36")
 
 
+BLOCKED_WARN = 3          # an outlet blocking our reader this many times in a week (and on most tries) is listed
+
+
 def rows(table, fields=(), formula=None):
     out, offset = [], None
     while True:
@@ -121,7 +124,13 @@ def main():
     if failing:
         serious.append(f"{len(failing)} source(s) failed {FAIL_STREAK_WARN}+ daily runs in a row: "
                        + ", ".join(f"{n} ({k})" for n, k in sorted(failing.items(), key=lambda x: -x[1])))
-    warnings = serious + ([f"{len(broken)} of {len(sample)} checked links look broken"] if broken else [])
+    # Outlets whose pages we can't read (bot checks, empty pages): their cards need a readable copy or are held.
+    blocked = {h: tb for h, tb in pipeline_data.load_blocked_reads(7).items() if tb[1] >= BLOCKED_WARN and tb[1] * 2 >= tb[0]}
+    report["blocked_outlets"] = blocked
+    blocked_line = ([f"{len(blocked)} outlet(s) blocked our reader on most pages this week: "
+                     + ", ".join(f"{h} ({b} of {n})" for h, (n, b) in sorted(blocked.items(), key=lambda x: -x[1][1]))]
+                    if blocked else [])
+    warnings = serious + blocked_line + ([f"{len(broken)} of {len(sample)} checked links look broken"] if broken else [])
     report["warnings"] = warnings
     p = pipeline_data._path(f"health/{report['date']}.json")
     p.parent.mkdir(parents=True, exist_ok=True)
