@@ -209,7 +209,8 @@ source headline stays stored.
 - **Never written from a feed snippet alone.** The card is written from the article itself. Some sites block
   automated reading while readers can still open them: the card keeps its link and is written from a report of the
   same event at an approved outlet we can read. If none is found, or a video's description is too thin, the card is
-  **held, not written**. We never get around a site's bot check.
+  **held, not written**. The same goes for judging: a story whose page we can't read is judged from a readable report
+  of the same event, or set aside, never judged from a snippet. We never get around a site's bot check.
 - **If the summary can't be written** (the AI fails or refuses, or the article can't be read), the card is **held,
   not published**, and retried in the next sweep. After 2 failed tries the story goes to the archive. Raw article
   text never goes on a card.
@@ -257,6 +258,7 @@ This is one driver's account, reported by Electrek."*
 | Duplicate check | What counts as a story we already have | Same link; or a title 90% alike, or a summary 72% alike, within 14 days; or the same event (shared rare words, then a cheap AI yes or no) within 60 days |
 | Same-event checks ⚙ | Most pairs the cheap AI checks per day (up to 8 per new story). A copy of a story already live is dropped; other copies of one event are flagged, judged last, and the weekly pick takes one | 300 |
 | Better source window | How far back the search for a better source looks | 14 days |
+| Blocked-page searches ⚙ | Most stories a day whose page we can't read that are looked for at an approved outlet before judging (best first). Not found, or past this number: set aside, not judged | 60 |
 | Time limit | Longest a sweep may run | 70 minutes |
 
 ---

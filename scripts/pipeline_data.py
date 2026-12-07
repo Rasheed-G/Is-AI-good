@@ -60,7 +60,7 @@ def save_seen(seen, posts, keys):
 def slim(post):
     """A post small enough to store: the fields the weekly pick and card copy need."""
     keep = ("title", "selftext", "permalink", "external_url", "provenance", "source_label", "subreddit",
-            "created", "over_18", "feed_image")
+            "created", "over_18", "feed_image", "copy_from")
     out = {k: post.get(k) for k in keep if k in post}
     out["selftext"] = (out.get("selftext") or "")[:BODY_KEEP]
     return out
@@ -89,6 +89,24 @@ def save_same_event(log):
             w.writerow(["Action", "Headline", "Link", "Matched headline", "Matched link"])
         for action, d, m in log:
             w.writerow([action, d["title"], d["url"], m["title"] if m else "", m["url"] if m else ""])
+    return p
+
+
+def save_set_aside(items):
+    """Headline, link and outlet of every story set aside today because its page couldn't be read and no readable
+    report of the same event was found (appends if the day runs twice)."""
+    if not items:
+        return None
+    p = _path(f"set-aside/{today()}.csv")
+    p.parent.mkdir(parents=True, exist_ok=True)
+    new = not p.exists()
+    with p.open("a", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        if new:
+            w.writerow(["Headline", "Link", "Source"])
+        for d in items:
+            w.writerow([(d.get("title") or "")[:300], d.get("external_url") or d.get("permalink") or "",
+                        d.get("source_label") or ""])
     return p
 
 

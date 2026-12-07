@@ -1232,12 +1232,15 @@ def _article_text(url, raw=None):
         body = " ".join(_strip_tags(p) for p in re.findall(r"(?is)<p\b[^>]*>(.*?)</p>", raw))
     return re.sub(r"\s+", " ", (desc + " " + body).strip())
 
+BLOCKED_SEARCHES = rulebook.setting_int("Blocked-page searches")   # per day, best stories first
 READ_WORKERS = 8           # pages opened at once before judging (no AI cost; bounded by the slowest page)
 
 def read_articles(posts, deadline):
     """Before the judge: open each item's article and give the judge the story itself, not the feed's
     snippet (about 150 characters for a Google Alert). Social clips and Reddit threads keep their own
-    text. A page that is blocked or empty keeps the snippet. The card copy then reuses the same text.
+    text. A page that is blocked or empty (and no feed text long enough) is looked for at an approved outlet we
+    can read: found, the judge reads that report (the story keeps its own link); not found, the story is set
+    aside, never judged from a snippet (rulebook section 7). The card copy then reuses the same text.
     The page also settles two automatic checks (rulebook section 3) in code rather than by the judge:
     its own published date replaces the feed's, and a story older than the age limit or on a page
     that declares a language other than English is dropped. Returns the posts that go on to the judge."""
@@ -1264,9 +1267,31 @@ def read_articles(posts, deadline):
             drop.add(id(p))
     pipeline_data.note_blocked_reads(
         [(outlets.host(article_url(p)), len(text) >= COPY_MIN_BODY) for p, (text, _d, _l) in zip(todo, pages)])
-    print(f"  Read the article for {read} of {len(todo)} items before judging "
-          f"({len(todo) - read} blocked or empty: the judge reads their feed text); "
+    print(f"  Read the article for {read} of {len(todo)} items before judging; "
           f"{redated} dates corrected from the page; {len(drop)} dropped as not in English or too old")
+    # Blocked or empty pages: look for a readable report of the same event before judging, or set the story aside.
+    unreadable = judge_order([p for p in todo if id(p) not in drop
+                              and len((p.get("selftext") or "").strip()) < COPY_MIN_BODY])
+    found, searched, aside = 0, 0, []
+    for p in unreadable:
+        text = ""
+        if searched < BLOCKED_SEARCHES and time.time() < deadline:
+            searched += 1
+            try:
+                url, text, _tok = better_source.find({"p": p}, _triage_chat, _google_text, _google_post, _read_page)
+            except Exception:
+                url, text = "", ""
+            time.sleep(1)
+        if len(text or "") >= COPY_MIN_BODY:
+            p["selftext"], p["copy_from"] = text, url
+            found += 1
+        else:
+            drop.add(id(p))
+            aside.append(p)
+    pipeline_data.save_set_aside(aside)
+    if unreadable:
+        print(f"  Blocked or empty pages: {len(unreadable)}; {searched} looked for at a readable outlet, {found} found "
+              f"(judged from that report, link kept); {len(aside)} set aside, not judged (saved to set-aside/)")
     return [p for p in posts if id(p) not in drop]
 
 def copy_prompt(post, body):
