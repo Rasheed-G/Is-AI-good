@@ -33,12 +33,12 @@ def query(title):
     return " ".join(words[:8])
 
 
-def search(title, get_text):
+def search(title, get_text, window=None):
     """Google News results [(title, link, outlet_url, description)] for the headline's key words."""
     q = query(title)
     if not q:
         return []
-    url = GN_SEARCH.format(q=urllib.parse.quote(f"{q} when:{WINDOW_DAYS}d"))
+    url = GN_SEARCH.format(q=urllib.parse.quote(f"{q} when:{window or WINDOW_DAYS}d"))
     try:
         root = ET.fromstring(get_text(url))
     except Exception:
@@ -88,12 +88,12 @@ def decode(link, get_text, post_form):
         return ""
 
 
-def find(item, chat, get_text, post_form, read_page):
+def find(item, chat, get_text, post_form, read_page, window=None):
     """Look for one story at an approved outlet. Returns (new_url, article_text, tokens) or ("", "", tokens)."""
     p = item["p"]
     here = outlets.host(p.get("external_url") or p.get("permalink"))
     # Free approved outlets first, paywalled ones only after (owner, 2026-11-05: readers can find the full story).
-    results = sorted([r for r in search(p["title"], get_text)
+    results = sorted([r for r in search(p["title"], get_text, window)
                       if outlets.approved(r[2]) and outlets.host(r[2]) != here],
                      key=lambda r: outlets.paywalled(r[2]))[:3]
     if not results:

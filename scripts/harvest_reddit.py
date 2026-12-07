@@ -1138,6 +1138,8 @@ META_MARKERS = (
     "boilerplate", "this item describes", "this does not", "lacks a specific",
     "no specific incident", "insufficient information", "unable to summarize",
     "impossible to write", "lacks specific", "lacks the necessary", "summary criteria",
+    "insufficient detail", "not enough detail", "not enough information", "held:", "held for",
+    "card is held", "cannot be written", "can't be written",
 )
 
 def looks_like_meta(text):
@@ -1283,7 +1285,8 @@ def copy_prompt(post, body):
             # The model doesn't know today's date: without the published date it invents one when it
             # turns "Wednesday" or "last week" into a date (seen in the first judge check).
             "Work out dates only from the published date below and what the body says; if a date "
-            "can't be worked out exactly, leave it out rather than guess.\n\n"
+            "can't be worked out exactly, leave it out rather than guess. If the body doesn't give enough to "
+            'write the card, return "title": "" and "summary": "" (never a note about the source).\n\n'
             f"{_origin_line(post)}\nPublished: {(post.get('created') or 'unknown')[:10]}\n"
             f"Source headline: {post['title']}\n"
             f"Body: {body[:JUDGE_READ] or '(no body text)'}")
@@ -1330,7 +1333,13 @@ def copy_body(post):
     if len(full) >= COPY_MIN_BODY:
         return full, "article"
     try:
-        new_url, text, _tok = better_source.find({"p": post}, _triage_chat, _google_text, _google_post, _read_page)
+        # Look back to the story's own date (a fresh story: the usual window; an older card being rewritten: further).
+        try:
+            age = (datetime.date.today() - datetime.date.fromisoformat((post.get("created") or "")[:10])).days
+        except ValueError:
+            age = 0
+        new_url, text, _tok = better_source.find({"p": post}, _triage_chat, _google_text, _google_post, _read_page,
+                                                 window=max(better_source.WINDOW_DAYS, age + 7))
     except Exception:
         new_url, text = "", ""
     if new_url and len(text or "") >= COPY_MIN_BODY:

@@ -215,11 +215,11 @@ source headline stays stored.
   text never goes on a card.
 
 **Examples.**
-*Person named.* Old: *"Megan Garcia sued Character.AI, alleging its chatbots engaged in abusive and sexual
-interactions with her 14-year-old son, Sewell Setzer, and encouraged his suicide. The lawsuit claims the AI directly
-contributed to his death, highlighting risks of AI harming vulnerable minors."* Under these rules: *"Sewell Setzer was
-14 when he died by suicide in the US. His mother, Megan Garcia, says Character.AI's chatbots had abusive and sexual
-conversations with him and encouraged him to end his life. She sued the company in October 2024."*
+*Person named.* Before: *"In 2020, Detroit police arrested Robert Williams after facial recognition software matched
+him to a shoplifter. The city has now settled. This case highlights the dangers of relying on AI in policing and raises
+concerns about bias against Black people."* Under these rules: *"Robert Williams, a Black man, was arrested at home in
+front of his wife and young daughters, and held for 30 hours, after face recognition wrongly matched him to a
+shoplifter. Detroit paid him $300,000 and agreed its police can no longer arrest anyone on a face match alone."*
 
 *No one named.* Old: *"On Sunday night, August 16, 2026, Tesla FSD v14.3.6 swerved at 110 km/h on Autoroute 55 in
 Quebec's Mauricie region, attempting a missed exit toward a ditch. The driver intervened, but the passenger screamed
