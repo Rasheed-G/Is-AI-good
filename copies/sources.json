@@ -1,0 +1,560 @@
+{
+ "fetched": "2026-12-08",
+ "data": [
+  {
+   "name": "[Deepfakes] IG — non-consensual images",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/9833886209686740585"
+  },
+  {
+   "name": "[Companions] AI-encouraged self-harm (adults)",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/12273691973124484596"
+  },
+  {
+   "name": "[AI companions] IG — chatbot mental-health harm",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/4168641662603931185"
+  },
+  {
+   "name": "[Welfare] insurance claim auto-denials",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/17695750702363899301"
+  },
+  {
+   "name": "[Welfare] automated fraud flagging",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/4425925260898115342"
+  },
+  {
+   "name": "r/aidangers",
+   "type": "Subreddit",
+   "url": ""
+  },
+  {
+   "name": "Airwars — news",
+   "type": "RSS feed",
+   "url": "https://airwars.org/feed/"
+  },
+  {
+   "name": "[Kids] companion chatbot & teen suicide",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/7879399202120623582"
+  },
+  {
+   "name": "[Companions] manipulative engagement design",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/7630042956681235854"
+  },
+  {
+   "name": "AI voice scam fraud",
+   "type": "YouTube search",
+   "url": ""
+  },
+  {
+   "name": "[Kids] wrongful AI cheating accusations",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/13107423755419078812"
+  },
+  {
+   "name": "[YouTube] 60 Minutes",
+   "type": "RSS feed",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsN32BtMd0IoByjJRNF12cw"
+  },
+  {
+   "name": "[Deepfakes] non-consensual nudes (adults)",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/4260018002613595263"
+  },
+  {
+   "name": "AI algorithm wrongly denied benefits",
+   "type": "YouTube search",
+   "url": ""
+  },
+  {
+   "name": "[Bias] healthcare algorithm bias",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/11869376722540028054"
+  },
+  {
+   "name": "[Deepfakes] celebrity deepfake porn",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/12210146927487040438"
+  },
+  {
+   "name": "[YouTube] WIRED",
+   "type": "RSS feed",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCftwRNsjfRo08xYE31tkiyw"
+  },
+  {
+   "name": "[Environment] data-centre noise",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/4365944217434813145"
+  },
+  {
+   "name": "[Breaches] medical / self-driving failures",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/17317481135222701120"
+  },
+  {
+   "name": "[YouTube] CNBC",
+   "type": "RSS feed",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvJJ_dzjViJCoLf5uKUTwoA"
+  },
+  {
+   "name": "[When AI fails] fake court citations",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/1469644253115762915"
+  },
+  {
+   "name": "r/aisafety",
+   "type": "Subreddit",
+   "url": ""
+  },
+  {
+   "name": "AI companion chatbot mental health",
+   "type": "YouTube search",
+   "url": ""
+  },
+  {
+   "name": "[Jobs] artists / style theft",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/6388608275700616835"
+  },
+  {
+   "name": "AI bias discrimination",
+   "type": "YouTube search",
+   "url": ""
+  },
+  {
+   "name": "[YouTube] The Guardian",
+   "type": "RSS feed",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHpw8xwDNhU9gdohEcJu4aA"
+  },
+  {
+   "name": "[AI and war] AI drones and strikes",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/3463701009615481751"
+  },
+  {
+   "name": "[Misinfo] fabricated images of real events",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/11317202360045189745"
+  },
+  {
+   "name": "[Surveillance] facial-recognition wrongful arrest",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/5349114770439222857"
+  },
+  {
+   "name": "[Environment] data-centre water/drought",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/1197491184161114587"
+  },
+  {
+   "name": "[Welfare] benefits wrongly cut by algorithm",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/5621088992823426797"
+  },
+  {
+   "name": "[Kids] TikTok — deepfake bullying at school",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/16341343384448517175"
+  },
+  {
+   "name": "[Automated] TikTok — algorithm denied me",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/8234587536252888316"
+  },
+  {
+   "name": "[Scams] AI romance scams",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/9001305904705138568"
+  },
+  {
+   "name": "r/ArtificialInteligence",
+   "type": "Subreddit",
+   "url": ""
+  },
+  {
+   "name": "[Jobs] voice actors replaced",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/13225551042652556930"
+  },
+  {
+   "name": "[YouTube] BBC News",
+   "type": "RSS feed",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16niRr50-MSBwiO3YDb3RA"
+  },
+  {
+   "name": "r/technology",
+   "type": "Subreddit",
+   "url": ""
+  },
+  {
+   "name": "[Breaches] IG — AI failure / data leak",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/1248648186251552258"
+  },
+  {
+   "name": "[Hacking] AI agents deleting data",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/6773327589455116871"
+  },
+  {
+   "name": "[Breaches] chatbot conversation leaks",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/16520841822805003954"
+  },
+  {
+   "name": "[Environment] IG — data-centre impact",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/394860887873712041"
+  },
+  {
+   "name": "[Jobs] entry-level job collapse",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/5865002872403701764"
+  },
+  {
+   "name": "[Jobs] TikTok — replaced by AI",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/10824343945344165718"
+  },
+  {
+   "name": "[Breaches] AI platform hacks / breaches",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/14947096895653245185"
+  },
+  {
+   "name": "[YouTube] Reuters",
+   "type": "RSS feed",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChqUTb7kYRX8-EiaN3XFrSQ"
+  },
+  {
+   "name": "[Bias] credit / loan / insurance bias",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/8419274886319780276"
+  },
+  {
+   "name": "AI generated misinformation election",
+   "type": "YouTube search",
+   "url": ""
+  },
+  {
+   "name": "[Surveillance] TikTok — AI tracking / privacy",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/13540030224941870825"
+  },
+  {
+   "name": "[Deepfakes] sextortion & blackmail",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/11949903555244464569"
+  },
+  {
+   "name": "[Misinfo] AI slop flooding platforms",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/14897414509543199252"
+  },
+  {
+   "name": "[Scams] AI identity theft",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/13942059241993888371"
+  },
+  {
+   "name": "AI Incident Database",
+   "type": "RSS feed",
+   "url": "https://incidentdatabase.ai/rss.xml"
+  },
+  {
+   "name": "r/antiai",
+   "type": "Subreddit",
+   "url": ""
+  },
+  {
+   "name": "[Kids] AI-generated CSAM",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/7453605593939728056"
+  },
+  {
+   "name": "AI deepfake image abuse",
+   "type": "YouTube search",
+   "url": ""
+  },
+  {
+   "name": "[Deepfakes] AI influencers, stolen faces",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/2045555491118278009"
+  },
+  {
+   "name": "[Jobs] writers/translators displaced",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/6480568904189011138"
+  },
+  {
+   "name": "[Scams] IG — voice-clone / deepfake fraud",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/3730496644370682886"
+  },
+  {
+   "name": "[Bias] IG — biased / discriminatory AI",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/3004096132823643171"
+  },
+  {
+   "name": "[Companions] chatbot as unlicensed therapist",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/14885825750716830737"
+  },
+  {
+   "name": "[Breaches] prompt-injection exploits",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/17386764353000939930"
+  },
+  {
+   "name": "[Scams] deepfake video-call fraud",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/4256918646957416440"
+  },
+  {
+   "name": "[Jobs] layoffs attributed to AI",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/9835397439503085073"
+  },
+  {
+   "name": "AI drones war civilians",
+   "type": "YouTube search",
+   "url": ""
+  },
+  {
+   "name": "[Kids] AI grooming / predators",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/1896472635326706954"
+  },
+  {
+   "name": "[Surveillance] predictive policing bias",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/1875652276981390243"
+  },
+  {
+   "name": "[Kids] IG — AI harm to children",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/9520823204676035501"
+  },
+  {
+   "name": "[Bias] hiring-algorithm bias",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/11883937318119216847"
+  },
+  {
+   "name": "[Bias] TikTok — biased / discriminatory AI",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/7725349641487018917"
+  },
+  {
+   "name": "[Surveillance] workplace monitoring",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/11495070994232532948"
+  },
+  {
+   "name": "MIT Tech Review — AI",
+   "type": "RSS feed",
+   "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed/"
+  },
+  {
+   "name": "arXiv — Computers & Society",
+   "type": "RSS feed",
+   "url": "https://export.arxiv.org/rss/cs.CY"
+  },
+  {
+   "name": "[Breaches] TikTok — AI failure / data leak",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/12621313623588153642"
+  },
+  {
+   "name": "[Companions] AI psychosis / delusions",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/5490469536292010362"
+  },
+  {
+   "name": "[Surveillance] border / immigration AI",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/663276560343416615"
+  },
+  {
+   "name": "[Jobs] hidden AI labour",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/7096892605079180926"
+  },
+  {
+   "name": "AI chatbot child safety harm",
+   "type": "YouTube search",
+   "url": ""
+  },
+  {
+   "name": "r/controlproblem",
+   "type": "Subreddit",
+   "url": ""
+  },
+  {
+   "name": "[Breaches] algorithmic price-fixing",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/7582324926887974666"
+  },
+  {
+   "name": "[Kids] IG — deepfake bullying at school",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/13000107087746153106"
+  },
+  {
+   "name": "[Environment] TikTok — data-centre impact",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/10883135527608228806"
+  },
+  {
+   "name": "Guardian — AI",
+   "type": "RSS feed",
+   "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+  },
+  {
+   "name": "[Misinfo] election deepfakes",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/10250074732667763427"
+  },
+  {
+   "name": "[Surveillance] IG — facial-recognition wrongful",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/1130065896728715668"
+  },
+  {
+   "name": "[Hacking] AI-powered cyberattacks",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/6908990705849933270"
+  },
+  {
+   "name": "[Scams] celebrity crypto deepfakes",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/15615522888701077857"
+  },
+  {
+   "name": "[Deepfakes] nudify/undress apps",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/2871643946788297009"
+  },
+  {
+   "name": "[Scams] voice-clone family scams",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/5099825945124268613"
+  },
+  {
+   "name": "[YouTube] Bloomberg Television",
+   "type": "RSS feed",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+  },
+  {
+   "name": "r/antiwork",
+   "type": "Subreddit",
+   "url": ""
+  },
+  {
+   "name": "[Automated] IG — algorithm denied me",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/11404523443707232990"
+  },
+  {
+   "name": "[Misinfo] false legal/medical chatbot info",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/14082975466478477815"
+  },
+  {
+   "name": "[YouTube] PBS NewsHour",
+   "type": "RSS feed",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6ZFN9Tx6xh-skXCuRHCDpQ"
+  },
+  {
+   "name": "[Misinfo] AI fake-news anchors",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/4858722377172742988"
+  },
+  {
+   "name": "[YouTube] Vox",
+   "type": "RSS feed",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLXo7UDZvByw2ixzpQCufnA"
+  },
+  {
+   "name": "AI job loss layoffs workers",
+   "type": "YouTube search",
+   "url": ""
+  },
+  {
+   "name": "[Misinformation] IG — AI fakes / hoaxes",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/6707510423801300659"
+  },
+  {
+   "name": "[Companions] emotional dependency",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/898952321262699817"
+  },
+  {
+   "name": "data centre residents water electricity bills",
+   "type": "YouTube search",
+   "url": ""
+  },
+  {
+   "name": "AI facial recognition surveillance",
+   "type": "YouTube search",
+   "url": ""
+  },
+  {
+   "name": "r/artificial",
+   "type": "Subreddit",
+   "url": ""
+  },
+  {
+   "name": "[YouTube] Al Jazeera English",
+   "type": "RSS feed",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNye-wNBqNL5ZzHSJj3l8Bg"
+  },
+  {
+   "name": "[Surveillance] IG — AI tracking / privacy",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/3245869177824060684"
+  },
+  {
+   "name": "[Environment] local opposition / land use",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/970205056711041372"
+  },
+  {
+   "name": "[YouTube] The Wall Street Journal",
+   "type": "RSS feed",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCK7tptUDHh-RYDsdxO1-5QQ"
+  },
+  {
+   "name": "AI system data breach failure",
+   "type": "YouTube search",
+   "url": ""
+  },
+  {
+   "name": "[Jobs] IG — replaced by AI",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/12359309549271215426"
+  },
+  {
+   "name": "[YouTube] DW News",
+   "type": "RSS feed",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCknLrEdhRCp1aegoMqRaCZg"
+  },
+  {
+   "name": "[Breaches] models hacking in tests",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/13275228801650184891"
+  },
+  {
+   "name": "[Kids] school deepfake nudes",
+   "type": "RSS feed",
+   "url": "https://www.google.com/alerts/feeds/13173443559471290073/14475757599756572054"
+  }
+ ]
+}

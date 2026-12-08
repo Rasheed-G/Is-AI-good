@@ -1963,7 +1963,8 @@
    "subreddit": "",
    "created": "2026-11-14",
    "over_18": false,
-   "feed_image": ""
+   "feed_image": "",
+   "event": "https://gadgetsnow.indiatimes.com/how-to/deepfake-video-call-scam-and-how-to-identify-fake-faces-during-online-calls/amp_articleshow/135827374.cms"
   },
   "t": {
    "i": 3,
@@ -1988,6 +1989,9 @@
   "outlets": [
    "def.camp",
    "gadgetsnow.indiatimes.com",
+   "mlq.ai",
+   "trackingskynet.com",
+   "wiseonai.com",
    "x.com",
    "youtube.com"
   ],

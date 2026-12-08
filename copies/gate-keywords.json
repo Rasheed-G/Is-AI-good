@@ -1,0 +1,393 @@
+{
+ "fetched": "2026-12-08",
+ "data": [
+  {
+   "Group": "Products",
+   "Match": "Phrase",
+   "Term": "dalle",
+   "Active": true
+  },
+  {
+   "Group": "Environment & data centres",
+   "Match": "Phrase",
+   "Term": "datacentre",
+   "Notes": "Added 2026-10-29 (release 3, step 3 gate check).",
+   "Active": true
+  },
+  {
+   "Group": "Products",
+   "Match": "Phrase",
+   "Term": "dall-e",
+   "Active": true
+  },
+  {
+   "Group": "Products",
+   "Match": "Phrase",
+   "Term": "meta ai",
+   "Notes": "Added 2026-10-29 (release 3, step 3 gate check).",
+   "Active": true
+  },
+  {
+   "Group": "Surveillance & privacy",
+   "Match": "Phrase",
+   "Term": "biometric",
+   "Active": true
+  },
+  {
+   "Group": "Core",
+   "Match": "Phrase",
+   "Term": "automation",
+   "Active": true
+  },
+  {
+   "Group": "Products",
+   "Match": "Phrase",
+   "Term": "stable diffusion",
+   "Active": true
+  },
+  {
+   "Group": "Relationships & mental health",
+   "Match": "Phrase",
+   "Term": "ai boyfriend",
+   "Active": true
+  },
+  {
+   "Group": "Products",
+   "Match": "Phrase",
+   "Term": "replika",
+   "Active": true
+  },
+  {
+   "Group": "Surveillance & privacy",
+   "Match": "Phrase",
+   "Term": "face recognition",
+   "Active": true
+  },
+  {
+   "Group": "When AI fails",
+   "Match": "Phrase",
+   "Term": "driverless",
+   "Notes": "Added 2026-10-29 (release 3, step 3 gate check).",
+   "Active": true
+  },
+  {
+   "Group": "Environment & data centres",
+   "Match": "Phrase",
+   "Term": "data center",
+   "Active": true
+  },
+  {
+   "Group": "Image abuse",
+   "Match": "Phrase",
+   "Term": "face swap",
+   "Active": true
+  },
+  {
+   "Group": "Surveillance & privacy",
+   "Match": "Phrase",
+   "Term": "surveillance",
+   "Active": true
+  },
+  {
+   "Group": "When AI fails",
+   "Match": "Phrase",
+   "Term": "robotaxi",
+   "Notes": "Added 2026-10-29 (release 3, step 3 gate check).",
+   "Active": true
+  },
+  {
+   "Group": "Scams & fraud",
+   "Match": "Phrase",
+   "Term": "ai scam",
+   "Active": true
+  },
+  {
+   "Group": "Image abuse",
+   "Match": "Phrase",
+   "Term": "deepfake",
+   "Active": true
+  },
+  {
+   "Group": "Core",
+   "Match": "Phrase",
+   "Term": "algorithm",
+   "Active": true
+  },
+  {
+   "Group": "Products",
+   "Match": "Phrase",
+   "Term": "gemini",
+   "Active": true
+  },
+  {
+   "Group": "Core",
+   "Match": "Phrase",
+   "Term": "generative",
+   "Active": true
+  },
+  {
+   "Group": "Products",
+   "Match": "Phrase",
+   "Term": "midjourney",
+   "Active": true
+  },
+  {
+   "Group": "Products",
+   "Match": "Phrase",
+   "Term": "perplexity",
+   "Notes": "Added 2026-10-29 (release 3, step 3 gate check).",
+   "Active": true
+  },
+  {
+   "Group": "Image abuse",
+   "Match": "Phrase",
+   "Term": "synthetic media",
+   "Active": true
+  },
+  {
+   "Group": "Bias & discrimination",
+   "Match": "Phrase",
+   "Term": "algorithmic bias",
+   "Active": true
+  },
+  {
+   "Group": "Core",
+   "Match": "Acronym",
+   "Term": "LLM",
+   "Notes": "Whole word, case-sensitive (won't hit 'said'/'email').",
+   "Active": true
+  },
+  {
+   "Group": "AI and war",
+   "Match": "Phrase",
+   "Term": "ai drone",
+   "Notes": "Added 2026-10-29 (release 3, step 3 gate check).",
+   "Active": true
+  },
+  {
+   "Group": "Core",
+   "Match": "Phrase",
+   "Term": "chatbot",
+   "Active": true
+  },
+  {
+   "Group": "Products",
+   "Match": "Phrase",
+   "Term": "character.ai",
+   "Active": true
+  },
+  {
+   "Group": "Core",
+   "Match": "Acronym",
+   "Term": "AGI",
+   "Notes": "Whole word, case-sensitive (won't hit 'said'/'email').",
+   "Active": true
+  },
+  {
+   "Group": "Automated decision making",
+   "Match": "Phrase",
+   "Term": "robodebt",
+   "Active": true
+  },
+  {
+   "Group": "Core",
+   "Match": "Phrase",
+   "Term": "machine learning",
+   "Active": true
+  },
+  {
+   "Group": "Environment & data centres",
+   "Match": "Phrase",
+   "Term": "datacenter",
+   "Notes": "Added 2026-10-29 (release 3, step 3 gate check).",
+   "Active": true
+  },
+  {
+   "Group": "Core",
+   "Match": "Phrase",
+   "Term": "deep learning",
+   "Active": true
+  },
+  {
+   "Group": "Relationships & mental health",
+   "Match": "Phrase",
+   "Term": "ai companion",
+   "Active": true
+  },
+  {
+   "Group": "Products",
+   "Match": "Word",
+   "Term": "Sora",
+   "Notes": "Whole word, case-insensitive.",
+   "Active": true
+  },
+  {
+   "Group": "Relationships & mental health",
+   "Match": "Phrase",
+   "Term": "ai girlfriend",
+   "Active": true
+  },
+  {
+   "Group": "Products",
+   "Match": "Phrase",
+   "Term": "openai",
+   "Active": true
+  },
+  {
+   "Group": "Surveillance & privacy",
+   "Match": "Phrase",
+   "Term": "facial recognition",
+   "Active": true
+  },
+  {
+   "Group": "AI and war",
+   "Match": "Phrase",
+   "Term": "autonomous weapon",
+   "Notes": "Added 2026-10-29 (release 3, step 3 gate check).",
+   "Active": true
+  },
+  {
+   "Group": "Core",
+   "Match": "Acronym",
+   "Term": "AI",
+   "Notes": "Whole word, case-sensitive (won't hit 'said'/'email').",
+   "Active": true
+  },
+  {
+   "Group": "Jobs & livelihoods",
+   "Match": "Phrase",
+   "Term": "replaced by ai",
+   "Active": true
+  },
+  {
+   "Group": "Products",
+   "Match": "Phrase",
+   "Term": "anthropic",
+   "Notes": "Added 2026-10-29 (release 3, step 3 gate check).",
+   "Active": true
+  },
+  {
+   "Group": "Products",
+   "Match": "Phrase",
+   "Term": "copilot",
+   "Active": true
+  },
+  {
+   "Group": "Core",
+   "Match": "Phrase",
+   "Term": "genai",
+   "Active": true
+  },
+  {
+   "Group": "Core",
+   "Match": "Phrase",
+   "Term": "artificial intelligence",
+   "Active": true
+  },
+  {
+   "Group": "Core",
+   "Match": "Acronym",
+   "Term": "GPT",
+   "Notes": "Whole word, case-sensitive (won't hit 'said'/'email').",
+   "Active": true
+  },
+  {
+   "Group": "Products",
+   "Match": "Phrase",
+   "Term": "grok",
+   "Active": true
+  },
+  {
+   "Group": "Environment & data centres",
+   "Match": "Phrase",
+   "Term": "data centre",
+   "Active": true
+  },
+  {
+   "Group": "Core",
+   "Match": "Phrase",
+   "Term": "neural network",
+   "Active": true
+  },
+  {
+   "Group": "Image abuse",
+   "Match": "Phrase",
+   "Term": "ai-generated",
+   "Active": true
+  },
+  {
+   "Group": "Products",
+   "Match": "Phrase",
+   "Term": "claude",
+   "Active": true
+  },
+  {
+   "Group": "Products",
+   "Match": "Phrase",
+   "Term": "clearview",
+   "Active": true
+  },
+  {
+   "Group": "Products",
+   "Match": "Phrase",
+   "Term": "chatgpt",
+   "Active": true
+  },
+  {
+   "Group": "Image abuse",
+   "Match": "Phrase",
+   "Term": "voice clon",
+   "Active": true
+  },
+  {
+   "Group": "Jobs & livelihoods",
+   "Match": "Phrase",
+   "Term": "ai layoffs",
+   "Active": true
+  },
+  {
+   "Group": "Automated decision making",
+   "Match": "Phrase",
+   "Term": "automated decision",
+   "Active": true
+  },
+  {
+   "Group": "Surveillance & privacy",
+   "Match": "Phrase",
+   "Term": "predictive policing",
+   "Active": true
+  },
+  {
+   "Group": "When AI fails",
+   "Match": "Phrase",
+   "Term": "waymo",
+   "Notes": "Added 2026-10-29 (release 3, step 3 gate check).",
+   "Active": true
+  },
+  {
+   "Group": "Image abuse",
+   "Match": "Phrase",
+   "Term": "nudify",
+   "Active": true
+  },
+  {
+   "Group": "When AI fails",
+   "Match": "Phrase",
+   "Term": "self-driving",
+   "Notes": "Added 2026-10-29 (release 3, step 3 gate check).",
+   "Active": true
+  },
+  {
+   "Group": "Core",
+   "Match": "Phrase",
+   "Term": "large language model",
+   "Active": true
+  },
+  {
+   "Group": "Core",
+   "Match": "Phrase",
+   "Term": "automated",
+   "Active": true
+  }
+ ]
+}
