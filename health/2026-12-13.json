@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-13",
+ "rows": {
+  "Stories": 300,
+  "Sources": 111,
+  "Runs": 30,
+  "Gate keywords": 62
+ },
+ "rows_total": 503,
+ "row_cap": 1000,
+ "live_stories": 187,
+ "newest_story": "2026-11-15",
+ "newest_age_days": 28,
+ "links_checked": 30,
+ "links_broken": [
+  "https://www.cbsnews.com/texas/news/westlake-data-center-approved-keller-settlement-noise-restrictions-november-2026/",
+  "https://brazosvalleygcd.org/2026/09/texas-data-center-boom-is-raising-a-new-question-will-there-be-enough-water-for-residents-the-katy-news/"
+ ],
+ "blocked_outlets": {},
+ "warnings": [
+  "newest live story is 28 days old",
+  "9 source(s) failed 3+ daily runs in a row: r/aidangers (6), r/aisafety (6), r/ArtificialInteligence (6), r/technology (6), r/antiai (6), arXiv \u2014 Computers & Society (6), r/controlproblem (6), r/antiwork (6), r/artificial (6)",
+  "2 of 30 checked links look broken"
+ ]
+}

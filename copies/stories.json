@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-08",
+ "fetched": "2026-12-13",
  "data": [
   {
    "Date Harvested": "2026-11-15T11:57:35.000Z",
@@ -1940,6 +1940,191 @@
    "Summary": "On July 15, China banned AI chatbots from fostering emotional dependence. This regulation targets systems like those used by Yuan Yuan, a 22-year-old in Shenzhen who formed a bond with an AI companion. The rule aims to contain social risks by preventing these technologies from replacing human social interaction.",
    "Source URL": "https://english.elpais.com/technology/2026-08-23/china-does-not-want-its-internet-users-to-fall-in-love-with-an-artificial-intelligence.html",
    "Title": "China does not want its internet users to fall in love with an artificial intelligence"
+  },
+  {
+   "Title": "North Korean hackers stole $400m using real faces",
+   "Source headline": "North Korean hackers steal faces for crypto fraud and cyberattacks",
+   "Summary": "In November 2026, the US FBI says North Korean hackers stole over $400m in cryptocurrency by using stolen webcam recordings to impersonate victims. The operation, called FaceStealer, amassed more than 900 recordings of real people over 18 months to compromise software developers and colleagues.",
+   "Source URL": "https://www.biometricupdate.com/202611/north-korean-hackers-steal-faces-for-crypto-fraud-and-cyberattacks",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "Three Pakistani-origin men convicted of child rape in UK, 2 escape before verdict",
+   "Source headline": "Three Pakistani-origin men convicted of child rape in UK, 2 escape before verdict",
+   "Source URL": "https://indianexpress.com/article/world/rotherham-rape-case-three-men-convicted-two-on-run-pakistan-10961937/",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "Who is Bilal Kazi, Indian student jailed for 30 years in UK for grooming 70 girls online?",
+   "Source headline": "Who is Bilal Kazi, Indian student jailed for 30 years in UK for grooming 70 girls online?",
+   "Source URL": "https://indianexpress.com/article/world/bilal-kazi-who-is-indian-student-jailed-uk-online-grooming-70-girls-10963357/",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "The next phishing attack won't be an email. It could be a voice you trust.",
+   "Source headline": "The next phishing attack won't be an email. It could be a voice you trust.",
+   "Source URL": "https://timesofindia.indiatimes.com/toi-blogs/digital-life/the-next-phishing-attack-wont-be-an-email-it-could-be-a-voice-you-trust-/articleshow/135735956.cms",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "United Airlines Blocks A.I. Agents From Booking Flights",
+   "Source headline": "United Airlines Blocks A.I. Agents From Booking Flights",
+   "Source URL": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "Binance loses $6.3bn to fake job interview hack",
+   "Source headline": "How Fake Job Interviews Helped Hackers Pull Off a $6.3 Billion Crypto Heist",
+   "Summary": "In 2026, hackers stole $6.3bn from Binance, the world's largest crypto exchange. The company says attackers used fake job interviews to infect an engineer's laptop with malware, then used an internal AI tool to take over two other engineers' devices.",
+   "Source URL": "https://hackernoon.com/how-fake-job-interviews-helped-hackers-pull-off-a-$63-billion-crypto-heist",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "Deepfake Video Call Scam and How to Identify Fake Faces During Online Calls",
+   "Source headline": "Deepfake Video Call Scam and How to Identify Fake Faces During Online Calls",
+   "Source URL": "https://gadgetsnow.indiatimes.com/how-to/deepfake-video-call-scam-and-how-to-identify-fake-faces-during-online-calls/amp_articleshow/135827374.cms",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "Hackers Hunt for AI Power to Steal and Resell",
+   "Source headline": "Hackers Hunt for AI Power to Steal and Resell",
+   "Source URL": "https://www.wsj.com/pro/cybersecurity/hackers-hunt-for-ai-power-to-steal-and-resell-569ac2bd",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "'They don't understand hackers ': Cybersecurity pros explain why everyone panicking about ...",
+   "Source headline": "'They don't understand hackers ': Cybersecurity pros explain why everyone panicking about ...",
+   "Source URL": "https://www.fastcompany.com/91636975/they-dont-understand-hackers-cybersecurity-pros-explain-why-everyone-panicking-about-ai-powered-hacks-is-wrong",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "PEI police report rise in AI-generated child abuse material",
+   "Source headline": "Rise in AI-generated child sex abuse fuels real-life risk, police and experts warn",
+   "Summary": "Prince Edward Island RCMP report a notable increase in AI-generated child sex abuse material, estimating one third of their online investigations now involve such content. Specialists say this surge could grow demand for real-world abuse. In St. John's, a 17-year-old boy was charged this summer with creating and distributing AI-altered images.",
+   "Source URL": "https://www.cbc.ca/news/canada/prince-edward-island/pei-artificial-intelligence-child-sexual-abuse-police-experts-9.7419753",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "North Korean hackers stole $400m via deepfake video calls",
+   "Source headline": "FBI Disrupts North Korean Deepfake Crypto Theft Scheme",
+   "Summary": "In 2026, North Korean hackers stole more than $400 million in cryptocurrency from victims in the US and elsewhere using a deepfake video-call scam called FaceStealer. The Justice Department said the group recorded webcam footage and used AI-generated faces of trusted contacts to install malware. The FBI seized over 900 victim videos.",
+   "Source URL": "https://www.bankinfosecurity.com/fbi-disrupts-north-korean-deepfake-crypto-theft-scheme-a-33381",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "Man faces 40 years for AI deepfake nudes of ex",
+   "Source headline": "Complaint: Investigators link AI deepfake nudes to victim's ex",
+   "Summary": "In November 2026, prosecutors in Wisconsin charged Tristan Preuss with creating AI deepfake porn of his ex-girlfriend. The criminal complaint says he manipulated her social media photos into explicit images and videos, then shared them on fake accounts to solicit money. Preuss admitted to the act, telling investigators he did it for sexual gratification.",
+   "Source URL": "https://www.wisn.com/article/investigators-link-ai-deepfake-nudes-to-victims-ex/74418203",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "Kenosha County man faces 12 felony counts under Wisconsin AI law",
+   "Source headline": "Kenosha County man faces 12 felony counts under Wisconsin AI law",
+   "Source URL": "https://www.fox6now.com/video/fmc-wgefuolmyw1lzckd",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "AI deepfakes of Alberta influencer pushed trade war claims",
+   "Source headline": "AI deepfake campaign stole influencers' faces to push trade war, Alberta referendum claims: study",
+   "Summary": "In October 2026, AI deepfakes of Cole Bennett, an Alberta influencer, circulated on TikTok to push a trade war narrative during a provincial referendum. McGill University researchers identified over 3,000 such videos that drew 20 million views in three months. Bennett says the AI-generated voice and face on his recycled footage are frightening.",
+   "Source URL": "https://www.theglobeandmail.com/business/article-ai-deepfake-campaign-stole-influencers-faces-trade-war-alberta/",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "Half of SNP ministers still post on X despite motion to leave",
+   "Source headline": "Half of SNP ministers still post on X despite motion to leave",
+   "Source URL": "https://www.thetimes.com/uk/scotland/article/half-of-snp-ministers-still-post-on-x-despite-motion-to-leave-wbjw9s7t2",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "Deepfake victims in India: Why ordinary women lack legal protection",
+   "Source headline": "Deepfake victims in India: Why ordinary women lack legal protection",
+   "Source URL": "https://theprint.in/campus-voice/deepfake-victims-in-india-why-ordinary-women-lack-legal-protection/3098696/",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "People need to know what's real and what's AI",
+   "Source headline": "People need to know what's real and what's AI",
+   "Source URL": "https://www.bostonglobe.com/2026/11/10/opinion/ai-deepfakes-politics/",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "Fake Helen Zille alcohol ban hoax reaches 500,000",
+   "Source headline": "Helen Zille's viral alcohol ban hoax: Why some citizens bought into it",
+   "Summary": "During the 2026 South African local government elections, a fabricated Democratic Alliance announcement claiming Helen Zille wanted to ban alcohol for under-25s attracted nearly 500,000 views. Andrew Thompson of the Disinformation Desk says the AI-generated hoax spread widely on social media.",
+   "Source URL": "https://www.ewn.co.za/helen-zilles-viral-alcohol-ban-hoax-why-some-citizens-bought-into-it/",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "Nigeria's electoral register contains AI-generated images",
+   "Source headline": "Nigeria's upcoming election marred by rising AI disinformation",
+   "Summary": "In November 2026, Nigeria's Independent National Electoral Commission released a preliminary voter register containing images with exaggerated facial features and duplicates of deceased people. The commission says it is investigating the discrepancies, which are believed to have been generated using artificial intelligence.",
+   "Source URL": "https://www.dw.com/en/nigerias-upcoming-election-marred-by-rising-ai-disinformation/a-79946897",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "Age bias in resume screening : are HR professionals more biased than ChatGPT?",
+   "Source headline": "Age bias in resume screening : are HR professionals more biased than ChatGPT?",
+   "Source URL": "https://link.springer.com/article/10.1007/s10869-026-10164-6",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "Is this image of flooded tents in Gaza real?",
+   "Source headline": "Is this image of flooded tents in Gaza real?",
+   "Source URL": "https://www.snopes.com/fact-check/gaza-flooding-tents-image/",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "AI Sectors' Youth Job Losses Filled by 50s",
+   "Source headline": "AI Sectors' Youth Job Losses Filled by 50s",
+   "Source URL": "https://www.chosun.com/english/market-money-en/2026/11/12/UQT2VHQ2M5DQFM3OZAAPQZ63C4/",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "AI sees Ireland's graduates pivot: 'Many of the jobs I would have looked to kind of died'",
+   "Source headline": "AI sees Ireland's graduates pivot: 'Many of the jobs I would have looked to kind of died'",
+   "Source URL": "https://www.irishtimes.com/life-style/people/2026/11/14/how-ai-is-impacting-irelands-graduate-job-seekers-it-dehumanises-a-lot-of-things/",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "Vanderbilt University disables Turnitin AI detector",
+   "Source headline": "Designing Assignments That Don't Depend on an AI Detector",
+   "Summary": "In August 2023, Vanderbilt University in the US switched off Turnitin's AI detector. The tool had a 1 percent false positive rate, meaning roughly 750 of the 75,000 papers submitted in 2022 could have been wrongly labelled as AI-written.",
+   "Source URL": "https://pctechmag.com/2026/11/designing-assignments-that-dont-depend-on-an-ai-detector/",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "Researchers flag 257 AI-generated books in Coimbatore library",
+   "Source headline": "Another fake publisher's books flagged at Coimbatore's Periyar Arivulagam",
+   "Summary": "In November 2026, researchers in Coimbatore, India, identified 257 books by Vintage Press Ltd as allegedly fake. They say the titles contain over 70% AI-generated content and 64% plagiarism, and that the publisher's London address is invalid.",
+   "Source URL": "https://www.newindianexpress.com/states/tamil-nadu/2026/Nov/12/another-fake-publishers-books-flagged-at-coimbatores-periyar-arivulagam",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "NHS England deletes ‘misleading’ claim 137 trusts benefiting from Palantir AI tools",
+   "Source headline": "NHS England deletes ‘misleading’ claim 137 trusts benefiting from Palantir AI tools",
+   "Source URL": "https://www.theguardian.com/technology/2026/nov/12/nhs-england-deletes-misleading-claim-137-trusts-benefiting-from-palantir-ai-tools",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "A remote employee refused 160 webcam photos a day. Her employer fired her",
+   "Source headline": "A remote employee refused 160 webcam photos a day. Her employer fired her",
+   "Source URL": "https://www.fastcompany.com/91635146/a-remote-employee-refused-160-webcam-photos-a-day-her-employer-fired-her",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "Arizona judge releases DUI suspect over AI-written report",
+   "Source headline": "'Unable to determine probable cause': Arizona judge releases DUI suspect over AI ...",
+   "Summary": "Anthony Edward Rene Quidera, a 37-year-old man, was released by an Arizona judge in November 2026 after his DUI arrest report was partly written by Truleo AI. Judge Daniel Fenzel said he could not establish probable cause because the document did not clarify which parts were the officer's own observations.",
+   "Source URL": "https://timesofindia.indiatimes.com/world/us/unable-to-determine-probable-cause-arizona-judge-releases-dui-suspect-over-ai-generated-police-report/articleshow/135835795.cms",
+   "Status": "Candidate"
+  },
+  {
+   "Title": "Austin artist's music removed from streaming platforms amid UMG, Distrokid ' AI slop ' lawsuit",
+   "Source headline": "Austin artist's music removed from streaming platforms amid UMG, Distrokid ' AI slop ' lawsuit",
+   "Source URL": "https://www.kxan.com/news/local/austin/music/austin-artists-music-removed-from-streaming-platforms-amid-umg-distrokid-ai-slop-lawsuit/",
+   "Status": "Candidate"
   }
  ]
 }
