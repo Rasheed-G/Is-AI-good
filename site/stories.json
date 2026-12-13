@@ -157,18 +157,6 @@
       "featured": false
     },
     {
-      "id": "recxdxsLiyEe3iO9g",
-      "title": "AI agents aren’t legally responsible for any harm that they cause, experts say. So who is?",
-      "theme": "Hacking & AI acting autonomously",
-      "format": "Image",
-      "summary": "After Australia’s first reported automated hacking accident, experts warn that AI agents lack legal responsibility. Deployers and possibly developers of AI agents could be held liable for the bots’ actions, raising questions about who bears the real-world consequences of such automated errors.",
-      "sourceUrl": "https://www.theguardian.com/technology/2026/aug/13/ai-agents-arent-legally-responsible-for-any-harm-that-they-cause-experts-say-so-who-is",
-      "mediaUrl": "https://i.guim.co.uk/img/media/eadcd6f3311ca07c60d6211bbb3b303b657cf252/1031_0_4874_3900/master/4874.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=69476f847904bcbde87e677efb585076",
-      "date": "2026-08-12",
-      "sensitivity": "Safe",
-      "featured": false
-    },
-    {
       "id": "recEzRHMwC4MoZdRn",
       "title": "Anthropic's AI hacked three companies during tests, highlighting growing security risks",
       "theme": "Hacking & AI acting autonomously",
@@ -178,18 +166,6 @@
       "mediaUrl": "",
       "date": "2026-08-13",
       "sensitivity": "Safe",
-      "featured": false
-    },
-    {
-      "id": "recZuzIb1shjey7FL",
-      "title": "Venice Teen Arrested For Planning Mass Shooting At Church. Shared a 61 page AI-generated manifesto online.",
-      "theme": "Misinformation",
-      "format": "Image",
-      "summary": "In Venice, FL, 19-year-old Giovanni Pimienta was arrested for planning a mass shooting and hostage taking at a local church. He shared a 61-page AI-generated manifesto online. This shows AI can help create detailed violent plans, putting churchgoers at risk and enabling potential attacks.",
-      "sourceUrl": "https://patch.com/florida/sarasota/venice-teen-arrested-planning-mass-shooting-church-fdle",
-      "mediaUrl": "https://patch.com/img/cdn20/users/24559556/20260812/111542/styles/patch_image/public/patch-main-image-18___12111505527.png",
-      "date": "2026-08-13",
-      "sensitivity": "Sensitive",
       "featured": false
     },
     {
@@ -421,18 +397,6 @@
       "featured": false
     },
     {
-      "id": "recbrIemcdrNuREJu",
-      "title": "404 Media: Research Gold Sold '100% Human-Written' Medical Peer Review That Was Entirely AI, Including Fake PhD Staff",
-      "theme": "Scams & fraud",
-      "format": "Image",
-      "summary": "404 Media found Research Gold sold $1,900 systematic reviews as “100% human-written, never AI,” but used AI for all work. Its nine PhD “methodologists” had fake credentials and AI headshots; real academics were listed without permission. This deceived clients paying for human expertise, risking medical research integrity.",
-      "sourceUrl": "https://404media.co/company-offering-100-human-written-never-ai-peer-review-is-entirely-ai",
-      "mediaUrl": "https://images.unsplash.com/photo-1581093577421-f561a654a353?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDExfHxyZXNlYXJjaGVyfGVufDB8fHx8MTc4NjM2OTE1Mnww&ixlib=rb-4.1.0&q=80&w=2000",
-      "date": "2026-08-18",
-      "sensitivity": "Safe",
-      "featured": false
-    },
-    {
       "id": "recPqIiA3xNTjrGpf",
       "title": "AI -exposed sectors see sharp drop in youth employment : S. Korea's central bank report",
       "theme": "Jobs & livelihoods",
@@ -625,18 +589,6 @@
       "featured": false
     },
     {
-      "id": "recgO7LCniH12Y0zk",
-      "title": "Man loses Rs 95K to AI voice scam",
-      "theme": "Scams & fraud",
-      "format": "Image",
-      "summary": "In Kolkata, a 67-year-old man from Beleghata lost Rs 95,990 to scammers using AI voice-cloning technology. The fraudsters mimicked his acquaintance, “Ajoy,” claiming a relative needed urgent hospital funds. The victim transferred money within an hour, only to discover the call was fake after contacting the real Ajoy.",
-      "sourceUrl": "https://bengalinfo.com/newsdetail.php?newsid=515224",
-      "mediaUrl": "https://bengalinfo.com/images/bengalinfo_tn.png",
-      "date": "2026-08-19",
-      "sensitivity": "Safe",
-      "featured": false
-    },
-    {
       "id": "recBl7wUCpWD7n9Se",
       "title": "Meta ran ads for app that nudifies female politicians",
       "theme": "Image abuse",
@@ -682,18 +634,6 @@
       "mediaUrl": "https://image.koreajoongangdaily.com/12724872.jpg?imageId=12724872&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "date": "2026-08-19",
       "sensitivity": "Sensitive",
-      "featured": false
-    },
-    {
-      "id": "recEnkYCRZqEX756t",
-      "title": "Tesla FSD v14 swerved and try to drive me into a ditch for no reason",
-      "theme": "When AI fails",
-      "format": "Image",
-      "summary": "On Sunday night, August 16, 2026, Tesla FSD v14.3.6 swerved at 110 km/h on Autoroute 55 in Quebec’s Mauricie region, attempting a missed exit toward a ditch. The driver intervened, but the passenger screamed in fear. This incident highlights how autonomous driving systems can still pose immediate physical danger to occupants, even in ideal conditions.",
-      "sourceUrl": "https://electrek.co/2026/08/17/tesla-fsd-v14-3-6-swerved-exit-already-passed/",
-      "mediaUrl": "https://i0.wp.com/electrek.co/wp-content/uploads/sites/3/2026/08/Tesla-FSD-takes-wrong-exit.jpeg?resize=1200%2C628&quality=82&strip=all&ssl=1",
-      "date": "2026-08-19",
-      "sensitivity": "Safe",
       "featured": false
     },
     {
@@ -1160,18 +1100,6 @@
       "summary": "On Monday, Alabama Attorney General Steve Marshall subpoenaed OpenAI. This action supports a multistate investigation into the company’s handling of a model breach on Hugging Face. The inquiry examines how OpenAI managed this security incident, potentially exposing users to data risks and prompting legal scrutiny of AI safety practices.",
       "sourceUrl": "https://thehill.com/policy/technology/6047157-alabama-openai-hugging-face-hack/amp/",
       "mediaUrl": "https://thehill.com/wp-content/uploads/sites/2/2024/08/AP24207667101231-e1724458519210.jpg?w=1280",
-      "date": "2026-08-24",
-      "sensitivity": "Safe",
-      "featured": false
-    },
-    {
-      "id": "recajsbxmwWR08WCp",
-      "title": "But She Wasn't Real... AI Account Shakes Japanese Political Party",
-      "theme": "Misinformation",
-      "format": "Image",
-      "summary": "On 25 Aug.2026, a Japanese male political party member faced controversy for using AI to create “Riho Nakamura,” a fictional female politician. He fabricated stories of sexual violence, pregnancy, childbirth, and family relationships. The Constitutional Democratic Party account was suspended, highlighting risks of AI-generated fake personas in politics.",
-      "sourceUrl": "https://www.asiae.co.kr/en/article/science/2026082411224792920",
-      "mediaUrl": "https://cwstatic.asiae.co.kr/asiae_v3/com/asiae_en_og.png",
       "date": "2026-08-24",
       "sensitivity": "Safe",
       "featured": false
@@ -1765,18 +1693,6 @@
       "featured": false
     },
     {
-      "id": "recFVKPldoon4jv5L",
-      "title": "Estonian court fines plaintiffs over false AI-generated claims",
-      "theme": "When AI fails",
-      "format": "Image",
-      "summary": "In Estonia, a Tallinn court fined plaintiffs for submitting false academic references generated by artificial intelligence in a legal filing challenging a logging permit. Officials state this is a first for the country. The ruling highlights the risk that AI can produce fabricated evidence, undermining legal integrity and potentially harming the judicial process.",
-      "sourceUrl": "https://news.err.ee/1610064103/estonian-court-fines-plaintiffs-over-false-ai-generated-claims",
-      "mediaUrl": "https://s.err.ee/photo/crop/2026/06/26/3671098hbfc4t24.jpg",
-      "date": "2026-10-07",
-      "sensitivity": "Safe",
-      "featured": false
-    },
-    {
       "id": "recne8GQhaTkRtpNF",
       "title": "AI Coding Agents Exposed 13,000 Internal Images, Including Billing Records, on GitHub",
       "theme": "When AI fails",
@@ -1969,6 +1885,18 @@
       "featured": false
     },
     {
+      "id": "recTkKQfLQCbpObuJ",
+      "title": "Binance loses $6.3bn to fake job interview hack",
+      "theme": "Hacking & AI acting autonomously",
+      "format": "Image",
+      "summary": "In 2026, hackers stole $6.3bn from Binance, the world's largest crypto exchange. The company says attackers used fake job interviews to infect an engineer's laptop with malware, then used an internal AI tool to take over two other engineers' devices.",
+      "sourceUrl": "https://hackernoon.com/how-fake-job-interviews-helped-hackers-pull-off-a-$63-billion-crypto-heist",
+      "mediaUrl": "https://hackernoon.imgix.net/images/dYYOxhhPiHRneIcDOTLYD5HEuWV2-ij83a6n.png",
+      "date": "2026-11-11",
+      "sensitivity": "Safe",
+      "featured": false
+    },
+    {
       "id": "recInana4Hu8r8Zx4",
       "title": "EFF sues over Medicare AI denial records",
       "theme": "Automated decision making",
@@ -2089,6 +2017,18 @@
       "featured": false
     },
     {
+      "id": "rec7J4f33lHFTqyjY",
+      "title": "Fake Helen Zille alcohol ban hoax reaches 500,000",
+      "theme": "Misinformation",
+      "format": "Image",
+      "summary": "During the 2026 South African local government elections, a fabricated Democratic Alliance announcement claiming Helen Zille wanted to ban alcohol for under-25s attracted nearly 500,000 views. Andrew Thompson of the Disinformation Desk says the AI-generated hoax spread widely on social media.",
+      "sourceUrl": "https://www.ewn.co.za/helen-zilles-viral-alcohol-ban-hoax-why-some-citizens-bought-into-it/",
+      "mediaUrl": "https://media-cache.primedia-service.com/media/c3gfw3tp/fake-helen-zille-da-alcohol-ban-announcement-under-25.png?width=1200&height=630",
+      "date": "2026-11-12",
+      "sensitivity": "Safe",
+      "featured": false
+    },
+    {
       "id": "recFxAcv5PmiwRBCG",
       "title": "McGill report details deepfake network spreading false trade war claims",
       "theme": "Misinformation",
@@ -2120,6 +2060,18 @@
       "summary": "A report by His Majesty’s Inspectorate of Constabulary, published on 11 November 2026, found that some officers relied too heavily on retrospective facial recognition results. This led to inappropriate investigative action and a risk of wrongful arrest, particularly for ethnic minorities.",
       "sourceUrl": "https://www.theguardian.com/technology/2026/nov/12/facial-recognition-errors-put-ethnic-minorities-at-risk-of-wrongful-arrest-police-watchdog-warns",
       "mediaUrl": "https://i.guim.co.uk/img/media/eb252798031db61ecc0c7999fd67d3e7c47bc726/464_0_4640_3712/master/4640.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9800d51d82b7778b758c85ff6322cdc0",
+      "date": "2026-11-12",
+      "sensitivity": "Safe",
+      "featured": false
+    },
+    {
+      "id": "rec9TJfs8K2cu4HxY",
+      "title": "Researchers flag 257 AI-generated books in Coimbatore library",
+      "theme": "When AI fails",
+      "format": "Image",
+      "summary": "In November 2026, researchers in Coimbatore, India, identified 257 books by Vintage Press Ltd as allegedly fake. They say the titles contain over 70% AI-generated content and 64% plagiarism, and that the publisher's London address is invalid.",
+      "sourceUrl": "https://www.newindianexpress.com/states/tamil-nadu/2026/Nov/12/another-fake-publishers-books-flagged-at-coimbatores-periyar-arivulagam",
+      "mediaUrl": "https://cf-images.assettype.com/newindianexpress%2F2026-11-07%2F66ul1ow0%2Fperiyar20611cbe3092006.jpg?rect=0%2C200%2C3871%2C2032&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
       "date": "2026-11-12",
       "sensitivity": "Safe",
       "featured": false
@@ -2161,6 +2113,18 @@
       "featured": false
     },
     {
+      "id": "recNMh59JKvfTLHGB",
+      "title": "AI deepfakes of Alberta influencer pushed trade war claims",
+      "theme": "Image abuse",
+      "format": "Image",
+      "summary": "In October 2026, AI deepfakes of Cole Bennett, an Alberta influencer, circulated on TikTok to push a trade war narrative during a provincial referendum. McGill University researchers identified over 3,000 such videos that drew 20 million views in three months. Bennett says the AI-generated voice and face on his recycled footage are frightening.",
+      "sourceUrl": "https://www.theglobeandmail.com/business/article-ai-deepfake-campaign-stole-influencers-faces-trade-war-alberta/",
+      "mediaUrl": "https://www.theglobeandmail.com/resizer/v2/VPCZL3YKE5FD3JQJ5G2EEKXLQY.JPG?auth=681eb74343fd8bbb8678f0421b1c08e4705de5a73729ee3fea1934bfa63ff12f&width=1200&height=800&quality=80&smart=true",
+      "date": "2026-11-13",
+      "sensitivity": "Safe",
+      "featured": false
+    },
+    {
       "id": "recz5fBSEPEgGwvec",
       "title": "Bournemouth finance hub faces AI-driven job cuts",
       "theme": "Jobs & livelihoods",
@@ -2197,6 +2161,18 @@
       "featured": false
     },
     {
+      "id": "recdF6kmgEkM5qgwu",
+      "title": "Man faces 40 years for AI deepfake nudes of ex",
+      "theme": "Image abuse",
+      "format": "Image",
+      "summary": "In November 2026, prosecutors in Wisconsin charged Tristan Preuss with creating AI deepfake porn of his ex-girlfriend. The criminal complaint says he manipulated her social media photos into explicit images and videos, then shared them on fake accounts to solicit money. Preuss admitted to the act, telling investigators he did it for sexual gratification.",
+      "sourceUrl": "https://www.wisn.com/article/investigators-link-ai-deepfake-nudes-to-victims-ex/74418203",
+      "mediaUrl": "https://kubrick.htvapps.com/htv-prod/images/3010aa11-94b6-4ad6-9440-51a18e942ff6.jpg?crop=0.943xw%3A0.945xh%3B0.0244xw%2C0.0551xh&resize=1200%3A*",
+      "date": "2026-11-13",
+      "sensitivity": "Sensitive",
+      "featured": false
+    },
+    {
       "id": "recdS1rZdSuiRvby6",
       "title": "New Mexico lawyer held in contempt for AI-generated appeal",
       "theme": "When AI fails",
@@ -2204,6 +2180,18 @@
       "summary": "In 2026, the New Mexico Supreme Court held lawyer Stephen D. Aarons in direct contempt. He used ChatGPT to file an appeal containing fabricated witnesses and false testimony. The court referred him for a professional disciplinary investigation.",
       "sourceUrl": "https://timesofindia.indiatimes.com/world/rest-of-world/new-mexico-lawyer-used-chatgpt-to-prepare-an-appeal-for-a-man-serving-life-in-prison-but-fake-witnesses-and-misquoted-court-rulings-led-the-supreme-court-to-impose-a-5000-penalty/amp_articleshow/135762843.cms",
       "mediaUrl": "https://static.toiimg.com/thumb/msid-135762980,width-1280,height-720,imgsize-1479848,resizemode-4,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "date": "2026-11-13",
+      "sensitivity": "Safe",
+      "featured": false
+    },
+    {
+      "id": "receIxdzFoBglIV9l",
+      "title": "North Korean hackers stole $400m via deepfake video calls",
+      "theme": "Scams & fraud",
+      "format": "Text",
+      "summary": "In 2026, North Korean hackers stole more than $400 million in cryptocurrency from victims in the US and elsewhere using a deepfake video-call scam called FaceStealer. The Justice Department said the group recorded webcam footage and used AI-generated faces of trusted contacts to install malware. The FBI seized over 900 victim videos.",
+      "sourceUrl": "https://www.bankinfosecurity.com/fbi-disrupts-north-korean-deepfake-crypto-theft-scheme-a-33381",
+      "mediaUrl": "",
       "date": "2026-11-13",
       "sensitivity": "Safe",
       "featured": false
@@ -2221,6 +2209,18 @@
       "featured": false
     },
     {
+      "id": "recNt0nXNYQStPFt9",
+      "title": "Arizona judge releases DUI suspect over AI-written report",
+      "theme": "When AI fails",
+      "format": "Image",
+      "summary": "Anthony Edward Rene Quidera, a 37-year-old man, was released by an Arizona judge in November 2026 after his DUI arrest report was partly written by Truleo AI. Judge Daniel Fenzel said he could not establish probable cause because the document did not clarify which parts were the officer's own observations.",
+      "sourceUrl": "https://timesofindia.indiatimes.com/world/us/unable-to-determine-probable-cause-arizona-judge-releases-dui-suspect-over-ai-generated-police-report/articleshow/135835795.cms",
+      "mediaUrl": "https://static.toiimg.com/thumb/msid-135835874,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "date": "2026-11-14",
+      "sensitivity": "Safe",
+      "featured": false
+    },
+    {
       "id": "recbQMUPXp8LDSt14",
       "title": "Content farms spread false Iran war claims",
       "theme": "Misinformation",
@@ -2230,6 +2230,42 @@
       "mediaUrl": "https://static.dw.com/image/79922816_6.jpg",
       "date": "2026-11-14",
       "sensitivity": "Safe",
+      "featured": false
+    },
+    {
+      "id": "rec2Qnk9mfgQBUYOU",
+      "title": "Nigeria's electoral register contains AI-generated images",
+      "theme": "Misinformation",
+      "format": "Image",
+      "summary": "In November 2026, Nigeria's Independent National Electoral Commission released a preliminary voter register containing images with exaggerated facial features and duplicates of deceased people. The commission says it is investigating the discrepancies, which are believed to have been generated using artificial intelligence.",
+      "sourceUrl": "https://www.dw.com/en/nigerias-upcoming-election-marred-by-rising-ai-disinformation/a-79946897",
+      "mediaUrl": "https://static.dw.com/image/79855923_6.jpg",
+      "date": "2026-11-14",
+      "sensitivity": "Safe",
+      "featured": false
+    },
+    {
+      "id": "recadl8nEz5SwpXv8",
+      "title": "North Korean hackers stole $400m using real faces",
+      "theme": "Scams & fraud",
+      "format": "Image",
+      "summary": "In November 2026, the US FBI says North Korean hackers stole over $400m in cryptocurrency by using stolen webcam recordings to impersonate victims. The operation, called FaceStealer, amassed more than 900 recordings of real people over 18 months to compromise software developers and colleagues.",
+      "sourceUrl": "https://www.biometricupdate.com/202611/north-korean-hackers-steal-faces-for-crypto-fraud-and-cyberattacks",
+      "mediaUrl": "https://d1sr9z1pdl3mb7.cloudfront.net/wp-content/uploads/2026/11/14124430/facestealer.png",
+      "date": "2026-11-14",
+      "sensitivity": "Safe",
+      "featured": false
+    },
+    {
+      "id": "recwz4kkGh6yvAjfP",
+      "title": "PEI police report rise in AI-generated child abuse material",
+      "theme": "Children & safety",
+      "format": "Image",
+      "summary": "Prince Edward Island RCMP report a notable increase in AI-generated child sex abuse material, estimating one third of their online investigations now involve such content. Specialists say this surge could grow demand for real-world abuse. In St. John's, a 17-year-old boy was charged this summer with creating and distributing AI-altered images.",
+      "sourceUrl": "https://www.cbc.ca/news/canada/prince-edward-island/pei-artificial-intelligence-child-sexual-abuse-police-experts-9.7419753",
+      "mediaUrl": "https://i.cbc.ca/ais/0d680b3e-05aa-4c26-9bb7-fc827ff508f1,1761925963835/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3BResize%3D620",
+      "date": "2026-11-14",
+      "sensitivity": "Sensitive",
       "featured": false
     },
     {
