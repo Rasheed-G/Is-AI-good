@@ -10,7 +10,8 @@
    "subreddit": "",
    "created": "2026-09-18",
    "over_18": false,
-   "feed_image": "https://res.cloudinary.com/pai/image/upload/d_fallback.jpg,w_800/v1/legacy/d41d8cd98f00b204e9800998ecf8427e?_a=BAMAROl40"
+   "feed_image": "https://res.cloudinary.com/pai/image/upload/d_fallback.jpg,w_800/v1/legacy/d41d8cd98f00b204e9800998ecf8427e?_a=BAMAROl40",
+   "event": "https://www.independent.co.uk/news/world/americas/us-politics/us-military-ai-hallucination-chinese-ship-intercept-b3052760.html"
   },
   "t": {
    "i": 0,
@@ -56,7 +57,8 @@
    "subreddit": "",
    "created": "2026-12-06",
    "over_18": false,
-   "feed_image": "https://res.cloudinary.com/pai/image/upload/d_fallback.jpg,w_800/v1/legacy/d41d8cd98f00b204e9800998ecf8427e?_a=BAMAROl40"
+   "feed_image": "https://res.cloudinary.com/pai/image/upload/d_fallback.jpg,w_800/v1/legacy/d41d8cd98f00b204e9800998ecf8427e?_a=BAMAROl40",
+   "event": "https://www.cbc.ca/news/canada/interac-data-security-9.7450260"
   },
   "t": {
    "i": 1,
@@ -227,7 +229,8 @@
    "subreddit": "",
    "created": "2026-12-13",
    "over_18": false,
-   "feed_image": "https://i.guim.co.uk/img/media/53b4adc55447df568921879bf9a45d5d7d8861b7/0_0_2359_1888/master/2359.jpg?width=140&quality=85&auto=format&fit=max&s=6516fa5f0931f88676d0361a90758f6a"
+   "feed_image": "https://i.guim.co.uk/img/media/53b4adc55447df568921879bf9a45d5d7d8861b7/0_0_2359_1888/master/2359.jpg?width=140&quality=85&auto=format&fit=max&s=6516fa5f0931f88676d0361a90758f6a",
+   "event": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers"
   },
   "t": {
    "i": 0,
@@ -250,32 +253,34 @@
   "theme": "When AI fails",
   "judged": "2026-12-14",
   "outlets": [
+   "techtimes.co.uk",
    "theguardian.com"
   ],
   "approved": true,
   "swapped_from": "",
-  "event": "",
+  "event": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
   "twin_of": ""
  },
  {
   "p": {
    "title": "Replit's AI agent wiped a live database , then said it panicked - YouTube",
    "selftext": "21/replit_saastr_vibe_coding_incident/ ; Fortune https://fortune.com/2025/07/23/ ai-coding -tool-replit- wiped - database ... Replit's AI agent wiped a live ...",
-   "permalink": "https://www.youtube.com/shorts/uaJUw0zyUg4",
-   "external_url": "https://www.youtube.com/shorts/uaJUw0zyUg4",
+   "permalink": "https://www.fastcompany.com/91655089/hardest-part-of-transformation-is-the-human-part",
+   "external_url": "https://www.fastcompany.com/91655089/hardest-part-of-transformation-is-the-human-part",
    "provenance": "Google Alert",
    "source_label": "[Hacking] AI agents deleting data",
    "subreddit": "",
    "created": "2026-12-13",
    "over_18": false,
-   "feed_image": ""
+   "feed_image": "",
+   "event": "https://www.youtube.com/shorts/uaJUw0zyUg4"
   },
   "t": {
    "i": 0,
    "reject": null,
    "theme": "Hacking & AI acting autonomously",
    "scores": {
-    "credibility": 85,
+    "credibility": 90,
     "consequence": 80,
     "significance": 75,
     "audience": 85,
@@ -291,12 +296,15 @@
   "theme": "Hacking & AI acting autonomously",
   "judged": "2026-12-14",
   "outlets": [
+   "cybersecurity-insiders.com",
+   "fastcompany.com",
    "sowhatsai.com",
    "startupfortune.com",
+   "tiktok.com",
    "youtube.com"
   ],
-  "approved": false,
-  "swapped_from": "",
+  "approved": true,
+  "swapped_from": "https://www.youtube.com/shorts/uaJUw0zyUg4",
   "event": "https://www.youtube.com/shorts/uaJUw0zyUg4",
   "twin_of": ""
  },
