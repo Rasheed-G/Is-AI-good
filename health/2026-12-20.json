@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-20",
+ "rows": {
+  "Stories": 310,
+  "Sources": 111,
+  "Runs": 34,
+  "Gate keywords": 62
+ },
+ "rows_total": 517,
+ "row_cap": 1000,
+ "live_stories": 190,
+ "newest_story": "2026-12-13",
+ "newest_age_days": 7,
+ "links_checked": 30,
+ "links_broken": [],
+ "blocked_outlets": {
+  "reuters.com": [
+   4,
+   4
+  ],
+  "forbes.com": [
+   5,
+   4
+  ],
+  "facebook.com": [
+   8,
+   8
+  ],
+  "mlq.ai": [
+   8,
+   8
+  ],
+  "newsnationnow.com": [
+   3,
+   3
+  ],
+  "cybersecuritynews.com": [
+   3,
+   3
+  ]
+ },
+ "warnings": [
+  "9 source(s) failed 3+ daily runs in a row: r/aidangers (13), r/aisafety (13), r/ArtificialInteligence (13), r/technology (13), r/antiai (13), arXiv \u2014 Computers & Society (13), r/controlproblem (13), r/antiwork (13), r/artificial (13)",
+  "6 outlet(s) blocked our reader on most pages this week: facebook.com (8 of 8), mlq.ai (8 of 8), reuters.com (4 of 4), forbes.com (4 of 5), newsnationnow.com (3 of 3), cybersecuritynews.com (3 of 3)"
+ ]
+}
