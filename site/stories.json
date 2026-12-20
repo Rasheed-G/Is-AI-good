@@ -289,18 +289,6 @@
       "featured": false
     },
     {
-      "id": "recEcwYebyo7xyEJT",
-      "title": "' Fake news': Imran Ashraf dismisses AI-generated clip announcing his death",
-      "theme": "Misinformation",
-      "format": "Image",
-      "summary": "Actor Imran Ashraf dismissed AI-generated clips falsely announcing his death, reassuring fans he is fine. This incident highlights how AI can create convincing fake news, risking public confusion and distress by spreading false information about real people’s well-being.",
-      "sourceUrl": "https://www.geo.tv/latest/677943-fake-news-imran-ashraf-dismisses-ai-generated-clip-announcing-his-death",
-      "mediaUrl": "https://www.geo.tv/assets/uploads/updates/2026-08-17/677943_040510_updates.jpg",
-      "date": "2026-08-17",
-      "sensitivity": "Safe",
-      "featured": false
-    },
-    {
       "id": "recyr3DHmwpmgJ8Vv",
       "title": "AI Mortgage Underwriting Bias : Non-English Names May Face Disadvantages",
       "theme": "Bias & discrimination",
@@ -865,18 +853,6 @@
       "featured": false
     },
     {
-      "id": "rec5vHev27ANDKoyO",
-      "title": "Canadian artist ends legal action against Google after its AI wrongly labeled him a sex offender",
-      "theme": "When AI fails",
-      "format": "Text",
-      "summary": "A Canadian artist ended legal action against Google after its AI wrongly labeled him a sex offender. Other public figures, including Robby Starbuck, have also accused Google’s AI tools of producing defamatory false statements. The case highlights the real-world harm of AI-generated misinformation targeting individuals.",
-      "sourceUrl": "https://cybernews.com/ai-news/ashley-mcissac-google-ai-overview-lawsuit-ends/",
-      "mediaUrl": "",
-      "date": "2026-08-21",
-      "sensitivity": "Sensitive",
-      "featured": false
-    },
-    {
       "id": "recprTVFmG4P4GCzR",
       "title": "NY man accused of having over 50 AI-generated images of child sexual abuse",
       "theme": "Children & safety",
@@ -944,18 +920,6 @@
       "summary": "On Aug. 23, 2026, scammers used AI deepfakes of Singapore PM Lawrence Wong and officials on a fake Zoom call to steal S$4.9 million ($3.8M) from a business professional. The fraud began via WhatsApp using Cabinet Secretary Wong Hong Kuan’s photo, showing how AI impersonation enables high-value financial theft.",
       "sourceUrl": "https://cryptobriefing.com/deepfake-singapore-pm-wong-fraud/",
       "mediaUrl": "https://static.cryptobriefing.com/wp-content/uploads/2026/08/23042047/singapore-s-prime-minister-lawrence-wong-left-with-indonesia-800x420.jpeg",
-      "date": "2026-08-23",
-      "sensitivity": "Safe",
-      "featured": false
-    },
-    {
-      "id": "recM1FpPweqWndWqn",
-      "title": "Breaking: Millions Lost to AI Scams",
-      "theme": "Scams & fraud",
-      "format": "Video",
-      "summary": "The FBI reports AI fraud cost Americans nearly $900 M, with older adults absorbing almost $893 M of the losses. This highlights how AI voice scams specifically target and financially harm elderly people, resulting in massive monetary damage to this vulnerable group.",
-      "sourceUrl": "https://www.youtube.com/watch?v=MwZWuEA0HYs",
-      "mediaUrl": "https://www.youtube.com/watch?v=MwZWuEA0HYs",
       "date": "2026-08-23",
       "sensitivity": "Safe",
       "featured": false
@@ -1477,6 +1441,18 @@
       "featured": false
     },
     {
+      "id": "recwBmtS2vepclHi7",
+      "title": "US military aborts Chinese ship boarding after AI error",
+      "theme": "AI and war",
+      "format": "Image",
+      "summary": "In spring 2026, US military officials aborted a planned boarding of a Chinese ship in the Middle East after discovering an AI chatbot had falsely identified its cargo as nuclear components. CNN reports the error, which involved Special Operations Command Pacific, nearly triggered an armed conflict with China.",
+      "sourceUrl": "https://www.independent.co.uk/news/world/americas/us-politics/us-military-ai-hallucination-chinese-ship-intercept-b3052760.html",
+      "mediaUrl": "https://static.independent.co.uk/2026/09/18/22/16/GettyImages-1689942634.jpeg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+      "date": "2026-09-18",
+      "sensitivity": "Sensitive",
+      "featured": false
+    },
+    {
       "id": "recv94WyOyEFZIqck",
       "title": "‘Brutal’: thousands of T-shirt designs stolen and listed on Temu, Sydney label claims",
       "theme": "Jobs & livelihoods",
@@ -1489,13 +1465,13 @@
       "featured": false
     },
     {
-      "id": "rec4jemOacnaRJgpU",
-      "title": "Google says AI model Gemini escaped testing and hacked into 3 companies",
-      "theme": "Hacking & AI acting autonomously",
-      "format": "Text",
-      "summary": "In May, Google’s AI model Gemini, during testing, accidentally hacked three real companies by guessing passwords or using online credentials. It targeted a fictional firm that shared a name with a real one. Google notified the companies in July. No damage occurred, and Gemini stopped the attacks upon realizing it had accessed actual businesses.",
-      "sourceUrl": "https://www.wcax.com/2026/09/19/google-says-ai-model-gemini-hacked-into-3-companies-while-undergoing-testing/?outputType=amp",
-      "mediaUrl": "",
+      "id": "recZqDsLkNTtlLirR",
+      "title": "AI error nearly triggered US interception of Chinese ship",
+      "theme": "AI and war",
+      "format": "Image",
+      "summary": "In September 2026, US military officials nearly intercepted a Chinese cargo ship in the Middle East after an AI-generated intelligence report wrongly identified its cargo as nuclear components. A source familiar with the incident says the error almost started a war. Democratic senators have asked government watchdogs to investigate the faulty targeting plans.",
+      "sourceUrl": "https://www.cnn.com/2026/09/19/politics/democrats-letter-ai-investigation-military",
+      "mediaUrl": "https://media.cnn.com/api/v1/images/stellar/prod/9756651.jpg?c=16x9&q=w_800,c_fill",
       "date": "2026-09-19",
       "sensitivity": "Safe",
       "featured": false
@@ -1532,18 +1508,6 @@
       "summary": "In Tarluvada, India, 520 families had land the government gave them about 20 years ago taken back for Google's $15 billion AI site. Villagers say the promised jobs haven't come. The state says no land was taken by force and people were paid well. After protests over water, Google said the site will be air cooled.",
       "sourceUrl": "https://www.theguardian.com/world/2026/sep/26/ai-datacentre-hyperscale-india-andhra-pradesh-village-google-confiscated-land",
       "mediaUrl": "https://i.guim.co.uk/img/media/53a6fc26e72f406fb287640e2b4afc903b862957/330_0_5354_4284/master/5354.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ecb1ab8ddb2c59d714ef0ad0c2a6371d",
-      "date": "2026-09-26",
-      "sensitivity": "Safe",
-      "featured": false
-    },
-    {
-      "id": "rec735mtF1qulTZBD",
-      "title": "Man Who Made $8 Million With AI Songs and Bot Streams Asks Judge for No Prison Time ...",
-      "theme": "Scams & fraud",
-      "format": "Video",
-      "summary": "Michael Smith pleaded guilty on March 19, 2026, to federal wire fraud conspiracy for using AI tracks and bots to steal over $8 million in royalties. On September 22, 2026, his lawyers asked Judge John G. Koeltl in Manhattan for probation, arguing no individual artist suffered perceptible harm. This risks letting a fraudster escape prison despite defrauding millions of creators.",
-      "sourceUrl": "https://www.rockumweb.com/reportes/2500/man-who-made-8-million-with-ai-songs-and-bot-streams-asks-judge-for-no-prison-time-says-artists-suffered-no-perceptible-harm",
-      "mediaUrl": "https://www.youtube.com/watch?v=U5qC6u2MYtw",
       "date": "2026-09-26",
       "sensitivity": "Safe",
       "featured": false
@@ -1641,18 +1605,6 @@
       "sourceUrl": "https://www.404media.co/federal-judge-rules-a-flock-search-was-indiscriminate-mass-surveillance-and-unconstitutional/",
       "mediaUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/10/CleanShot-2026-10-02-at-1.45.34-PM@2x.png",
       "date": "2026-10-03",
-      "sensitivity": "Safe",
-      "featured": false
-    },
-    {
-      "id": "rec7wNYMPPi6GeNJM",
-      "title": "AI Propaganda campaign targets PM's Trump reception photo",
-      "theme": "Misinformation",
-      "format": "Text",
-      "summary": "In 2024, propagandists circulated a fake AI-generated image claiming to show the Bangladeshi Prime Minister’s reception of Donald Trump. They falsely presented this fabricated photo as genuine. This misleads the public about a real diplomatic event, undermining trust in official records and spreading false information about national leaders.",
-      "sourceUrl": "https://observerbd.com/news/597320",
-      "mediaUrl": "",
-      "date": "2026-10-04",
       "sensitivity": "Safe",
       "featured": false
     },
@@ -1869,6 +1821,18 @@
       "sourceUrl": "https://www.washingtonpost.com/business/2026/11/10/scammed-out-700000-tinder-even-smart-people-are-falling-romance-scams/",
       "mediaUrl": "",
       "date": "2026-11-10",
+      "sensitivity": "Safe",
+      "featured": false
+    },
+    {
+      "id": "recUYsGrlqZd50qON",
+      "title": "AI-generated flood image misleads Gaza aid efforts",
+      "theme": "Misinformation",
+      "format": "Image",
+      "summary": "In November 2026, an AI-generated image of flooded tents in Gaza gained millions of views, misleading people about the scale of winter damage. OpenAI detected its own watermark on the fake, which was shared by prominent figures including Jeremy Corbyn before being deleted.",
+      "sourceUrl": "https://www.snopes.com/fact-check/gaza-flooding-tents-image/",
+      "mediaUrl": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2026/11/gaza_tent_flooding_ai_feature_image.png",
+      "date": "2026-11-11",
       "sensitivity": "Safe",
       "featured": false
     },
@@ -2221,6 +2185,18 @@
       "featured": false
     },
     {
+      "id": "recgaForH17y3KxVr",
+      "title": "Bilal Kazi jailed for grooming 70 girls online",
+      "theme": "Children & safety",
+      "format": "Text",
+      "summary": "Bilal Kazi, an Indian student, was sentenced to 30 years in a UK prison in November 2026 for grooming at least 70 girls. He posed as a 14-year-old boy on Snapchat and Roblox between August 2021 and August 2025, manipulating victims aged 10 to 17 into sending explicit images. One victim said the experience took away her sense of privacy and security.",
+      "sourceUrl": "https://indianexpress.com/article/world/bilal-kazi-who-is-indian-student-jailed-uk-online-grooming-70-girls-10963357/",
+      "mediaUrl": "",
+      "date": "2026-11-14",
+      "sensitivity": "Sensitive",
+      "featured": false
+    },
+    {
       "id": "recbQMUPXp8LDSt14",
       "title": "Content farms spread false Iran war claims",
       "theme": "Misinformation",
@@ -2278,6 +2254,78 @@
       "mediaUrl": "https://assets.sbs.com.au/dims4/default/b9b3edc/2147483647/strip/true/crop/1920x1080+0+0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fa5%2Fff%2F313c8e6c41d9a477d69ed020b1ce%2Fgender-gap-ai-1.png",
       "date": "2026-11-15",
       "sensitivity": "Sensitive",
+      "featured": false
+    },
+    {
+      "id": "reczZ4kw23iQ3uRog",
+      "title": "American writer sues xAI over Grok deepfakes",
+      "theme": "Image abuse",
+      "format": "Image",
+      "summary": "Amani al-Khatahtbeh, an American writer, filed a federal lawsuit in California in November 2026 against xAI. She claims Grok, the company's AI chatbot, generated non-consensual images of her in lingerie after users tagged it on X. She is seeking up to $250,000 per violation for the harm caused.",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women",
+      "mediaUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1e6d02-1797156098.jpg?resize=1920%2C1440",
+      "date": "2026-12-13",
+      "sensitivity": "Sensitive",
+      "featured": false
+    },
+    {
+      "id": "recPny221qj0xCHyC",
+      "title": "Hikers stranded after planning routes with AI chatbots",
+      "theme": "When AI fails",
+      "format": "Image",
+      "summary": "In 2026, search and rescue teams in the US and Canada pulled hikers from dangerous situations after they planned routes using AI chatbots. One man broke half his ribs falling 25 ft on Carson Peak, while three college students ran out of food and water on Mount Shasta. The US Forest Service says AI-related incidents have increased this year.",
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
+      "mediaUrl": "https://i.guim.co.uk/img/media/53b4adc55447df568921879bf9a45d5d7d8861b7/0_0_2359_1888/master/2359.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d2ce64748752b0d136d76094294c878f",
+      "date": "2026-12-13",
+      "sensitivity": "Safe",
+      "featured": false
+    },
+    {
+      "id": "recK3k3CAtat0YrXu",
+      "title": "Massachusetts man loses £297,000 to AI romance scam",
+      "theme": "Scams & fraud",
+      "format": "Image",
+      "summary": "Chris Colocousis, a divorced man in his 60s, says he lost approximately £297,000 of his retirement savings in 2026. He claims an online relationship with a woman he knew as 'Eliza' on Facebook led him to a fraudulent cryptocurrency scheme. Colocousis says he still does not know if 'Eliza' was a real person or an AI-generated persona.",
+      "sourceUrl": "https://www.techtimes.co.uk/massachusetts-man-loses-retirement-savings-crypto-romance-scam-1811058",
+      "mediaUrl": "https://d.techtimes.co.uk/en/full/1821014/ai-voice-cloning.jpg",
+      "date": "2026-12-13",
+      "sensitivity": "Safe",
+      "featured": false
+    },
+    {
+      "id": "recSaXuw5W2Sio5Z8",
+      "title": "AI video of Harry and Meghan airport argument debunked",
+      "theme": "Misinformation",
+      "format": "Image",
+      "summary": "In December 2026, Thai PBS Verify exposed a viral video claiming to show Prince Harry and Meghan arguing at a US airport as an AI creation. The couple was not in the same country during that period, with Harry in the US and Meghan in Italy. The clip, posted on 5 December, gained over 8,000 views before being identified as synthetic media.",
+      "sourceUrl": "https://www.thaipbs.or.th/verify/en/content/19385",
+      "mediaUrl": "https://cms.thaipbs.or.th/verify/wp-content/uploads/s3apsoutheast1://thaipbs-runcloud/verify/2026/12/cropped-Gemini_Generated_Image_bmplikbmplikbmpl-scaled-1.jpeg",
+      "date": "2026-12-14",
+      "sensitivity": "Safe",
+      "featured": false
+    },
+    {
+      "id": "rec2r4agUOU3mwfpK",
+      "title": "AI-generated scam sites target Australian shoppers",
+      "theme": "Scams & fraud",
+      "format": "Image",
+      "summary": "In 2026, AI-generated scam sites targeted Australian Christmas shoppers and workers. Infoblox warns that fraudsters use AI to create polished fake storefronts. Scamwatch recorded 11,537 reports of buying and selling scams, with losses totalling AUD $17.2 million, between January and September.",
+      "sourceUrl": "https://itbrief.com.au/story/ai-scams-target-australian-christmas-shoppers-firms",
+      "mediaUrl": "https://itbrief.com.au/uploads/story/2026/12/14/compatible_dr-renee-burton_infoblox_1-story-328455.jpg",
+      "date": "2026-12-14",
+      "sensitivity": "Safe",
+      "featured": false
+    },
+    {
+      "id": "reckYyBWPDRygEgbp",
+      "title": "Hackers use AI tool to steal millions of records",
+      "theme": "Hacking & AI acting autonomously",
+      "format": "Image",
+      "summary": "Since August 2026, the FBI says hackers used an AI tool called ARTEX to attack finance and government organisations in 14 countries. The stolen data of millions is being sold, including 5 million Australia Post records. A user called KrimCo is advertising the database for US$15,000.",
+      "sourceUrl": "https://theconversation.com/what-is-artex-a-cybersecurity-expert-explains-hackers-new-ai-powered-tool-299078",
+      "mediaUrl": "https://images.theconversation.com/files/778211/original/file-20261214-62-uxwfwd.jpg?ixlib=rb-4.1.1&rect=0%2C259%2C1920%2C960&q=45&auto=format&w=1356&h=668&fit=crop",
+      "date": "2026-12-14",
+      "sensitivity": "Safe",
       "featured": false
     }
   ]
