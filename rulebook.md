@@ -261,7 +261,7 @@ This is one driver's account, reported by Electrek."*
 | Waiting list | Days a story that passed triage but wasn't judged keeps competing for a place | 3 days |
 | Same-event checks ⚙ | Most pairs the cheap AI checks per day (up to 8 per new story). A copy of a story already live is dropped; other copies of one event are flagged, judged last, and the weekly pick takes one | 400 |
 | Better source window | How far back the search for a better source looks | 14 days |
-| Blocked-page searches ⚙ | Most stories a day whose page we can't read that are looked for at an approved outlet before judging (best first). Not found, or past this number: set aside, not judged | 60 |
+| Blocked-page searches ⚙ | Most stories a day whose page we can't read that are looked for at an approved outlet before judging (best first). Not found, or past this number: set aside, not judged | 30 |
 | Step time limits | Longest each daily step may take (collect, triage, same-event check, reading pages, judge); a step that reaches it stops and the run moves on | 15, 25, 25, 10 and 35 minutes |
 
 ---

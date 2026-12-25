@@ -33,7 +33,7 @@ class World:
         clock[0] += 30 if model in self.hang else 2
         if model in self.hang:
             raise TimeoutError("timed out")
-        cost = 2590 if "pre-filter" in prompt else 5800 if "editorial judge" in prompt else 2350
+        cost = 2590 if "pre-filter" in prompt else 5800 if "editorial judge" in prompt else 3050 if prompt.count("   B: ") > 3 else 700 if "SAME EVENT" in prompt else 2350
         kind = "minute" if model in self.minute_storm else "day" if self.left[model] < cost or self.requests[model] < 1 else None
         if kind:
             msg = f"Rate limit reached for model `{model}` on tokens per {kind} (TP{kind[0].upper()}): Limit 200000, Used 199000, Requested {cost}. Please try again."

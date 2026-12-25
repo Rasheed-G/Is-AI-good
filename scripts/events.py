@@ -20,7 +20,7 @@ what when where which while whom will with within without would year years your 
 report reports reported according people company companies first last time new news latest update
 artificial intelligence using used uses tool tools system systems chatbot chatbots model models generative
 openai chatgpt google meta microsoft says amid could""".split())
-PAIR_BATCH = 8           # pairs per AI call (each pair ~ 2 headlines + 2 snippets)
+PAIR_BATCH = 16          # pairs per AI call (each pair ~ 2 headlines + 2 snippets, about 190 tokens)
 SNIPPET = 400            # characters of each story the AI sees
 PER_NEW = 8              # closest candidates kept for each new story
 RARE_SHARE = 0.03        # a word counts as rare if it is in at most this share of the stories
@@ -120,7 +120,7 @@ def pair_prompt(pairs, docs):
             'Return JSON {"results":[{"n":1,"same":true},...]} covering every pair.\n\n' + "\n".join(lines))
 
 
-SLEEP = 20               # seconds between calls: about 2.5K tokens a call keeps under the 8K-a-minute limit
+SLEEP = 25               # seconds between calls: about 3K tokens a call keeps under the 8K-a-minute limit
 RETRIES = 2              # a call that fails (usually the per-minute limit) is tried again after a minute
 GIVE_UP = 2              # batches in a row that fail every retry before the rest are skipped (daily limit hit)
 

@@ -55,7 +55,7 @@ def final_duplicates(shortlist):
     pairs = events.candidate_pairs(docs, FINAL_CHECK_PAIRS)
     if not pairs:
         return shortlist
-    same, _tok, unanswered = events.ask_same(pairs, docs, H._match_chat, deadline=time.time() + 10 * 60)
+    same, _tok, unanswered = events.ask_same(pairs, docs, H._search_chat, deadline=time.time() + 10 * 60)
     out = set()
     for g in events.groups(len(docs), [k for k, v in same.items() if v]):
         new = sorted(i for i in g if docs[i]["kind"] == "new")        # the shortlist is in rank order: lowest = best
@@ -127,7 +127,7 @@ def main():
     tok_copy = H.retry_held_summaries(deadline)       # cards held because their summary failed
     dedup_sigs = H.existing_signatures()
     kept, kept_posts, n_reprint, failures = [], [], 0, []
-    todo = list(selected)
+    todo, tries = list(selected), 0
 
     def next_best(theme):
         """The theme's next story takes a place that came free."""
@@ -138,8 +138,9 @@ def main():
 
     while todo:
         it = todo.pop(0)
-        if time.time() > deadline:
-            print("  ! Time budget reached while writing card copy — the rest stay queued.")
+        tries += 1
+        if tries > H.MAX_CARD_TRIES or time.time() > deadline:
+            print("  ! Time or card limit reached while writing cards — the rest stay queued.")
             break
         title, summary, same_event, ctok, copy_hold = H.write_copy(it["p"])
         tok_copy += ctok
