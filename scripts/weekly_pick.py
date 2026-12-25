@@ -5,14 +5,17 @@ writes their card copy and stores them in Airtable as Candidates; publish.py the
 Ranking ("Weekly ranking" setting): real consequence + wider significance, plus a boost for each other
 outlet that covered the same event (counted by the daily same-event check). The video slot rule still applies.
 Passes left out are saved to pipeline-data/not-picked/, not to Airtable (row cap).
+A picked story whose card can't be written gives its place to the theme's next best, and gets one more Sunday.
+Before any card is written, the shortlist is checked once more for stories about the same event.
+Runs once a week: started by Sunday's daily run when it finishes, with a Monday run as a backup (FORCE=1 to repeat).
 
 Calls Groq (card copy), so it runs in GitHub Actions.
 Run:  python scripts/weekly_pick.py   (DRY_RUN=1: rank and print only, write nothing)
 """
-import os, re, time
+import os, re, time, datetime
 from collections import Counter
 import harvest_reddit as H
-import pipeline_data, outlets, rulebook
+import events, pipeline_data, outlets, rulebook
 
 _nums = [int(n) for n in re.findall(r"\d+", rulebook.setting("Weekly ranking"))]
 BOOST_PER_OUTLET, BOOST_CAP = (_nums + [5, 20])[:2]
@@ -38,9 +41,42 @@ def notes(q):
     return " ".join(parts)[:900]
 
 
+FINAL_CHECK_PAIRS = 60    # "same event?" questions on the shortlist, closest pairs first
+MIN_DAYS_BETWEEN = 5      # a second start in the same week does nothing
+
+
+def final_duplicates(shortlist):
+    """Same-event check on the shortlist only, against each other and the last 60 days' stories: the last chance to
+    stop two cards about one event. Returns the shortlist (best ranked first) without the repeats."""
+    docs = [events.doc(it["p"]["title"], it["p"].get("selftext"), H.article_url(it["p"]), "new", k)
+            for k, it in enumerate(shortlist)]
+    docs += [events.doc(f.get("Source headline") or f.get("Title"), f.get("Summary"), f.get("Source URL"), "airtable")
+             for f in H.recent_stories()]
+    pairs = events.candidate_pairs(docs, FINAL_CHECK_PAIRS)
+    if not pairs:
+        return shortlist
+    same, _tok, unanswered = events.ask_same(pairs, docs, H._match_chat, deadline=time.time() + 10 * 60)
+    out = set()
+    for g in events.groups(len(docs), [k for k, v in same.items() if v]):
+        new = sorted(i for i in g if docs[i]["kind"] == "new")        # the shortlist is in rank order: lowest = best
+        keep = None if any(docs[i]["kind"] == "airtable" for i in g) else new[0]
+        for i in new:
+            if i != keep:
+                out.add(i)
+                shortlist[i]["q"]["repeat"] = True
+                print(f"  ⊘ same event as {'a story we have' if keep is None else shortlist[keep]['p']['title'][:40]}: "
+                      f"{shortlist[i]['p']['title'][:60]}")
+    print(f"  Final duplicate check: {len(pairs)} pairs asked, {len(out)} repeats left out, {unanswered} unanswered.")
+    return [it for i, it in enumerate(shortlist) if i not in out]
+
+
 def main():
+    since = (datetime.date.today() - datetime.timedelta(days=MIN_DAYS_BETWEEN)).isoformat()
+    if pipeline_data.last_pick() > since and os.environ.get("FORCE") != "1":
+        print(f"This week's pick already ran on {pipeline_data.last_pick()}. Nothing to do.")
+        return
     dry = os.environ.get("DRY_RUN") == "1"
-    deadline = time.time() + H.MAX_RUNTIME_MIN * 60
+    deadline = time.time() + H.WEEKLY_MAX_MIN * 60
     queue = pipeline_data.load_queue()
     print(("*** DRY RUN — ranking only, nothing written ***\n" if dry else "")
           + f"Weekly pick: {len(queue)} stories passed the bar this week.")
@@ -58,12 +94,25 @@ def main():
         if key and (key not in best or it["rel"] > best[key]["rel"]):
             best[key] = it
     passed = [it for it in passed if not it["q"].get("event") or best[it["q"]["event"]] is it]
-    selected, _dropped = H.select_best(passed)
     # A story written to Airtable since it was queued (by hand or a re-run) is not written twice.
     # The weekly copy of the Stories table is refreshed here (the daily runs only read the copy).
     H.story_copy(refresh=True)
     known = H.existing_source_urls()
-    selected = [it for it in selected if not (H.dedup_keys(it["p"]) & known)]
+    passed = [it for it in passed if not (H.dedup_keys(it["p"]) & known)]
+    passed.sort(key=lambda it: it["rel"], reverse=True)
+    if not dry:
+        seen_theme = Counter()
+        shortlist, rest = [], []
+        for it in passed:                      # twice the places per theme: the pick plus its likely stand-ins
+            seen_theme[it["theme"]] += 1
+            (shortlist if seen_theme[it["theme"]] <= 2 * H.MAX_PER_THEME else rest).append(it)
+        passed = final_duplicates(shortlist) + rest
+    selected, _dropped = H.select_best(passed)
+    chosen = {id(it) for it in selected}
+    reserves = {}                              # each theme's next best, in rank order
+    for it in passed:
+        if id(it) not in chosen:
+            reserves.setdefault(it["theme"], []).append(it)
     by_theme = Counter(it["theme"] for it in selected)
     print(f"  Picked {len(selected)} (best {H.MAX_PER_THEME} per theme): "
           + ", ".join(f"{th} {n}" for th, n in sorted(by_theme.items())))
@@ -77,8 +126,18 @@ def main():
 
     tok_copy = H.retry_held_summaries(deadline)       # cards held because their summary failed
     dedup_sigs = H.existing_signatures()
-    kept, kept_posts, n_reprint = [], [], 0
-    for it in selected:
+    kept, kept_posts, n_reprint, failures = [], [], 0, []
+    todo = list(selected)
+
+    def next_best(theme):
+        """The theme's next story takes a place that came free."""
+        if reserves.get(theme):
+            stand_in = reserves[theme].pop(0)
+            selected.append(stand_in)
+            todo.append(stand_in)
+
+    while todo:
+        it = todo.pop(0)
         if time.time() > deadline:
             print("  ! Time budget reached while writing card copy — the rest stay queued.")
             break
@@ -90,6 +149,20 @@ def main():
             n_reprint += 1
             print(f"  ⊘ reprint (skipped) — {it['p']['title'][:50]} ≈ {match[:40]}")
             it["q"]["written"] = True
+            next_best(it["theme"])
+            continue
+        if not summary:
+            why = it["p"].get("copy_fail") or "unknown"
+            if it["p"].get("copy_wait"):          # only the AI's limits: it stays queued, not the story's fault
+                print(f"  ! {why}: the rest stay queued for next week.")
+                break
+            it["q"]["card_tries"] = it["q"].get("card_tries", 0) + 1
+            it["q"]["card_tried"] = pipeline_data.today()
+            again = it["q"]["card_tries"] < 2
+            failures.append((it["p"]["title"][:300], H.article_url(it["p"]), it["theme"], why,
+                             "one more try next week" if again else "dropped after 2 tries"))
+            print(f"  ✗ no card ({why[:110]}) — {it['p']['title'][:60]}")
+            next_best(it["theme"])
             continue
         fields = H.build_fields(it["p"], it["t"], title, summary, same_event, copy_hold)
         fields["Editor notes"] = notes(it["q"])
@@ -102,7 +175,10 @@ def main():
         it["q"]["written"] = True
         held = f" (held: {fields['Hold reason']})" if fields.get("Hold reason") else ""
         print(f"  + [{it['rel']}] {it['theme']} — {(title or it['p']['title'])[:60]}{held}")
-    if kept:
+    pipeline_data.save_card_failures(failures)
+    if kept and H.AIRTABLE_READONLY:               # a trial run: keep the cards in a file instead of storing them
+        pipeline_data._write("trial-cards.json", [k["fields"] for k in kept])
+    elif kept:
         created = H.create_records(kept)
         H.reenrich_new_rows(created, kept_posts)
         H.add_to_story_copy([k["fields"] for k in kept])   # so this week's stories count as known from tomorrow
@@ -114,15 +190,20 @@ def main():
     picked_events = {it["q"].get("event") for it in selected if it["q"].get("event")}
     carry, not_picked = [], []
     for q in queue:
+        if q.get("card_tries") and not q.get("written"):
+            # Its card failed: tried today and once only = one more Sunday; twice, or not picked this time = out.
+            (carry if q["card_tries"] < 2 and q.get("card_tried") == pipeline_data.today() else not_picked).append(q)
+            continue
         if id(q) in picked:
             continue
-        if q.get("weeks_waited", 0) < CARRY_WEEKS and not (q.get("event") and q["event"] in picked_events):
+        if not q.get("repeat") and q.get("weeks_waited", 0) < CARRY_WEEKS and not (q.get("event") and q["event"] in picked_events):
             q["weeks_waited"] = q.get("weeks_waited", 0) + 1
             carry.append(q)
         else:
             not_picked.append(q)
     pipeline_data.save_not_picked(not_picked)
-    pipeline_data.save_queue([q for q in queue if id(q) in picked and id(q) not in reached] + carry)
+    pipeline_data.save_last_pick()
+    pipeline_data.save_queue([q for q in queue if id(q) in picked and id(q) not in reached and not q.get("card_tries")] + carry)
     # Once a week: write the daily runs' per-source counts to the Sources table, and refresh the copies of the
     # Sources and Gate keywords tables the daily runs read (so an edit there takes effect within a week).
     H.push_yields()
@@ -138,7 +219,9 @@ def main():
         "judge_mode": "", "passed": len(queue), "held": sum(1 for k in kept if k["fields"].get("Hold reason")),
         "queued": len(carry),
     })
-    print(f"\nDone. {len(kept)} stories written as Candidates, {n_reprint} reprints skipped, "
+    print("  Tokens by model: " + ", ".join(f"{k} {v:,}" for k, v in H.USED.items()))
+    print(f"\nDone. {len(kept)} stories written as Candidates, {len(failures)} without a card (their places went to the "
+          f"next best), {n_reprint} reprints skipped, "
           f"{len(carry)} carried to next week, {len(not_picked)} not picked (saved to not-picked/), {tok_copy} copy tokens.")
 
 

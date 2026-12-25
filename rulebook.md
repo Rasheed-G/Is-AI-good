@@ -1,6 +1,6 @@
 # Editorial rulebook
 
-**Version 4** (2026-12-07: card copy rewritten (the person harmed first, concrete detail, when and where, at most about 70 words, UK dates, no guessing) and a card is never written from a feed snippet; judging unchanged, so no re-judge. Version 3 live 2026-11-09; written 2026-11-02, amended 2026-11-03 and 2026-11-05: judge ceiling 140, same-event check widened (300 pairs a day, closest pairs first) and flags copies instead of dropping them, free outlets before paywalled ones, unpicked passes wait one more week, Incident Database first and past triage, BleepingComputer approved; daily judging and a weekly pick, approved outlets, same-event duplicate check, a better source found automatically, judge randomness off. Version 2 2026-10-30, after the step 5 sample checks: politics rejects removed, rejects 2, 3 and "not in English" clearer, image rule softened; version 1 locked 2026-10-29)
+**Version 5** (2026-12-25: a card can be about a group of people or what a study found, not only a named person; a story whose card can't be written gives its place to the next best; a time limit for each daily step; unjudged stories wait up to 3 days; a last duplicate check before the weekly pick; Reddit no longer read; judging unchanged, so no re-judge. Version 4 2026-12-07: card copy rewritten (the person harmed first, concrete detail, when and where, at most about 70 words, UK dates, no guessing) and a card is never written from a feed snippet; judging unchanged, so no re-judge. Version 3 live 2026-11-09; written 2026-11-02, amended 2026-11-03 and 2026-11-05: judge ceiling 140, same-event check widened (300 pairs a day, closest pairs first) and flags copies instead of dropping them, free outlets before paywalled ones, unpicked passes wait one more week, Incident Database first and past triage, BleepingComputer approved; daily judging and a weekly pick, approved outlets, same-event duplicate check, a better source found automatically, judge randomness off. Version 2 2026-10-30, after the step 5 sample checks: politics rejects removed, rejects 2, 3 and "not in English" clearer, image rule softened; version 1 locked 2026-10-29)
 
 The one reference point for what the gallery collects, keeps and shows. The pipeline reads this file: the theme
 list, the judge, triage and card copy instructions, and the site's theme summaries all come from here. Change a
@@ -172,7 +172,9 @@ does this. Dramatic words and commentary don't.
 helps the reader understand the harm (who the person is, what was done to them, what they lost), never for commentary.
 1. **Who was harmed and what happened to them.** When the source names the person harmed, start with them, and name
    the AI tool and who is responsible in the same sentence. When no one person is named, or many people were
-   affected, start with the event and its scale.
+   affected, start with the event and its scale. **A named person is not needed.** A group (workers, patients, voters,
+   children), a study's finding, official figures or a public decision can carry a card: say what happened or what was
+   found, and who it affects.
 2. **The concrete detail of the harm,** as the source tells it: what the AI said or did, and what people lost (money,
    a job, health, freedom, safety, a life). A harm pushed back leads with the outcome (the ruling, the fine, the payout).
 3. **Only if needed, who says so.** If the harm is claimed, not proven, say who claims it ("his mother says", "the
@@ -209,11 +211,11 @@ source headline stays stored.
 - **Never written from a feed snippet alone.** The card is written from the article itself. Some sites block
   automated reading while readers can still open them: the card keeps its link and is written from a report of the
   same event at an approved outlet we can read. If none is found, or a video's description is too thin, the card is
-  **held, not written**. The same goes for judging: a story whose page we can't read is judged from a readable report
+  **not written**. The same goes for judging: a story whose page we can't read is judged from a readable report
   of the same event, or set aside, never judged from a snippet. We never get around a site's bot check.
-- **If the summary can't be written** (the AI fails or refuses, or the article can't be read), the card is **held,
-  not published**, and retried in the next sweep. After 2 failed tries the story goes to the archive. Raw article
-  text never goes on a card.
+- **If the card can't be written** (the AI fails or refuses, or the article can't be read), the story isn't stored or
+  published. Its place goes to the theme's next best story, the reason is saved, and it gets one more try the
+  Sunday after, then it is dropped. Raw article text never goes on a card.
 
 **Examples.**
 *Person named.* Before: *"In 2020, Detroit police arrested Robert Williams after facial recognition software matched
@@ -256,10 +258,11 @@ This is one driver's account, reported by Electrek."*
 | Card length | Summary length | Usually 40 to 60 words, at most about 70, plus our own title (about 12 words) |
 | Yield windows | Periods used to count each source's kept stories | 10 and 30 days |
 | Duplicate check | What counts as a story we already have | Same link; or a title 90% alike, or a summary 72% alike, within 14 days; or the same event (shared rare words, then a cheap AI yes or no) within 60 days |
+| Waiting list | Days a story that passed triage but wasn't judged keeps competing for a place | 3 days |
 | Same-event checks ⚙ | Most pairs the cheap AI checks per day (up to 8 per new story). A copy of a story already live is dropped; other copies of one event are flagged, judged last, and the weekly pick takes one | 300 |
 | Better source window | How far back the search for a better source looks | 14 days |
 | Blocked-page searches ⚙ | Most stories a day whose page we can't read that are looked for at an approved outlet before judging (best first). Not found, or past this number: set aside, not judged | 60 |
-| Time limit | Longest a sweep may run | 70 minutes |
+| Step time limits | Longest each daily step may take (collect, triage, same-event check, reading pages, judge); a step that reaches it stops and the run moves on | 15, 25, 25, 10 and 35 minutes |
 
 ---
 
@@ -290,7 +293,7 @@ doesn't see the themes table or the examples (cost).
 least one theme.
 
 **Every source has a label:** one of the 13 themes, or **General** (it feeds every theme on purpose: news feeds,
-the AI Incident Database, AI subreddits, news channels). The label is for counting; the judge picks each story's
+the AI Incident Database, news channels). The label is for counting; the judge picks each story's
 theme.
 
 **Enough is about one kept story a week per theme.** That keeps a theme full under the gallery cap. When a theme

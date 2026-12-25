@@ -33,6 +33,7 @@ TABLE = "tblnfUTaXWRD3VYk6"
 # and llama-3.1-8b-instant were BOTH deprecated (shutdown ~08/16/26) — do not resurrect.
 TRIAGE_MODEL = "openai/gpt-oss-20b"    # Stage A: cheap recall-biased junk drop (batched)
 JUDGE_MODEL  = "openai/gpt-oss-120b"   # Stage B: keep/reject + theme + score + sensitivity
+MATCH_MODEL  = os.environ.get("MATCH_MODEL", "qwen/qwen3.8-27b")   # "same event?" questions; spills to the triage model
 COPY_MODEL   = "qwen/qwen3.8-27b"      # Stage C: card summary, keepers only (qwen3.6-27b decommissioned 09/14/26)
 GROQ_MODEL = JUDGE_MODEL               # back-compat alias for any external caller
 
@@ -87,6 +88,12 @@ GROQ_SLEEP = JUDGE_SLEEP  # back-compat alias
 # on clear items; borderline errors mostly systematic but low-stakes). JUDGE_BATCH=1 (env) reverts
 # to the proven single-item path instantly — no code change.
 JUDGE_BATCH = int(os.environ.get("JUDGE_BATCH", "4"))
+# "Same event?" questions run on the card-writing model, which is nearly idle Monday to Saturday, so triage has its
+# own model to itself. Its allowance is shared with the week's cards on Sundays, so the cap is lower that day; past
+# the cap the questions go to whatever the triage model has left.
+MATCH_TOKEN_CAP = 120_000
+MATCH_TOKEN_CAP_SUNDAY = 50_000
+DAILY_TOKENS = 195_000    # stop using a model at about this many tokens in one run (Groq allows ~200K a day)
 JUDGE_TOKEN_BUDGET = 185_000   # of Groq's ~200K tokens/day for the judge model; the judge stops before it
 JUDGE_BATCH_SLEEP = int(os.environ.get("JUDGE_BATCH_SLEEP", "20"))  # sec between batch calls.
                           # A batch ≈ 4×~650 = ~2.6K tok; at the old 15s that's ~10.3K tok/min,
@@ -97,12 +104,11 @@ ENRICH_RETRY_DELAY = int(os.environ.get("ENRICH_RETRY_DELAY", "15"))  # sec to w
                           # one post-write retry of media on rows that came out bare (see
                           # reenrich_new_rows). Long enough for a transient block/throttle to clear;
                           # scoped to THIS run's new rows only, so it stays cheap.
-MAX_RUNTIME_MIN = 70      # hard wall-clock budget (CI timeout is 80m): stop gracefully + log.
-                          # 38→44 (added Stage-A/C); 44→70 once judging went batched — the ceiling
-                          # only CAPS a run (a normal run ends when work is done), so on the public
-                          # repo (unlimited Actions minutes) a generous ceiling costs nothing on
-                          # normal days and guarantees a FULL survivor pool is judged even if fetch
-                          # or the pool runs large. Runaway is bounded by the rate-limit/error bails.
+# Longest each daily step may take, in minutes (rulebook "Step time limits"). A step that reaches its limit stops
+# and the run moves on, so no step can use up the judge's time. The workflow's own limit sits above the sum.
+COLLECT_MIN, TRIAGE_MIN, SAME_EVENT_MIN, READ_MIN, JUDGE_MIN = (
+    int(n) for n in re.findall(r"\d+", rulebook.setting("Step time limits"))[:5])
+WEEKLY_MAX_MIN = 70       # the weekly pick's own limit (its workflow allows 80)
 UA = "AIHarmWatch/0.1 (personal research tool; contact: owner)"
 BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/120.0 Safari/537.36")
@@ -525,7 +531,9 @@ def story_copy(refresh=False):
 
 def add_to_story_copy(fields_list):
     """Add the stories just written to Airtable to the copy, without asking Airtable again."""
-    pipeline_data.add_to_copy("stories", [{k: f.get(k) for k in STORY_COPY_FIELDS if f.get(k)} for f in fields_list])
+    now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")   # Airtable fills this in itself
+    pipeline_data.add_to_copy("stories", [{**{k: f.get(k) for k in STORY_COPY_FIELDS if f.get(k)}, "Date Harvested": now}
+                                          for f in fields_list])
 
 def existing_source_urls():
     return {f["Source URL"] for f in story_copy() if f.get("Source URL")}
@@ -700,7 +708,7 @@ def existing_signatures():
     cut = (datetime.date.today() - datetime.timedelta(days=DEDUP_WINDOW_DAYS)).isoformat()
     sigs = []
     for f in story_copy():
-        if (f.get("Date Harvested") or "")[:10] <= cut or f.get("Status") == "Rejected":
+        if (f.get("Date Harvested") or "9999")[:10] <= cut or f.get("Status") == "Rejected":   # no date = just added
             continue
         nt = norm_title(f.get("Source headline") or f.get("Title", ""))   # Title is now our own
         if nt:
@@ -810,17 +818,42 @@ def _strip_reasoning(text):
         text = text.rsplit("</think>", 1)[-1]
     return text
 
+USED = Counter()          # tokens used in this run, per model (every call, whichever step made it)
+STEP_USED = Counter()     # tokens used in this run, per step
+EXHAUSTED = set()         # models whose daily allowance ran out during this run
+STEP = {"name": "", "deadline": None}
+
+def start_step(name, minutes):
+    """Begin a step: its tokens are counted under `name`, and rate-limit waits never run past its deadline."""
+    STEP["name"], STEP["deadline"] = name, time.time() + minutes * 60
+    return STEP["deadline"]
+
+def _limit_kind(e):
+    """("day" | "minute", seconds to wait, short note) from a 429. Groq says which limit was hit in the message."""
+    try:
+        body = e.read().decode("utf-8", "replace")
+    except Exception:
+        body = ""
+    try:
+        wait = float(e.headers.get("retry-after") or 0)
+    except (TypeError, ValueError):
+        wait = 0
+    m = re.search(r"on ([a-z ]+ per (day|minute)[^:]*): (Limit \d+, Used \d+, Requested \d+)", body)
+    daily = m.group(2) == "day" if m else wait > 120
+    return ("day" if daily else "minute"), wait, (f"{m.group(1)}: {m.group(3)}" if m else f"retry after {wait:.0f}s")
+
 def groq_chat(model, prompt, temperature=0.2, json_mode=True, reasoning_effort=None):
-    """One Groq chat-completion call, shared by all three stages.
+    """One Groq chat-completion call, shared by all stages.
     Returns (content_str_or_None, total_tokens, status) where status is:
       'ok'            — got a reply
-      'rate_limited'  — 429 that survived our retries (transient / bucket exhausted).
-                        Callers should back off + CONTINUE, not treat as a hard failure.
+      'rate_limited'  — the per-minute limit, still there after our retries. Back off and CONTINUE.
+      'exhausted'     — the model's daily allowance is used up: it refills over hours, so callers stop using the
+                        model for this run. Later calls return at once, without asking Groq.
       'error'         — a genuine failure (other HTTP code, parse, network)
-    Splitting 429 from real errors is what lets the judge loop skip a rate-limited
-    item without tripping the consecutive-error abort.
     reasoning_effort='none' disables a reasoning model's chain-of-thought (used for the
     copy stage — qwen answers in ~87 tokens instead of ~950 when thinking is off)."""
+    if model in EXHAUSTED:
+        return None, 0, "exhausted"
     payload = {"model": model, "messages": [{"role": "user", "content": prompt}],
                "temperature": temperature}
     if json_mode:
@@ -836,13 +869,19 @@ def groq_chat(model, prompt, temperature=0.2, json_mode=True, reasoning_effort=N
                                       "User-Agent": BROWSER_UA},
                              data=body, method="POST")
             tokens = int((resp.get("usage") or {}).get("total_tokens") or 0)
+            USED[model] += tokens
+            STEP_USED[STEP["name"] or "other"] += tokens
             return _strip_reasoning(resp["choices"][0]["message"]["content"]), tokens, "ok"
         except urllib.error.HTTPError as e:
             if e.code == 429:
-                ra = e.headers.get("retry-after")
-                if attempt < 4:
-                    wait = min((int(ra) + 2) if (ra and str(ra).isdigit()) else 15, 30)
-                    print(f"  … {model} rate-limited, waiting {wait}s")
+                kind, wait, note = _limit_kind(e)
+                if kind == "day":
+                    EXHAUSTED.add(model)
+                    print(f"  ! {model}: daily allowance used up ({note}); not used again this run.")
+                    return None, 0, "exhausted"
+                wait = min(wait + 2 if wait else 15, 30)
+                if attempt < 4 and not (STEP["deadline"] and time.time() + wait > STEP["deadline"]):
+                    print(f"  … {model} rate-limited, waiting {wait:.0f}s")
                     time.sleep(wait); continue
                 return None, 0, "rate_limited"     # persistent 429 — let caller decide
             print(f"  ! {model} error {e.code}")
@@ -1090,7 +1129,10 @@ def pretriage(posts, deadline):
     survivors, dropped, batches, spent = [], [], 0, 0
     for i in range(0, len(pool), TRIAGE_BATCH):
         if time.time() > deadline:                 # out of time → keep everything left (fail-open)
+            for p in pool[i:]:
+                p["unscreened"] = True
             survivors.extend(pool[i:])
+            print(f"  ! Triage stopped at its time limit; {len(pool) - i} items pass unscreened (judged last).")
             break
         batch = pool[i:i + TRIAGE_BATCH]
         content, tok, _status = groq_chat(TRIAGE_MODEL, triage_prompt(batch))
@@ -1105,12 +1147,15 @@ def pretriage(posts, deadline):
                 keep_idx = {n for n in range(1, len(batch) + 1) if verds.get(n, "KEEP") != "DROP"}
             except Exception:
                 keep_idx = None
-        if keep_idx is None:                        # fail-open: keep the whole batch
+        if keep_idx is None:                        # fail-open: keep the whole batch, judged after screened items
+            for p in batch:
+                p["unscreened"] = True
             survivors.extend(batch)
         else:
             for j, p in enumerate(batch):
                 (survivors if (j + 1) in keep_idx else dropped).append(p)
-        time.sleep(TRIAGE_SLEEP)
+        if _status != "exhausted":
+            time.sleep(TRIAGE_SLEEP)
     survivors.extend(rest)
     print(f"  Stage-A pre-triage ({TRIAGE_MODEL}): kept {len(survivors)}/{len(posts)} "
           f"({len(dropped)} obvious-junk dropped across {batches} batches"
@@ -1132,20 +1177,22 @@ COPY_MIN_BODY = 200        # below this a feed snippet is too thin to summarise 
 # copy — it must never be stored. Shared verbatim with rewrite_summaries.py (single source of
 # truth) so the live path and the bulk rewrite catch the exact same refusals.
 META_MARKERS = (
-    "provided source", "source text", "the source text", "no factual summary",
-    "cannot be generated", "can be generated", "no summary can", "does not illustrate",
+    "provided source", "source text", "no factual summary",
+    "cannot be generated", "no summary can", "does not illustrate",
     "not an ai risk", "not an ai incident", "not an ai story", "website navigation",
-    "boilerplate", "this item describes", "this does not", "lacks a specific",
-    "no specific incident", "insufficient information", "unable to summarize",
+    "boilerplate", "this item describes", "lacks a specific",
+    "no specific incident", "unable to summarize",
     "impossible to write", "lacks specific", "lacks the necessary", "summary criteria",
-    "insufficient detail", "not enough detail", "not enough information", "held:", "held for",
+    "insufficient detail", "insufficient information to", "not enough detail", "not enough information to",
     "card is held", "cannot be written", "can't be written",
 )
+# Notes that only count at the very start ("Held: no date given"), so "held for 30 hours" in a real story passes.
+META_START = re.compile(r"\s*(?:card\s+)?held\s*(?::|for the owner)", re.I)
 
 def looks_like_meta(text):
     """True if the copy model returned a comment about the source rather than a real summary."""
     t = (text or "").lower()
-    return any(m in t for m in META_MARKERS)
+    return bool(META_START.match(t)) or any(m in t for m in META_MARKERS)
 
 def _strip_tags(fragment):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"(?s)<[^>]+>", " ", fragment))).strip()
@@ -1232,8 +1279,13 @@ def _article_text(url, raw=None):
         body = " ".join(_strip_tags(p) for p in re.findall(r"(?is)<p\b[^>]*>(.*?)</p>", raw))
     return re.sub(r"\s+", " ", (desc + " " + body).strip())
 
+READ_BLOCK = 40            # stories read together before judging
+BETTER_SOURCE_MIN = 5
+WAIT_DAYS = rulebook.setting_int("Waiting list")   # days an unjudged story keeps competing for a judge slot
 BLOCKED_SEARCHES = rulebook.setting_int("Blocked-page searches")   # per day, best stories first
 READ_WORKERS = 8           # pages opened at once before judging (no AI cost; bounded by the slowest page)
+
+BLOCKED = {"searched": 0, "seconds": 0.0}   # blocked-page searches so far this run (pages are read in blocks)
 
 def read_articles(posts, deadline):
     """Before the judge: open each item's article and give the judge the story itself, not the feed's
@@ -1275,13 +1327,16 @@ def read_articles(posts, deadline):
     found, searched, aside = 0, 0, []
     for p in unreadable:
         text = ""
-        if searched < BLOCKED_SEARCHES and time.time() < deadline:
+        if (BLOCKED["searched"] < BLOCKED_SEARCHES and BLOCKED["seconds"] < READ_MIN * 60 and time.time() < deadline):
             searched += 1
+            BLOCKED["searched"] += 1
+            began = time.time()
             try:
-                url, text, _tok = better_source.find({"p": p}, _triage_chat, _google_text, _google_post, _read_page)
+                url, text, _tok = better_source.find({"p": p}, _match_chat, _google_text, _google_post, _read_page)
             except Exception:
                 url, text = "", ""
             time.sleep(1)
+            BLOCKED["seconds"] += time.time() - began
         if len(text or "") >= COPY_MIN_BODY:
             p["selftext"], p["copy_from"] = text, url
             found += 1
@@ -1303,19 +1358,24 @@ def copy_prompt(post, body):
             "of harm from AI. Follow these rules exactly:\n\n"
             f"{COPY_RULES}\n\n"
             'Return STRICT JSON only: {"title": "our own title", "summary": "the summary", '
-            '"same_event": true or false, "when_where_known": true or false}. "same_event" is false when the '
+            '"same_event": true or false, "when_where_known": true or false, "blank_reason": ""}. "same_event" is false when the '
             "source headline below is about a different event from what the body (and so the summary) "
             'describes. "when_where_known" is false when the body gives neither when the harm happened '
             "(at least the month and year) nor where (at least the country).\n"
             # The model doesn't know today's date: without the published date it invents one when it
             # turns "Wednesday" or "last week" into a date (seen in the first judge check).
             "Work out dates only from the published date below and what the body says; if a date "
-            "can't be worked out exactly, leave it out rather than guess. If the body doesn't give enough to "
-            'write the card, return "title": "" and "summary": "" (never a note about the source).\n\n'
+            "can't be worked out exactly, leave it out rather than guess. Write the card whenever the body says what "
+            "happened, or what a study, investigation or official figures found, and who it affects or could affect. "
+            "A named victim is not needed: a group of people, a workforce, patients, voters or the public will do. "
+            'Only when the body is not about the headline\'s story, or describes no harm, risk or failure at all, '
+            'return "title": "" and "summary": "" and say why in "blank_reason" (never put a note about the source '
+            'in the title or summary).\n\n'
             f"{_origin_line(post)}\nPublished: {(post.get('created') or 'unknown')[:10]}\n"
             f"Source headline: {post['title']}\n"
-            f"Body: {body[:JUDGE_READ] or '(no body text)'}")
+            f"Body: {body[:COPY_READ] or '(no body text)'}")
 
+COPY_READ = pipeline_data.BODY_KEEP   # characters of the article the card writer reads
 COPY_RULES = rulebook.plain(rulebook.section(7))
 
 YT_MIN_BODY = COPY_MIN_BODY   # a video's own description shorter than this is too thin to write a card from
@@ -1363,7 +1423,7 @@ def copy_body(post):
             age = (datetime.date.today() - datetime.date.fromisoformat((post.get("created") or "")[:10])).days
         except ValueError:
             age = 0
-        new_url, text, _tok = better_source.find({"p": post}, _triage_chat, _google_text, _google_post, _read_page,
+        new_url, text, _tok = better_source.find({"p": post}, _match_chat, _google_text, _google_post, _read_page,
                                                  window=max(better_source.WINDOW_DAYS, age + 7))
     except Exception:
         new_url, text = "", ""
@@ -1377,24 +1437,32 @@ def write_copy(post, body=None):
     Returns (title, summary, same_event, tokens, hold). title and summary are "" when the copy can't be
     written (no readable article, or the AI fails or refuses): the card is then HELD, never filled with raw
     article text or written from a feed snippet (rulebook section 7), and retried next sweep. hold is
-    "When or where unknown" when the source gives neither, else "". `body` overrides copy_body (tests)."""
+    "When or where unknown" when the source gives neither, else "". `body` overrides copy_body (tests).
+    When there is no copy, post["copy_fail"] says why, and post["copy_wait"] is True if it was only the AI's limits."""
+    post["copy_fail"], post["copy_wait"] = "", False
     if body is None:
         body, note = copy_body(post)
         if not body:
-            print(f"    held, not written ({note}): {(post.get('title') or '')[:60]}")
+            post["copy_fail"] = note
             return "", "", True, 0, ""
     # reasoning_effort='none' → qwen answers directly instead of thinking first (far fewer tokens).
     content, tokens, status = groq_chat(COPY_MODEL, copy_prompt(post, body), reasoning_effort="none")
     if status != "ok" or not content:
+        post["copy_fail"], post["copy_wait"] = f"AI call failed ({status})", status in ("rate_limited", "exhausted")
         return "", "", True, tokens, ""
     try:
         data = json.loads(content)
     except Exception:
+        post["copy_fail"] = "AI reply unreadable"
         return "", "", True, tokens, ""
     title = (data.get("title") or "").strip().strip('"').strip()
     summary = (data.get("summary") or "").strip().strip('"').strip()
     # Store the copy only if it's real — never a refusal/meta-comment about the source.
-    if not title or not summary or looks_like_meta(summary) or looks_like_meta(title):
+    if not title or not summary:
+        post["copy_fail"] = "AI left it blank: " + (str(data.get("blank_reason") or "").strip() or "no reason given")[:200]
+        return "", "", True, tokens, ""
+    if looks_like_meta(summary) or looks_like_meta(title):
+        post["copy_fail"] = "AI wrote a note about the source, not a summary: " + summary[:160]
         return "", "", True, tokens, ""
     hold = "When or where unknown" if data.get("when_where_known") is False else ""
     return title, summary, data.get("same_event") is not False, tokens, hold
@@ -1499,12 +1567,23 @@ EVENT_WINDOW_DAYS = 60     # how far back in Airtable the same-event check looks
 def recent_stories(days=EVENT_WINDOW_DAYS):
     """Every story stored in the last `days` (any status: a rejected event is not wanted again either)."""
     cut = (datetime.date.today() - datetime.timedelta(days=days)).isoformat()
-    return [f for f in story_copy() if (f.get("Date Harvested") or "")[:10] > cut]
+    return [f for f in story_copy() if (f.get("Date Harvested") or "9999")[:10] > cut]   # no date = just added
 
-def _triage_chat(prompt):
-    return groq_chat(TRIAGE_MODEL, prompt)
+def _match_cap():
+    return MATCH_TOKEN_CAP_SUNDAY if datetime.datetime.now(datetime.timezone.utc).weekday() == 6 else MATCH_TOKEN_CAP
 
-def same_event_check(posts, queue):
+def _match_chat(prompt):
+    """Answer a "same event?" question. The card-writing model up to its cap, then what the triage model has left."""
+    if MATCH_MODEL not in EXHAUSTED and USED[MATCH_MODEL] < _match_cap():
+        content, tok, status = groq_chat(MATCH_MODEL, prompt, temperature=0,
+                                         reasoning_effort="none" if MATCH_MODEL.startswith("qwen/") else None)
+        if status != "exhausted":
+            return content, tok, status
+    if TRIAGE_MODEL not in EXHAUSTED and USED[TRIAGE_MODEL] < DAILY_TOKENS:
+        return groq_chat(TRIAGE_MODEL, prompt)
+    return None, 0, "exhausted"
+
+def same_event_check(posts, queue, deadline=None):
     """Rulebook section 3: drop new copies of a story already in Airtable. Other copies of one event (today's
     and this week's queue) are flagged, not dropped: each carries p["event"] (the kept copy's link) and the
     copies carry p["twin_of"], so they are judged last and the weekly pick takes one per event. Every kept
@@ -1529,7 +1608,7 @@ def same_event_check(posts, queue):
     if not pairs:
         print(f"  Same-event check: no likely pairs among {len(posts)} new stories.")
         return posts, queue, 0, 0
-    same, tok, unanswered = events.ask_same(pairs, docs, _triage_chat)
+    same, tok, unanswered = events.ask_same(pairs, docs, _match_chat, deadline=deadline)
     if unanswered:
         print(f"  ! Same-event check: {unanswered} of {len(pairs)} pairs got no answer (counted as different).")
     grp = events.groups(len(docs), [k for k, v in same.items() if v])
@@ -1565,7 +1644,7 @@ def same_event_check(posts, queue):
         q["event"], q["twin_of"] = q["p"].get("event", q.get("event", "")), q["p"].get("twin_of", q.get("twin_of", ""))
     posts = [p for k, p in enumerate(posts) if k in keep_new]
     n = len(drop_new)
-    print(f"  Same-event check ({TRIAGE_MODEL}): {len(pairs)} likely pairs asked, {sum(same.values())} the same "
+    print(f"  Same-event check ({MATCH_MODEL}, then {TRIAGE_MODEL}): {len(pairs)} likely pairs asked, {sum(same.values())} the same "
           f"event; {len(drop_new)} copies of stories already in Airtable dropped, {len(twins)} copies flagged, "
           f"{len(upgrades)} queued stories moved to an approved outlet ({tok} tokens).")
     return posts, queue, n, tok
@@ -1574,7 +1653,7 @@ def judge_order(posts):
     """Rulebook section 8: past the daily ceiling the rest wait, so approved outlets and the AI Incident
     Database are judged first, then widely covered events, and flagged copies of an event last (stable, so
     the shuffle still mixes sources within each group)."""
-    return sorted(posts, key=lambda p: (bool(p.get("twin_of")),
+    return sorted(posts, key=lambda p: (bool(p.get("twin_of")), bool(p.get("unscreened")),
                                         not (outlets.approved(article_url(p)) or p.get("provenance") == "Incident DB"),
                                         -len(p.get("outlets") or [])))
 
@@ -1888,15 +1967,18 @@ def main():
     mode = "Manual" if dry else "Daily"
     print(("*** DRY RUN — judging only, nothing written ***\n" if dry else "")
           + f"Harvest mode: {mode}. Window: last {WINDOW_DAYS} days. Fetching candidates…")
-    deadline = time.time() + MAX_RUNTIME_MIN * 60
-    sources = load_sources()
+    started = time.time()
+    deadline = start_step("collect", COLLECT_MIN)
+    # Reddit closed its public feeds in November 2026, so its rows are skipped even if still switched on.
+    sources = [s for s in load_sources() if s["type"] not in ("Subreddit", "Keyword")]
     print(f"  {len(sources)} active sources loaded (weekly copy of the Airtable Sources table).")
 
     seen, posts, failed, read_ok, yt_skipped = set(), [], [], 0, 0
-    ok_names = []
+    ok_names, capped = [], []                # capped = steps that hit their time limit or a daily AI allowance
     for s in sources:
         if time.time() > deadline:
-            print("  ! Time budget reached during fetch — stopping early.")
+            print("  ! Time limit reached while collecting — stopping early.")
+            capped.append("collect")
             break
         typ = s["type"]
         if typ == "YouTube search":                       # Lane 2 (API, not a URL fetch)
@@ -1936,7 +2018,7 @@ def main():
         print(f"  Lane 2: skipped {yt_skipped} YouTube-search sources (no YOUTUBE_API_KEY set yet).")
     fetched_total = len(posts)
     if not dry:
-        pipeline_data.note_source_failures(failed, ok_names)   # the weekly health check warns on repeat failures
+        pipeline_data.note_source_failures(failed, ok_names, {s["name"] for s in sources})   # the weekly health check warns on repeat failures
     print(f"  {read_ok}/{len(sources)} sources read ({len(failed)} failed), {fetched_total} unique posts fetched.")
 
     # Recency window (A): drop anything older than the cutoff so we don't re-judge stale
@@ -1973,6 +2055,13 @@ def main():
     if not dry:
         posts = [p for p in posts if not (dedup_keys(p) & seen_set)]
     print(f"  Seen list: {n_seen} already looked at on an earlier day{' (kept for the dry run)' if dry else ''}.")
+    # Stories that got through triage on an earlier day but were never judged compete again for a few days.
+    # They are already screened, so a fresh copy of one is dropped here instead of paying for triage twice.
+    waiting = [p for p in pipeline_data.load_waiting(WAIT_DAYS) if not (dedup_keys(p) & (known | seen_set))]
+    waiting_keys = {u for p in waiting for u in dedup_keys(p)}
+    if not dry:
+        posts = [p for p in posts if not (dedup_keys(p) & waiting_keys)]
+    print(f"  Waiting list: {len(waiting)} screened stories from the last {WAIT_DAYS} days not judged yet.")
     n_yt_dropped = 0
 
     # AI-relevance gate for YouTube whole-channel feeds (see ai_relevant). Other
@@ -2006,29 +2095,50 @@ def main():
     # Stage A — cheap pre-triage (gpt-oss-20b) drops obvious junk so the expensive judge's
     # scarce budget is spent on plausible candidates. Fail-open; its own rate-limit bucket.
     # Rulebook section 9: AI Incident Database stories skip triage and go straight to the judge.
-    # Triage runs BEFORE the same-event check: about 7 in 10 items are junk, and asking "same event?" about them
-    # used close to half of the cheap model's daily token allowance.
     incident = [p for p in posts if p.get("provenance") == "Incident DB"]
-    posts, tok_triage, triage_dropped = pretriage([p for p in posts if p.get("provenance") != "Incident DB"], deadline)
+    deadline = start_step("triage", TRIAGE_MIN)
+    posts, _tok, triage_dropped = pretriage([p for p in posts if p.get("provenance") != "Incident DB"], deadline)
+    if TRIAGE_MODEL in EXHAUSTED or time.time() > deadline:
+        capped.append("triage")
     posts = incident + posts
-
-    # v3 same-event check on triage's survivors (cheapest first: code pairs, then the cheap model on the close calls).
-    queue = pipeline_data.load_queue()
-    before_same = list(posts)
-    if TRIAGE_ONLY:                          # the triage test checks triage alone (saves the cheap model's tokens)
-        n_same, tok_same = 0, 0
-    else:
-        posts, queue, n_same, tok_same = same_event_check(posts, queue)
-    kept_ids = {id(p) for p in posts}
-    same_dropped = [p for p in before_same if id(p) not in kept_ids]
-    tok_triage += tok_same
-    if TRIAGE_ONLY:
+    if TRIAGE_ONLY:                          # the triage test checks triage alone
         pipeline_data.save_triage_drops(triage_dropped)
         pipeline_data._write("triage-kept.json", [pipeline_data.slim(p) for p in posts])
         pipeline_data._write("triage-dropped.json", [pipeline_data.slim(p) for p in triage_dropped])
-        print(f"\nTRIAGE ONLY: {len(posts)} kept, {len(triage_dropped)} dropped, {tok_triage} tokens. "
+        print(f"\nTRIAGE ONLY: {len(posts)} kept, {len(triage_dropped)} dropped, {sum(USED.values())} tokens. "
               f"Saved to {pipeline_data.DIR}.")
         return
+    # Progress is saved after every step, so a run that is cut off keeps what it has done.
+    if not dry:
+        pipeline_data.save_triage_drops(triage_dropped)
+        pipeline_data.save_seen(seen_links, triage_dropped, dedup_keys)
+        pipeline_data.save_waiting(posts + waiting)
+    posts = posts + waiting
+
+    # Same-title cross-posts are dropped before the same-event check, so neither it nor the judge pays for them.
+    unique, seen_titles = [], set()
+    for p in posts:
+        norm = norm_title(p["title"])        # outlet-stripped, so cross-outlet reprints collide
+        if norm in seen_titles:
+            n_dup += 1
+            continue
+        seen_titles.add(norm)
+        unique.append(p)
+    posts = unique
+
+    # Same-event check on triage's survivors (cheapest first: code pairs, then the AI on the close calls).
+    deadline = start_step("same event", SAME_EVENT_MIN)
+    queue = pipeline_data.load_queue()
+    before_same = list(posts)
+    posts, queue, n_same, _tok = same_event_check(posts, queue, deadline)
+    if time.time() > deadline:
+        capped.append("same event")
+    kept_ids = {id(p) for p in posts}
+    same_dropped = [p for p in before_same if id(p) not in kept_ids]
+    if not dry:
+        pipeline_data.save_queue(queue)
+        pipeline_data.save_seen(seen_links, same_dropped, dedup_keys)
+        pipeline_data.save_waiting(posts)
 
     judged, errors, n_keep, n_rej, n_trusted = 0, 0, 0, 0, 0
     consec_err, consec_rl = 0, 0             # genuine-error streak vs rate-limit streak (tracked apart)
@@ -2036,25 +2146,28 @@ def main():
     passed, weak = [], []                    # [{"p":post, "t":verdict}, …]
     judged_posts = []                        # everything the judge returned a verdict for (-> seen list)
     judged_by_src = Counter()                # per source: how many of its items the judge read
-    # Pre-dedup: drop same-title cross-posts BEFORE batching, so batch slots aren't spent on dupes
-    # and the [i] indices stay clean.
-    to_judge, seen_titles = [], set()
-    for p in posts:
-        norm = norm_title(p["title"])        # outlet-stripped, so cross-outlet reprints collide
-        if norm in seen_titles:
-            n_dup += 1
-            continue
-        seen_titles.add(norm)
-        to_judge.append(p)
-    to_judge = read_articles(to_judge, deadline)
-    to_judge = judge_order(to_judge)         # approved outlets and Incident DB, then widely covered events
+    # Approved outlets and Incident DB first, then widely covered events. Pages are opened a block at a time, best
+    # first, until the judge is full: only stories about to be judged are read or looked for elsewhere.
+    order, ready, unreadable_out = judge_order(posts), [], []
+    deadline = start_step("judge", JUDGE_MIN + READ_MIN)
     batched = JUDGE_BATCH > 1
     sleep_between = JUDGE_BATCH_SLEEP if batched else JUDGE_SLEEP
     n_batches, stop = 0, False
     print(f"  Stage-B judge ({JUDGE_MODEL}, randomness {JUDGE_TEMPERATURE}): "
-          f"{'batched ×' + str(JUDGE_BATCH) if batched else 'single'} — {len(to_judge)} survivors, "
+          f"{'batched ×' + str(JUDGE_BATCH) if batched else 'single'} — {len(order)} stories, "
           f"up to {MAX_JUDGE} today")
-    for start in range(0, len(to_judge), JUDGE_BATCH):
+    checkpoint_at = 0
+
+    def save_progress():
+        """Write what is judged so far: passes to the week's queue, the rest of the stories to the waiting list."""
+        if dry:
+            return
+        pipeline_data.save_queue(queue + [queue_item(it["p"], it["t"]) for it in passed])
+        pipeline_data.save_seen(seen_links, judged_posts + unreadable_out, dedup_keys)
+        done = {id(p) for p in judged_posts + unreadable_out}
+        pipeline_data.save_waiting([p for p in posts if id(p) not in done])
+
+    while True:
         if judged >= MAX_JUDGE:              # the daily ceiling: the rest wait for tomorrow
             print(f"  ! Daily judge ceiling ({MAX_JUDGE}) reached — the rest wait for tomorrow.")
             break
@@ -2064,15 +2177,30 @@ def main():
             print(f"  ! Judge's daily token budget (~{JUDGE_TOKEN_BUDGET:,}) nearly used — the rest wait for tomorrow.")
             break
         if time.time() > deadline:
-            print("  ! Time budget reached during judging — stopping early.")
+            print("  ! Time limit reached during judging — the rest wait for tomorrow.")
+            capped.append("judge")
             break
-        chunk = to_judge[start:start + JUDGE_BATCH]
+        if len(ready) < JUDGE_BATCH and order:
+            block, order = order[:READ_BLOCK], order[READ_BLOCK:]
+            STEP["name"] = "read pages"
+            can_read = read_articles(block, deadline)
+            STEP["name"] = "judge"
+            ok_ids = {id(p) for p in can_read}
+            unreadable_out.extend(p for p in block if id(p) not in ok_ids)
+            ready.extend(can_read)
+            continue
+        if not ready:
+            break
+        chunk, ready = ready[:JUDGE_BATCH], ready[JUDGE_BATCH:]
         if batched:
             verdicts, tok, status = groq_judge_batch(chunk)
         else:
             v, tok, status = groq_judge(chunk[0]); verdicts = [v]
         tok_judge += tok
         n_batches += 1
+        if status == "exhausted":            # the judge model's daily allowance: the rest wait for tomorrow
+            capped.append("judge allowance")
+            break
         # A transient 429 (bucket briefly exhausted) is NOT a failure: back off, skip this chunk,
         # keep going. Only a PERSISTENT streak (the daily cap genuinely hit) stops the run.
         if status == "rate_limited":
@@ -2125,22 +2253,28 @@ def main():
                 weak.append({"p": p, "t": t})
         if stop:
             break
+        if judged - checkpoint_at >= 20:
+            save_progress()
+            checkpoint_at = judged
         time.sleep(sleep_between)            # pace under the judge's TPM bucket between batches
-    print(f"  Stage-B judged {judged}/{len(to_judge)} survivors across {n_batches} call(s); "
+    save_progress()
+    n_left = len(posts) - len(judged_posts) - len(unreadable_out)
+    print(f"  Stage-B judged {judged}/{len(posts)} stories across {n_batches} call(s); "
           f"{len(passed)} passed, {n_trusted} given an approved outlet's credibility.")
 
     # v3 better source: strong stories held back only by their outlet, swapped automatically when found.
-    swapped, searched, tok_better = better_source.improve(
-        weak, judge_verdict, _triage_chat, _google_text, _google_post, _read_page, deadline)
-    tok_triage += tok_better
+    deadline = start_step("better source", BETTER_SOURCE_MIN)
+    swapped, searched, _tok = better_source.improve(
+        weak, judge_verdict, _match_chat, _google_text, _google_post, _read_page, deadline)
     passed.extend(swapped)
     print(f"  Better source: {searched} searched, {len(swapped)} swapped to an approved outlet.")
 
     tok_copy = 0                             # card copy is written on Sunday, for the week's picks only
-    total_tokens = tok_triage + tok_judge
-    per = f", {tok_judge // judged}/judge" if judged else ""
-    print(f"  Groq tokens this run: {total_tokens} total — A/triage + same event + better source "
-          f"{tok_triage} ({TRIAGE_MODEL}), B/judge {tok_judge} ({JUDGE_MODEL}{per}).")
+    total_tokens = sum(USED.values())
+    tok_triage = total_tokens - tok_judge    # triage, same event, blocked pages and better source
+    print("  Tokens by step: " + ", ".join(f"{k} {v:,}" for k, v in STEP_USED.items())
+          + " | by model: " + ", ".join(f"{k} {v:,}" for k, v in USED.items())
+          + f" | {(time.time() - started) / 60:.0f} minutes" + (f" | limits hit: {', '.join(capped)}" if capped else ""))
     if dry:
         print(f"\nDRY RUN complete — {n_keep} passed the bar, {n_rej} weak or rejected, {judged} judged, "
               f"{len(swapped)} better sources found. Nothing written.")
@@ -2149,10 +2283,11 @@ def main():
     # The week's queue (Sunday's pick reads it) and the seen list; triage's drops saved for checks.
     queue.extend(queue_item(it["p"], it["t"]) for it in passed)
     pipeline_data.save_queue(queue)
-    pipeline_data.save_seen(seen_links, triage_dropped + same_dropped + judged_posts, dedup_keys)
-    drops_file = pipeline_data.save_triage_drops(triage_dropped)
-    print(f"  Queue: {len(passed)} added, {len(queue)} waiting for Sunday's pick."
-          + (f" Triage drops saved to {drops_file.name}." if drops_file else ""))
+    print(f"  Queue: {len(passed)} added, {len(queue)} waiting for Sunday's pick. {n_left} stories kept for tomorrow's judge.")
+    pipeline_data.save_last_run({
+        "date": pipeline_data.today(), "judged": judged, "available": len(posts) - len(unreadable_out), "passed": len(passed),
+        "left_waiting": n_left, "limits_hit": capped, "minutes": round((time.time() - started) / 60),
+        "tokens_by_step": dict(STEP_USED), "tokens_by_model": dict(USED)})
 
     # Per-source yield, saved in the working files; the weekly pick writes it to the Sources table (push_yields).
     # "Found" = this source's share of the pool (snapshotted above).
@@ -2165,7 +2300,7 @@ def main():
         "tok_triage": tok_triage, "tok_judge": tok_judge, "tok_copy": tok_copy,
         "judge_mode": f"batch-{JUDGE_BATCH}" if JUDGE_BATCH > 1 else "single",
         "too_old": n_too_old, "duplicates": n_dup + n_seen, "yt_dropped": n_yt_dropped,
-        "triage_dropped": len(triage_dropped), "not_judged": max(0, len(to_judge) - judged),
+        "triage_dropped": len(triage_dropped), "not_judged": max(0, n_left),
         "passed": len(passed), "held": 0,
         "triage_sample": triage_sample(triage_dropped),
         "same_event": n_same, "approved": sum(1 for p in judged_posts if outlets.approved(article_url(p))),

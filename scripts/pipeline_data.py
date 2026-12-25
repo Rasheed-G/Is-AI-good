@@ -4,6 +4,8 @@
   seen.json             every link the triage or judge already looked at (kept 60 days), so a story found again
                         tomorrow (the look-back overlaps) is never paid for twice
   queue.json            stories that passed the bar this week, waiting for Sunday's pick
+  waiting.json          stories that passed triage but were not judged yet; they compete again for a few days
+  last-run.json         what the last daily run did (judged, tokens per step, limits hit), read by check_run.py
   triage-drops/DATE.csv what triage threw away each day: headline, snippet, link (owner, 2026-11-02)
   not-picked/DATE.json  passes the weekly pick left out, kept for checks instead of in Airtable
   copies/*.json         copies of the Airtable tables the daily run reads, refreshed weekly (see copy_of)
@@ -74,6 +76,35 @@ def save_queue(queue):
     _write("queue.json", queue)
 
 
+# --- screened stories waiting for the judge ---------------------------------------
+WAIT_BODY = 1500          # characters kept per waiting story (the page is opened again when its turn comes)
+WAIT_MAX = 400
+
+
+def load_waiting(days):
+    """Stories that passed triage in the last `days` days and were never judged."""
+    cut = (datetime.date.today() - datetime.timedelta(days=days)).isoformat()
+    return [p for p in _read("waiting.json", []) if p.get("waiting_since", "") >= cut]
+
+
+def save_waiting(posts):
+    out = []
+    for p in sorted(posts, key=lambda p: bool(p.get("unscreened")))[:WAIT_MAX]:      # screened ones first
+        q = slim(p)
+        q["selftext"] = q["selftext"][:WAIT_BODY]
+        q["over_18"] = bool(p.get("over_18"))
+        q["created"] = p.get("created") or ""
+        q["waiting_since"] = p.get("waiting_since") or today()
+        if p.get("unscreened"):
+            q["unscreened"] = True
+        out.append(q)
+    _write("waiting.json", out)
+
+
+def save_last_run(info):
+    _write("last-run.json", info)
+
+
 # --- triage drops and leftovers ---------------------------------------------------
 def save_same_event(log):
     """Every same-event drop (a copy of a story already in Airtable) and flag, with the story it matched, so the
@@ -132,6 +163,18 @@ def save_not_picked(items):
         _write(f"not-picked/{today()}.json", items)
 
 
+def save_card_failures(rows):
+    """Why each picked story's card couldn't be written: headline, link, reason, what happens next."""
+    if not rows:
+        return
+    p = _path(f"card-failures/{today()}.csv")
+    p.parent.mkdir(parents=True, exist_ok=True)
+    with p.open("w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["Headline", "Link", "Theme", "Reason", "Next"])
+        w.writerows(rows)
+
+
 # --- copies of Airtable tables ----------------------------------------------------
 # The daily run reads copies of the Airtable tables it needs instead of asking Airtable every night. Every
 # request to Airtable counts against its monthly limit, and these tables only change when someone edits them or
@@ -184,10 +227,12 @@ def add_yields(found, judged):
     _write("source-yields.json", pending)
 
 
-def note_source_failures(failed, read_ok_names):
+def note_source_failures(failed, read_ok_names, current=None):
     """Count, per source, how many daily runs in a row it has failed (reset when it reads fine again).
     The weekly health check warns about any source failing 3 runs or more."""
     streaks = _read("source-failures.json", {})
+    if current is not None:                  # a source we no longer read is no longer failing
+        streaks = {n: k for n, k in streaks.items() if n in current}
     for name in read_ok_names:
         streaks.pop(name, None)
     for name in failed:
@@ -229,3 +274,12 @@ def load_yields():
 
 def clear_yields():
     _write("source-yields.json", {})
+
+
+# --- Sunday's pick: run once a week -----------------------------------------------
+def last_pick():
+    return _read("last-pick.json", {}).get("date", "")
+
+
+def save_last_pick():
+    _write("last-pick.json", {"date": today()})
