@@ -5,6 +5,7 @@ name: v3 tests
 # downloadable file on the run (artifact "v3-test-results"). Each uses AI allowance, so each runs only when its
 # label is added to the v3 pull request, after the owner says yes:
 #   v3-duplicate-test   same-event check on the stories in Airtable      ~40K triage-model tokens
+#   v3-duplicate-more   the same, only the pairs after the first 300
 #   v3-triage-test      practice sweep + 50 triage drops to the judge   ~45K triage + ~75K judge tokens
 #   v3-health-check     newest story's age, Airtable rows, broken links  no AI
 #   v3-card-test        writes cards for stories whose card failed before, prints them   ~45K card-model tokens
@@ -36,7 +37,7 @@ jobs:
     steps:
       - name: Token for the archive (duplicate test only)
         id: app
-        if: github.event.label.name == 'v3-duplicate-test' && vars.PUBLISH_APP_CLIENT_ID != ''
+        if: startsWith(github.event.label.name, 'v3-duplicate-') && vars.PUBLISH_APP_CLIENT_ID != ''
         uses: actions/create-github-app-token@v3
         with:
           client-id: ${{ vars.PUBLISH_APP_CLIENT_ID }}
@@ -68,6 +69,7 @@ jobs:
         run: |
           case "${{ github.event.label.name }}" in
             v3-duplicate-test) python -u tests/duplicate_test.py ;;
+            v3-duplicate-more) FROM_PAIR=300 python -u tests/duplicate_test.py ;;
             v3-triage-test)    python -u tests/triage_test.py ;;
             v3-card-test)      python -u tests/card_test.py ;;
             v3-full-run)       python -u scripts/harvest_reddit.py; FORCE=1 python -u scripts/weekly_pick.py; python -u scripts/check_run.py ;;

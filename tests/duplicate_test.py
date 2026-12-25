@@ -86,7 +86,7 @@ def main():
 
     if CODE_ONLY:
         return code_only(docs, ids, key_pairs, key_groups())
-    pairs = events.candidate_pairs(docs, MAX_PAIRS)
+    pairs = events.candidate_pairs(docs, MAX_PAIRS)[int(os.environ.get("FROM_PAIR", "0")):]   # FROM_PAIR: only the pairs after it
     asked = {(a, b) for a, b, _s in pairs}
     found = key_pairs & asked
     print(f"{len(docs)} stories; key has {len(key_pairs)} same-event pairs; the code put forward {len(pairs)} pairs, "
@@ -106,6 +106,7 @@ def main():
         "stories": len(docs), "duplicates_caught": got, "key_pairs": len(key_pairs), "pairs_asked": len(pairs),
         "key_pairs_put_forward_by_code": len(found), "tokens": tokens, "unanswered": unanswered,
         "agree_with_key": agree, "agree_share": round(agree / len(same), 3) if same else None,
+        "ai_and_key_say_same": [[ids[a], ids[b]] for (a, b), v in same.items() if v and truth(a, b)],
         "ai_said_same_key_says_different": [show(a, b) for a, b in false_same],
         "ai_said_different_key_says_same": [show(a, b) for a, b in missed],
         "key_pairs_the_code_never_put_forward": [show(a, b) for a, b in never_asked],
