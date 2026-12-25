@@ -1357,11 +1357,16 @@ def copy_prompt(post, body):
     return ('Write the card for the item below, for "Is AI Good?", a gallery of real, sourced stories '
             "of harm from AI. Follow these rules exactly:\n\n"
             f"{COPY_RULES}\n\n"
-            'Return STRICT JSON only: {"title": "our own title", "summary": "the summary", '
-            '"same_event": true or false, "when_where_known": true or false, "blank_reason": ""}. "same_event" is false when the '
+            'Return STRICT JSON only: {"facts": ["..."], "title": "our own title", "summary": "the summary", '
+            '"same_event": true or false, "when_where_known": true or false, "blank_reason": ""}. Fill in "facts" first: 3 to 6 short phrases copied word for word from '
+            "the body, covering every number, name, place and claim you will use, each with what it refers to. Then write "
+            "the title and summary from those facts alone. Each number must still count exactly what it counts in the "
+            'body: keep words like "about", "up to", "all or most", never join two facts into a cause the body '
+            "doesn't state, and never say the rest did or didn't do something unless the body does. "
+            '"same_event" is false when the '
             "source headline below is about a different event from what the body (and so the summary) "
-            'describes. "when_where_known" is false when the body gives neither when the harm happened '
-            "(at least the month and year) nor where (at least the country).\n"
+            'describes. "when_where_known" is false only when BOTH are missing: when it happened (at least the '
+            "month and year; for a study or report, when it was published counts) and where (at least the country).\n"
             # The model doesn't know today's date: without the published date it invents one when it
             # turns "Wednesday" or "last week" into a date (seen in the first judge check).
             "Work out dates only from the published date below and what the body says; if a date "
