@@ -24,7 +24,8 @@ CARD = {"title": "Our title", "summary": "A clear summary of what happened to a 
 class World:
     """The pretend Groq: tokens allowed per model for the day, and how each model misbehaves."""
     def __init__(self, day=None, minute_storm=(), hang=(), blank=lambda title: False):
-        self.left = {H.TRIAGE_MODEL: 200_000, H.JUDGE_MODEL: 200_000, H.MATCH_MODEL: 200_000, **(day or {})}
+        self.left = {**dict.fromkeys((H.TRIAGE_MODEL, H.JUDGE_MODEL, H.MATCH_MODEL, H.COPY_MODEL), 200_000), **(day or {})}
+        self.requests = dict.fromkeys(self.left, 100)        # Groq's other daily limit
         self.minute_storm, self.hang, self.blank = set(minute_storm), set(hang), blank
 
     def groq(self, payload):
@@ -33,12 +34,13 @@ class World:
         if model in self.hang:
             raise TimeoutError("timed out")
         cost = 2590 if "pre-filter" in prompt else 5800 if "editorial judge" in prompt else 2350
-        kind = "minute" if model in self.minute_storm else "day" if self.left[model] < cost else None
+        kind = "minute" if model in self.minute_storm else "day" if self.left[model] < cost or self.requests[model] < 1 else None
         if kind:
             msg = f"Rate limit reached for model `{model}` on tokens per {kind} (TP{kind[0].upper()}): Limit 200000, Used 199000, Requested {cost}. Please try again."
             raise urllib.error.HTTPError("u", 429, "m", {"retry-after": "900" if kind == "day" else "20"},
                                          io.BytesIO(json.dumps({"error": {"message": msg}}).encode()))
         self.left[model] -= cost
+        self.requests[model] -= 1
         if "pre-filter" in prompt:
             n = len(re.findall(r"^\d+\. ", prompt.split("covering every item.")[1], re.M))
             out = {"results": [{"n": i + 1, "v": "KEEP" if i % 3 == 0 else "DROP"} for i in range(n)]}
@@ -56,7 +58,7 @@ class World:
 
 
 def install(world, n_new, day):
-    H.USED.clear(); H.STEP_USED.clear(); H.EXHAUSTED.clear(); H.BLOCKED.update(searched=0, seconds=0.0)
+    H.USED.clear(); H.CALLS.clear(); H.STEP_USED.clear(); H.EXHAUSTED.clear(); H.BLOCKED.update(searched=0, seconds=0.0)
     H.STEP.update(name="", deadline=None)
     H.http_json = lambda url, headers=None, data=None, method="GET": (
         world.groq(json.loads(data)) if "groq" in url else {"records": []})

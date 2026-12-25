@@ -219,7 +219,7 @@ def main():
         "judge_mode": "", "passed": len(queue), "held": sum(1 for k in kept if k["fields"].get("Hold reason")),
         "queued": len(carry),
     })
-    print("  Tokens by model: " + ", ".join(f"{k} {v:,}" for k, v in H.USED.items()))
+    print("  Tokens by model: " + ", ".join(f"{k} {v:,} in {H.CALLS[k]} requests" for k, v in H.USED.items()))
     print(f"\nDone. {len(kept)} stories written as Candidates, {len(failures)} without a card (their places went to the "
           f"next best), {n_reprint} reprints skipped, "
           f"{len(carry)} carried to next week, {len(not_picked)} not picked (saved to not-picked/), {tok_copy} copy tokens.")

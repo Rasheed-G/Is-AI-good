@@ -33,7 +33,7 @@ TABLE = "tblnfUTaXWRD3VYk6"
 # and llama-3.1-8b-instant were BOTH deprecated (shutdown ~08/16/26) — do not resurrect.
 TRIAGE_MODEL = "openai/gpt-oss-20b"    # Stage A: cheap recall-biased junk drop (batched)
 JUDGE_MODEL  = "openai/gpt-oss-120b"   # Stage B: keep/reject + theme + score + sensitivity
-MATCH_MODEL  = os.environ.get("MATCH_MODEL", "qwen/qwen3.8-27b")   # "same event?" questions; spills to the triage model
+MATCH_MODEL  = os.environ.get("MATCH_MODEL", "openai/gpt-oss-safeguard-20b")   # "same event?" questions; spills to the triage model
 COPY_MODEL   = "qwen/qwen3.8-27b"      # Stage C: card summary, keepers only (qwen3.6-27b decommissioned 09/14/26)
 GROQ_MODEL = JUDGE_MODEL               # back-compat alias for any external caller
 
@@ -88,11 +88,9 @@ GROQ_SLEEP = JUDGE_SLEEP  # back-compat alias
 # on clear items; borderline errors mostly systematic but low-stakes). JUDGE_BATCH=1 (env) reverts
 # to the proven single-item path instantly — no code change.
 JUDGE_BATCH = int(os.environ.get("JUDGE_BATCH", "4"))
-# "Same event?" questions run on the card-writing model, which is nearly idle Monday to Saturday, so triage has its
-# own model to itself. Its allowance is shared with the week's cards on Sundays, so the cap is lower that day; past
-# the cap the questions go to whatever the triage model has left.
-MATCH_TOKEN_CAP = 120_000
-MATCH_TOKEN_CAP_SUNDAY = 50_000
+# "Same event?" questions have a model of their own, so triage, matching, judging and card writing never share an
+# allowance. Groq's free plan gives EACH model about 200K tokens AND 100 requests a day (tests/ai_limits.py prints the
+# real numbers), both refilling steadily, so count requests as well as tokens before adding work to a model.
 DAILY_TOKENS = 195_000    # stop using a model at about this many tokens in one run (Groq allows ~200K a day)
 JUDGE_TOKEN_BUDGET = 185_000   # of Groq's ~200K tokens/day for the judge model; the judge stops before it
 JUDGE_BATCH_SLEEP = int(os.environ.get("JUDGE_BATCH_SLEEP", "20"))  # sec between batch calls.
@@ -819,6 +817,7 @@ def _strip_reasoning(text):
     return text
 
 USED = Counter()          # tokens used in this run, per model (every call, whichever step made it)
+CALLS = Counter()         # answered requests in this run, per model
 STEP_USED = Counter()     # tokens used in this run, per step
 EXHAUSTED = set()         # models whose daily allowance ran out during this run
 STEP = {"name": "", "deadline": None}
@@ -870,6 +869,7 @@ def groq_chat(model, prompt, temperature=0.2, json_mode=True, reasoning_effort=N
                              data=body, method="POST")
             tokens = int((resp.get("usage") or {}).get("total_tokens") or 0)
             USED[model] += tokens
+            CALLS[model] += 1
             STEP_USED[STEP["name"] or "other"] += tokens
             return _strip_reasoning(resp["choices"][0]["message"]["content"]), tokens, "ok"
         except urllib.error.HTTPError as e:
@@ -1582,12 +1582,9 @@ def recent_stories(days=EVENT_WINDOW_DAYS):
     cut = (datetime.date.today() - datetime.timedelta(days=days)).isoformat()
     return [f for f in story_copy() if (f.get("Date Harvested") or "9999")[:10] > cut]   # no date = just added
 
-def _match_cap():
-    return MATCH_TOKEN_CAP_SUNDAY if datetime.datetime.now(datetime.timezone.utc).weekday() == 6 else MATCH_TOKEN_CAP
-
 def _match_chat(prompt):
-    """Answer a "same event?" question. The card-writing model up to its cap, then what the triage model has left."""
-    if MATCH_MODEL not in EXHAUSTED and USED[MATCH_MODEL] < _match_cap():
+    """Answer a "same event?" question. The matching model, then what the triage model has left."""
+    if MATCH_MODEL not in EXHAUSTED and USED[MATCH_MODEL] < DAILY_TOKENS:
         content, tok, status = groq_chat(MATCH_MODEL, prompt, temperature=0,
                                          reasoning_effort="none" if MATCH_MODEL.startswith("qwen/") else None)
         if status != "exhausted":
@@ -2286,7 +2283,7 @@ def main():
     total_tokens = sum(USED.values())
     tok_triage = total_tokens - tok_judge    # triage, same event, blocked pages and better source
     print("  Tokens by step: " + ", ".join(f"{k} {v:,}" for k, v in STEP_USED.items())
-          + " | by model: " + ", ".join(f"{k} {v:,}" for k, v in USED.items())
+          + " | by model: " + ", ".join(f"{k} {v:,} in {CALLS[k]} requests" for k, v in USED.items())
           + f" | {(time.time() - started) / 60:.0f} minutes" + (f" | limits hit: {', '.join(capped)}" if capped else ""))
     if dry:
         print(f"\nDRY RUN complete — {n_keep} passed the bar, {n_rej} weak or rejected, {judged} judged, "
@@ -2300,7 +2297,7 @@ def main():
     pipeline_data.save_last_run({
         "date": pipeline_data.today(), "judged": judged, "available": len(posts) - len(unreadable_out), "passed": len(passed),
         "left_waiting": n_left, "limits_hit": capped, "minutes": round((time.time() - started) / 60),
-        "tokens_by_step": dict(STEP_USED), "tokens_by_model": dict(USED)})
+        "tokens_by_step": dict(STEP_USED), "tokens_by_model": dict(USED), "requests_by_model": dict(CALLS)})
 
     # Per-source yield, saved in the working files; the weekly pick writes it to the Sources table (push_yields).
     # "Found" = this source's share of the pool (snapshotted above).

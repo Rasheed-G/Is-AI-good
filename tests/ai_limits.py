@@ -14,7 +14,7 @@ def main():
     models = sorted(m["id"] for m in json.loads(urllib.request.urlopen(req, timeout=30).read())["data"])
     print("Models:", ", ".join(models))
     for m in models:
-        if re.search(r"whisper|orpheus|tts|guard-2", m):
+        if re.search(r"whisper|orpheus|tts|prompt-guard", m):
             continue
         body = json.dumps({"model": m, "max_tokens": 1, "messages": [{"role": "user", "content": "Hi"}]}).encode()
         note = "ok"
