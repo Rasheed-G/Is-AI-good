@@ -1364,6 +1364,9 @@ def copy_prompt(post, body):
             'body: keep words like "about", "up to", "all or most", never join two facts into a cause the body '
             "doesn't state, and never say the rest did or didn't do something unless the body does. "
             '"ai_role" is what AI did in this story, in a few words from the body; the title or summary must say it too. '
+            "It must be something AI really did, or a failure or misuse of it that happened: AI mentioned as a "
+            "possibility, ruled out, or only as advice doesn't count. When the body covers several cases, write about "
+            "the one where AI did the harm. Don't add an effect on people that the body doesn't state. "
             'If the body shows no part played by AI, leave "ai_role", "title" and "summary" as "". '
             '"same_event" is false when the '
             "source headline below is about a different event from what the body (and so the summary) "

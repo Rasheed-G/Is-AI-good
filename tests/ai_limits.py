@@ -1,0 +1,35 @@
+"""Print each Groq model's real limits, from Groq's own replies (one tiny request per model). Changes nothing.
+
+Run (GitHub Actions, label "v3-ai-limits" on a PR):  python tests/ai_limits.py
+"""
+import os, json, re, urllib.request, urllib.error
+
+KEY = os.environ["GROQ_API_KEY"]
+HEAD = {"Authorization": f"Bearer {KEY}", "Content-Type": "application/json", "User-Agent": "Mozilla/5.0 Chrome/120.0"}
+WANT = ("limit-requests", "remaining-requests", "reset-requests", "limit-tokens", "remaining-tokens")
+
+
+def main():
+    req = urllib.request.Request("https://api.groq.com/openai/v1/models", headers=HEAD)
+    models = sorted(m["id"] for m in json.loads(urllib.request.urlopen(req, timeout=30).read())["data"])
+    print("Models:", ", ".join(models))
+    for m in models:
+        if re.search(r"whisper|orpheus|tts|guard-2", m):
+            continue
+        body = json.dumps({"model": m, "max_tokens": 1, "messages": [{"role": "user", "content": "Hi"}]}).encode()
+        note = "ok"
+        try:
+            h = urllib.request.urlopen(urllib.request.Request("https://api.groq.com/openai/v1/chat/completions", data=body,
+                                                              headers=HEAD), timeout=30).headers
+        except urllib.error.HTTPError as e:
+            h, text = e.headers, e.read().decode("utf-8", "replace")
+            found = re.search(r"on ([a-z ]+ per [^:]*: Limit \d+, Used \d+)", text)
+            note = f"{e.code} {found.group(1) if found else ''}"
+        except Exception as e:
+            print(f"{m}: {e}")
+            continue
+        print(f"{m}: {note} | " + ", ".join(f"{k} {h.get('x-ratelimit-' + k)}" for k in WANT))
+
+
+if __name__ == "__main__":
+    main()

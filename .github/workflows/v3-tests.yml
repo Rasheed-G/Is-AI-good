@@ -5,6 +5,7 @@ name: v3 tests
 # downloadable file on the run (artifact "v3-test-results"). Each uses AI allowance, so each runs only when its
 # label is added to the v3 pull request, after the owner says yes:
 #   v3-duplicate-test   same-event check on the stories in Airtable      ~40K triage-model tokens
+#   v3-ai-limits        each AI model's real limits, one tiny request per model
 #   v3-duplicate-more   the same, only the pairs after the first 300
 #   v3-triage-test      practice sweep + 50 triage drops to the judge   ~45K triage + ~75K judge tokens
 #   v3-health-check     newest story's age, Airtable rows, broken links  no AI
@@ -69,6 +70,7 @@ jobs:
         run: |
           case "${{ github.event.label.name }}" in
             v3-duplicate-test) python -u tests/duplicate_test.py ;;
+            v3-ai-limits)      python -u tests/ai_limits.py ;;
             v3-duplicate-more) FROM_PAIR=300 python -u tests/duplicate_test.py ;;
             v3-triage-test)    python -u tests/triage_test.py ;;
             v3-card-test)      python -u tests/card_test.py ;;
