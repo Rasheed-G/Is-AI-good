@@ -1,8 +1,8 @@
 name: Weekly pick
 
 # v3: once a week, when Sunday's daily harvest finishes (it starts this workflow), rank the week's passes, keep the best
-# 4 per theme, write their card copy and store them as Candidates (scripts/weekly_pick.py). Publish &
-# deploy runs when this finishes. Then the health check (newest story's age, Airtable rows, broken links).
+# 4 per theme and store them as Candidates (scripts/weekly_pick.py; their cards were written daily). It then
+# starts Publish & deploy. Then the health check (newest story's age, Airtable rows, broken links).
 # The Monday schedule is a backup: it does nothing if Sunday's pick already ran.
 on:
   schedule:
@@ -16,6 +16,7 @@ on:
 
 permissions:
   contents: write
+  actions: write           # start Publish & deploy when the pick is done
 
 concurrency:
   group: pipeline-data
@@ -54,4 +55,10 @@ jobs:
       - name: Save the working files
         if: always()
         run: bash scripts/pipeline_data.sh push "Weekly pick"
+      - name: Start Publish & deploy (only if a pick was made today)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if grep -q "$(date -u +%F)" pipeline-data/last-pick.json 2>/dev/null; then gh workflow run deploy.yml --ref main; else echo "No pick today."; fi
 # Weekly pick workflow for AI Harm Watch.

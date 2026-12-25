@@ -99,24 +99,25 @@ def daily(name, world, n_new=650, day=1, fresh=True):
     info = D._read("last-run.json", {})
     warn = check_run.problems(info, D.today())
     mins = (clock[0] - t0) / 60
-    print(f"{name:<46} judged {info['judged']:>3} | waiting {len(D._read('waiting.json', [])):>3} | {mins:>3.0f} min | "
-          f"{info['tokens_by_step']} | {'WARNS: ' + '; '.join(warn) if warn else 'no warning'}")
+    print(f"{name:<46} judged {info['judged']:>3} | waiting {len(D._read('waiting.json', [])):>3} | cards {info['cards']:>2} | "
+          f"{mins:>3.0f} min | {info['tokens_by_step']} | {'WARNS: ' + '; '.join(warn) if warn else 'no warning'}")
     return info, warn, mins, log.getvalue()
 
 
 def main():
-    limit = sum((H.COLLECT_MIN, H.TRIAGE_MIN, H.SAME_EVENT_MIN, H.READ_MIN, H.JUDGE_MIN)) + H.BETTER_SOURCE_MIN
+    limit = sum((H.COLLECT_MIN, H.TRIAGE_MIN, H.SAME_EVENT_MIN, H.READ_MIN, H.JUDGE_MIN)) + H.BETTER_SOURCE_MIN + H.CARD_MIN
     ok = lambda cond, what: print(f"    {'pass' if cond else 'FAIL'}: {what}") or cond
     results = []
     i, w, m, _ = daily("normal day", World())
-    results += [ok(i["judged"] >= 100 and not w, "at least 100 judged, no warning")]
+    results += [ok(i["judged"] >= 100 and not w, "at least 100 judged, no warning"),
+                ok(i["cards"] == H.CARDS_PER_DAY and max(H.CALLS.values()) < 100, f"a full day's cards; most requests to one model: {max(H.CALLS.values())} of 100")]
     before = {p["permalink"] for p in D._read("waiting.json", [])}
     i, w, m, log = daily("next day, waiting stories compete", World(), n_new=60, day=2, fresh=False)
     results += [ok(i["judged"] >= 60 and before - {p["permalink"] for p in D._read("waiting.json", [])}, "stories left over were judged")]
     i, w, m, _ = daily("triage model runs out half way", World(day={H.TRIAGE_MODEL: 60_000}))
     results += [ok(i["judged"] >= 100 and w, "judging still happens, and it warns")]
     i, w, m, _ = daily("duplicate check's model already used up", World(day={H.MATCH_MODEL: 0}))
-    results += [ok(i["judged"] >= 100, "judging still happens")]
+    results += [ok(i["judged"] >= 100 and w, "judging still happens, and it warns that no cards were written")]
     i, w, m, _ = daily("both small models used up", World(day={H.MATCH_MODEL: 0, H.TRIAGE_MODEL: 0}))
     results += [ok(i["judged"] >= 100 and w, "judging still happens, and it warns")]
     i, w, m, _ = daily("small models stuck on the per-minute limit", World(minute_storm=(H.MATCH_MODEL, H.TRIAGE_MODEL)))
@@ -125,6 +126,9 @@ def main():
     results += [ok(i["judged"] >= 80 and m <= limit + 5, f"judging still happens, inside {limit} minutes")]
     i, w, m, _ = daily("judge model used up", World(day={H.JUDGE_MODEL: 30_000}))
     results += [ok(i["judged"] < 80 and w and len(D._read("waiting.json", [])) > 100, "it warns, and the unjudged stories are kept")]
+    i, w, m, _ = daily("half the cards fail", World(blank=lambda t: int(re.search(r"x(\d+)", t)[1]) % 2))
+    q = D.load_queue()
+    results += [ok(i["cards_failed"] > 5 and all(x.get("card_fail") for x in q if x.get("card_tries")), "each failure has a reason and stays for one more try")]
     (D.DIR / "last-run.json").unlink()
     results += [ok(check_run.problems({}, D.today()), "a run that never finished also warns")]
 
@@ -141,8 +145,8 @@ def main():
         weekly_pick.main()
     cards = D._read("trial-cards.json", [])
     left = D.load_queue()
-    results += [ok(len(cards) == H.MAX_PER_THEME and all("good" in c["Source headline"] for c in cards), "2 failed cards, still a full 4 for the theme"),
-                ok(sum("bad" in x["p"]["title"] for x in left) == 2, "the failed stories get one more Sunday"),
+    results += [ok(len(cards) == H.MAX_PER_THEME and len({c["Source headline"] for c in cards}) == 4 and all("good" in c["Source headline"] for c in cards), "2 failed cards, still a full 4 for the theme"),
+                ok(sum("bad" in x["p"]["title"] for x in left) == 2, "the failed stories get one more try"),
                 ok(len(left) == 5, "nothing else is lost")]
     with contextlib.redirect_stdout(io.StringIO()) as log:
         weekly_pick.main()

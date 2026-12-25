@@ -1,6 +1,6 @@
 # Editorial rulebook
 
-**Version 5** (2026-12-25: a card can be about a group of people or what a study found, not only a named person; a story whose card can't be written gives its place to the next best; a time limit for each daily step; unjudged stories wait up to 3 days; a last duplicate check before the weekly pick; Reddit no longer read; judging unchanged, so no re-judge. Version 4 2026-12-07: card copy rewritten (the person harmed first, concrete detail, when and where, at most about 70 words, UK dates, no guessing) and a card is never written from a feed snippet; judging unchanged, so no re-judge. Version 3 live 2026-11-09; written 2026-11-02, amended 2026-11-03 and 2026-11-05: judge ceiling 140, same-event check widened (300 pairs a day, closest pairs first) and flags copies instead of dropping them, free outlets before paywalled ones, unpicked passes wait one more week, Incident Database first and past triage, BleepingComputer approved; daily judging and a weekly pick, approved outlets, same-event duplicate check, a better source found automatically, judge randomness off. Version 2 2026-10-30, after the step 5 sample checks: politics rejects removed, rejects 2, 3 and "not in English" clearer, image rule softened; version 1 locked 2026-10-29)
+**Version 5** (2026-12-25: a card can be about a group of people or what a study found, not only a named person; cards are written the day a story passes, so the weekly pick chooses only from stories that have one; a time limit for each daily step; unjudged stories wait up to 3 days; a last duplicate check before the weekly pick; Reddit no longer read; judging unchanged, so no re-judge. Version 4 2026-12-07: card copy rewritten (the person harmed first, concrete detail, when and where, at most about 70 words, UK dates, no guessing) and a card is never written from a feed snippet; judging unchanged, so no re-judge. Version 3 live 2026-11-09; written 2026-11-02, amended 2026-11-03 and 2026-11-05: judge ceiling 140, same-event check widened (300 pairs a day, closest pairs first) and flags copies instead of dropping them, free outlets before paywalled ones, unpicked passes wait one more week, Incident Database first and past triage, BleepingComputer approved; daily judging and a weekly pick, approved outlets, same-event duplicate check, a better source found automatically, judge randomness off. Version 2 2026-10-30, after the step 5 sample checks: politics rejects removed, rejects 2, 3 and "not in English" clearer, image rule softened; version 1 locked 2026-10-29)
 
 The one reference point for what the gallery collects, keeps and shows. The pipeline reads this file: the theme
 list, the judge, triage and card copy instructions, and the site's theme summaries all come from here. Change a
@@ -214,8 +214,8 @@ source headline stays stored.
   **not written**. The same goes for judging: a story whose page we can't read is judged from a readable report
   of the same event, or set aside, never judged from a snippet. We never get around a site's bot check.
 - **If the card can't be written** (the AI fails or refuses, or the article can't be read), the story isn't stored or
-  published. Its place goes to the theme's next best story, the reason is saved, and it gets one more try the
-  Sunday after, then it is dropped. Raw article text never goes on a card.
+  published. The reason is saved and it gets one more try the next day, then it is dropped, so Sunday's pick chooses
+  only from stories that have a card. Raw article text never goes on a card.
 
 **Examples.**
 *Person named.* Before: *"In 2020, Detroit police arrested Robert Williams after facial recognition software matched
@@ -262,7 +262,8 @@ This is one driver's account, reported by Electrek."*
 | Same-event checks ⚙ | Most pairs the cheap AI checks per day (up to 8 per new story). A copy of a story already live is dropped; other copies of one event are flagged, judged last, and the weekly pick takes one | 400 |
 | Better source window | How far back the search for a better source looks | 14 days |
 | Blocked-page searches ⚙ | Most stories a day whose page we can't read that are looked for at an approved outlet before judging (best first). Not found, or past this number: set aside, not judged | 30 |
-| Step time limits | Longest each daily step may take (collect, triage, same-event check, reading pages, judge); a step that reaches it stops and the run moves on | 15, 25, 25, 10 and 35 minutes |
+| Cards per day ⚙ | Most cards written a day, best ranked stories first; the rest are written the next day | 25 |
+| Step time limits | Longest each daily step may take (collect, triage, same-event check, reading pages, judge, cards); a step that reaches it stops and the run moves on | 15, 25, 25, 10, 35 and 10 minutes |
 
 ---
 

@@ -3,8 +3,9 @@
 
   seen.json             every link the triage or judge already looked at (kept 60 days), so a story found again
                         tomorrow (the look-back overlaps) is never paid for twice
-  queue.json            stories that passed the bar this week, waiting for Sunday's pick
+  queue.json            stories that passed the bar this week, each with its card, waiting for Sunday's pick
   waiting.json          stories that passed triage but were not judged yet; they compete again for a few days
+  card-failures/DATE.csv why a story's card could not be written
   last-run.json         what the last daily run did (judged, tokens per step, limits hit), read by check_run.py
   triage-drops/DATE.csv what triage threw away each day: headline, snippet, link (owner, 2026-11-02)
   not-picked/DATE.json  passes the weekly pick left out, kept for checks instead of in Airtable
@@ -164,14 +165,16 @@ def save_not_picked(items):
 
 
 def save_card_failures(rows):
-    """Why each picked story's card couldn't be written: headline, link, reason, what happens next."""
+    """Why each story's card couldn't be written: headline, link, reason, what happens next."""
     if not rows:
         return
     p = _path(f"card-failures/{today()}.csv")
     p.parent.mkdir(parents=True, exist_ok=True)
-    with p.open("w", encoding="utf-8", newline="") as f:
+    new = not p.exists()
+    with p.open("a", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["Headline", "Link", "Theme", "Reason", "Next"])
+        if new:
+            w.writerow(["Headline", "Link", "Theme", "Reason", "Next"])
         w.writerows(rows)
 
 

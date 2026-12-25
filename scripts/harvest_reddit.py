@@ -91,9 +91,10 @@ JUDGE_BATCH = int(os.environ.get("JUDGE_BATCH", "4"))
 # Groq's free plan gives EACH model about 200K tokens AND 100 requests a day, both refilling steadily
 # (tests/ai_limits.py prints the real numbers), so count requests as well as tokens before adding work to a model:
 #   triage model   about 45-55 triage requests, up to 30 one-story searches
-#   card model     about 25 same-event requests a day, and the week's cards on Sundays (MAX_CARD_TRIES)
+#   card model     about 25 same-event requests, then cards for the day's passes (CARDS_PER_DAY)
 #   judge model    about 35 requests
-MAX_CARD_TRIES = 60       # cards the weekly pick may write, stand-ins included
+CARDS_PER_DAY = rulebook.setting_int("Cards per day")
+CARD_TRIES = 2            # a story whose card fails gets one more try the next day
 DAILY_TOKENS = 195_000    # stop using a model at about this many tokens in one run (Groq allows ~200K a day)
 JUDGE_TOKEN_BUDGET = 185_000   # of Groq's ~200K tokens/day for the judge model; the judge stops before it
 JUDGE_BATCH_SLEEP = int(os.environ.get("JUDGE_BATCH_SLEEP", "20"))  # sec between batch calls.
@@ -107,8 +108,8 @@ ENRICH_RETRY_DELAY = int(os.environ.get("ENRICH_RETRY_DELAY", "15"))  # sec to w
                           # scoped to THIS run's new rows only, so it stays cheap.
 # Longest each daily step may take, in minutes (rulebook "Step time limits"). A step that reaches its limit stops
 # and the run moves on, so no step can use up the judge's time. The workflow's own limit sits above the sum.
-COLLECT_MIN, TRIAGE_MIN, SAME_EVENT_MIN, READ_MIN, JUDGE_MIN = (
-    int(n) for n in re.findall(r"\d+", rulebook.setting("Step time limits"))[:5])
+COLLECT_MIN, TRIAGE_MIN, SAME_EVENT_MIN, READ_MIN, JUDGE_MIN, CARD_MIN = (
+    int(n) for n in re.findall(r"\d+", rulebook.setting("Step time limits"))[:6])
 WEEKLY_MAX_MIN = 70       # the weekly pick's own limit (its workflow allows 80)
 UA = "AIHarmWatch/0.1 (personal research tool; contact: owner)"
 BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -1694,6 +1695,64 @@ def queue_item(p, t):
             "approved": outlets.approved(article_url(p)), "swapped_from": p.get("swapped_from", ""),
             "event": p.get("event", ""), "twin_of": p.get("twin_of", "")}
 
+_nums = [int(n) for n in re.findall(r"\d+", rulebook.setting("Weekly ranking"))]
+BOOST_PER_OUTLET, BOOST_CAP = (_nums + [5, 20])[:2]
+
+def week_rank(q):
+    """Rulebook "Weekly ranking": real consequence + wider significance, plus a boost per other outlet covering it."""
+    extra = max(0, len(q.get("outlets") or []) - 1)
+    return _score(q["t"], "consequence") + _score(q["t"], "significance") + min(BOOST_CAP, BOOST_PER_OUTLET * extra)
+
+def write_card(q):
+    """Write a queued story's card and keep it with the story: "ok", "failed" (counted; the reason is in card_fail) or
+    "wait" (only the AI's limits: not the story's fault, tried again another day)."""
+    title, summary, same, _tok, hold = write_copy(q["p"])
+    if summary:
+        q["card"] = {"title": title, "summary": summary, "same_event": same, "hold": hold}
+        return "ok"
+    if q["p"].get("copy_wait"):
+        return "wait"
+    q["card_tries"] = q.get("card_tries", 0) + 1
+    q["card_tried"] = pipeline_data.today()
+    q["card_fail"] = q["p"].get("copy_fail") or "unknown"
+    return "failed"
+
+def write_cards(queue, deadline, save):
+    """Cards for the stories that passed, best ranked first, so Sunday only has to choose. One card per event.
+    Returns (written, failed, cut_short: True if a time or AI limit stopped it). save() is called as it goes, so a run that is cut off keeps its cards."""
+    events_done = {q["event"] for q in queue if q.get("event") and q.get("card")}
+    written, failures, cut_short = 0, [], False
+    for q in sorted(queue, key=week_rank, reverse=True):
+        if written + len(failures) >= CARDS_PER_DAY:
+            print(f"  Cards: the day's {CARDS_PER_DAY} are used; the rest are written tomorrow.")
+            break
+        if time.time() > deadline:
+            print("  ! Time limit reached while writing cards; the rest are written tomorrow.")
+            cut_short = True
+            break
+        if (q.get("card") or q.get("card_tries", 0) >= CARD_TRIES or q.get("card_tried") == pipeline_data.today()
+                or (q.get("event") and q["event"] in events_done)):
+            continue
+        result = write_card(q)
+        if result == "wait":
+            print(f"  ! Cards stopped ({q['p'].get('copy_fail')}); the rest are written tomorrow.")
+            cut_short = True
+            break
+        if result == "ok":
+            written += 1
+            if q.get("event"):
+                events_done.add(q["event"])
+            print(f"  + card [{week_rank(q)}] {q.get('theme')} — {q['card']['title'][:70]}")
+        else:
+            again = q["card_tries"] < CARD_TRIES
+            failures.append((q["p"]["title"][:300], article_url(q["p"]), q.get("theme"), q["card_fail"],
+                             "one more try tomorrow" if again else "dropped after 2 tries"))
+            print(f"  ✗ no card ({q['card_fail'][:110]}) — {q['p']['title'][:60]}")
+        save()
+        time.sleep(COPY_SLEEP)
+    pipeline_data.save_card_failures(failures)
+    return written, len(failures), cut_short
+
 # --- main -------------------------------------------------------------------
 def build_fields(p, t, title, summary, same_event=True, copy_hold=""):
     """The new Stories row for a kept item. Holds (rulebook sections 6 and 7) keep it out of the
@@ -2290,9 +2349,18 @@ def main():
     passed.extend(swapped)
     print(f"  Better source: {searched} searched, {len(swapped)} swapped to an approved outlet.")
 
-    tok_copy = 0                             # card copy is written on Sunday, for the week's picks only
+    # The week's queue (Sunday's pick reads it), and a card for each of its stories that has none yet.
+    queue.extend(queue_item(it["p"], it["t"]) for it in passed)
+    cards, cards_failed = 0, 0
+    if not dry:
+        pipeline_data.save_queue(queue)
+        cards, cards_failed, cut_short = write_cards(queue, start_step("cards", CARD_MIN), lambda: pipeline_data.save_queue(queue))
+        if cut_short:
+            capped.append("cards")
+        pipeline_data.save_queue(queue)
     total_tokens = sum(USED.values())
-    tok_triage = total_tokens - tok_judge    # triage, same event, blocked pages and better source
+    tok_copy = STEP_USED["cards"]
+    tok_triage = total_tokens - tok_judge - tok_copy    # triage, same event, blocked pages and better source
     print("  Tokens by step: " + ", ".join(f"{k} {v:,}" for k, v in STEP_USED.items())
           + " | by model: " + ", ".join(f"{k} {v:,} in {CALLS[k]} requests" for k, v in USED.items())
           + f" | {(time.time() - started) / 60:.0f} minutes" + (f" | limits hit: {', '.join(capped)}" if capped else ""))
@@ -2301,13 +2369,10 @@ def main():
               f"{len(swapped)} better sources found. Nothing written.")
         return
 
-    # The week's queue (Sunday's pick reads it) and the seen list; triage's drops saved for checks.
-    queue.extend(queue_item(it["p"], it["t"]) for it in passed)
-    pipeline_data.save_queue(queue)
-    print(f"  Queue: {len(passed)} added, {len(queue)} waiting for Sunday's pick. {n_left} stories kept for tomorrow's judge.")
+    print(f"  Queue: {len(passed)} added, {cards} cards written, {cards_failed} failed, {len(queue)} waiting for Sunday's pick. {n_left} stories kept for tomorrow's judge.")
     pipeline_data.save_last_run({
         "date": pipeline_data.today(), "judged": judged, "available": len(posts) - len(unreadable_out), "passed": len(passed),
-        "left_waiting": n_left, "limits_hit": capped, "minutes": round((time.time() - started) / 60),
+        "cards": cards, "cards_failed": cards_failed, "left_waiting": n_left, "limits_hit": capped, "minutes": round((time.time() - started) / 60),
         "tokens_by_step": dict(STEP_USED), "tokens_by_model": dict(USED), "requests_by_model": dict(CALLS)})
 
     # Per-source yield, saved in the working files; the weekly pick writes it to the Sources table (push_yields).

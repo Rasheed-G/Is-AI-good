@@ -1,7 +1,7 @@
 name: Daily harvest
 
 # v3: runs every night over ALL sources, looking at the last 2 days (rulebook section 8). It judges what's
-# new and queues the stories that pass the bar; Sunday's "Weekly pick" puts the week's best live.
+# new, queues the stories that pass the bar and writes their cards; Sunday's "Weekly pick" puts the week's best live.
 # 01:00 UTC ≈ 1–2 am London. The pipeline's working files (the week's queue, the seen list, triage's drops)
 # live on the `pipeline-data` branch, not in Airtable. Also runnable on demand (workflow_dispatch).
 # Each step has its own time limit (rulebook "Step time limits"), so the judge always gets its turn. When Sunday's
@@ -23,7 +23,7 @@ concurrency:
 jobs:
   harvest:
     runs-on: ubuntu-latest
-    timeout-minutes: 130
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

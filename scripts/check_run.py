@@ -26,7 +26,7 @@ if __name__ == "__main__":
     info = pipeline_data._read("last-run.json", {})
     found = problems(info, pipeline_data.today())
     print(f"Judged {info.get('judged')} of {info.get('available')} available, {info.get('passed')} passed, "
-          f"{info.get('left_waiting')} waiting, {info.get('minutes')} minutes. Tokens: {info.get('tokens_by_step')}")
+          f"{info.get('cards')} cards written ({info.get('cards_failed')} failed), {info.get('left_waiting')} waiting, {info.get('minutes')} minutes. Tokens: {info.get('tokens_by_step')}")
     for p in found:
         print(f"::error::{p}")
     raise SystemExit(1 if found else 0)
