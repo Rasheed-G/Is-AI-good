@@ -1357,12 +1357,14 @@ def copy_prompt(post, body):
     return ('Write the card for the item below, for "Is AI Good?", a gallery of real, sourced stories '
             "of harm from AI. Follow these rules exactly:\n\n"
             f"{COPY_RULES}\n\n"
-            'Return STRICT JSON only: {"facts": ["..."], "title": "our own title", "summary": "the summary", '
+            'Return STRICT JSON only: {"facts": ["..."], "ai_role": "...", "title": "our own title", "summary": "the summary", '
             '"same_event": true or false, "when_where_known": true or false, "blank_reason": ""}. Fill in "facts" first: 3 to 6 short phrases copied word for word from '
             "the body, covering every number, name, place and claim you will use, each with what it refers to. Then write "
             "the title and summary from those facts alone. Each number must still count exactly what it counts in the "
             'body: keep words like "about", "up to", "all or most", never join two facts into a cause the body '
             "doesn't state, and never say the rest did or didn't do something unless the body does. "
+            '"ai_role" is what AI did in this story, in a few words from the body; the title or summary must say it too. '
+            'If the body shows no part played by AI, leave "ai_role", "title" and "summary" as "". '
             '"same_event" is false when the '
             "source headline below is about a different event from what the body (and so the summary) "
             'describes. "when_where_known" is false only when BOTH are missing: when it happened (at least the '
@@ -1463,6 +1465,9 @@ def write_copy(post, body=None):
     title = (data.get("title") or "").strip().strip('"').strip()
     summary = (data.get("summary") or "").strip().strip('"').strip()
     # Store the copy only if it's real — never a refusal/meta-comment about the source.
+    if summary and not str(data.get("ai_role") or "").strip():
+        post["copy_fail"] = "the source shows no part played by AI"
+        return "", "", True, tokens, ""
     if not title or not summary:
         post["copy_fail"] = "AI left it blank: " + (str(data.get("blank_reason") or "").strip() or "no reason given")[:200]
         return "", "", True, tokens, ""

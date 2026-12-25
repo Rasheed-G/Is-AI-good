@@ -18,7 +18,7 @@ time.sleep = lambda s: clock.__setitem__(0, clock[0] + s)
 WORDS = ("harbour lantern velvet copper meadow falcon ribbon cactus marble tunnel violin orchard pepper glacier "
          "saddle walnut beacon canyon dagger ember fossil garnet hollow island jigsaw kettle ladder magnet nectar").split()
 CARD = {"title": "Our title", "summary": "A clear summary of what happened to a group of workers in Kenya in December 2026.",
-        "same_event": True, "when_where_known": True, "blank_reason": ""}
+        "same_event": True, "when_where_known": True, "blank_reason": "", "ai_role": "an AI tool"}
 
 
 class World:
