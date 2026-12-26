@@ -1,4 +1,4 @@
-"""v3 test 1: the same-event duplicate check, on the stories already in Airtable. Reads Airtable, never writes it.
+"""v3 test 1: the same-event duplicate check, on the stories already in Airtable. Reads the saved copy of the stories (or Airtable), never writes.
 
 Answer key: the 83 duplicates noted on 2026-10-30 (tests/data/duplicates-2026-10-30.csv), 42 groups, each
 naming the story to keep. Two stories in one group are the same event; any other pair counts as different.
@@ -16,7 +16,7 @@ CODE_ONLY=1 (label "v3-duplicate-code-only"): no AI. Lists every pair the code s
 pairs fall on that list, so we can tell "found but ranked too low" from "never found". Best case for each pair cap:
 how many duplicate stories would be caught if the AI answered every listed pair right.
 """
-import os, sys, csv, json, pathlib, itertools, urllib.parse
+import os, sys, csv, json, pathlib, itertools, urllib.parse, urllib.request
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "scripts"))
 os.environ["AIRTABLE_READONLY"] = "1"
@@ -28,7 +28,21 @@ MAX_PAIRS = int(os.environ.get("MAX_PAIRS", H.SAME_EVENT_MAX))   # the rulebook'
 CODE_ONLY = os.environ.get("CODE_ONLY") == "1"
 
 
+def saved_stories():
+    """The stories as they were when the answer key was made, from the private archive (many have since left Airtable)."""
+    repo, path, tok = (os.environ.get(k) for k in ("ARCHIVE_REPO", "ARCHIVE_PATH", "ARCHIVE_TOKEN"))
+    if not (repo and path and tok):
+        return None
+    path = str(pathlib.PurePosixPath(path).parent / "2026-10-29" / "Stories.json")
+    req = urllib.request.Request(f"https://api.github.com/repos/{repo}/contents/{path}",
+                                 headers={"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github.raw+json"})
+    return json.loads(urllib.request.urlopen(req, timeout=60).read())
+
+
 def stories():
+    saved = saved_stories()
+    if saved is not None:
+        return saved
     out, offset = [], None
     while True:
         u = (f"https://api.airtable.com/v0/{H.BASE}/{H.TABLE}?pageSize=100"
@@ -72,12 +86,15 @@ def main():
 
     if CODE_ONLY:
         return code_only(docs, ids, key_pairs, key_groups())
-    pairs = events.candidate_pairs(docs, MAX_PAIRS)
+    pairs = events.candidate_pairs(docs, MAX_PAIRS)[int(os.environ.get("FROM_PAIR", "0")):]   # FROM_PAIR: only the pairs after it
     asked = {(a, b) for a, b, _s in pairs}
     found = key_pairs & asked
     print(f"{len(docs)} stories; key has {len(key_pairs)} same-event pairs; the code put forward {len(pairs)} pairs, "
           f"{len(found)} of the key's.")
-    same, tokens, unanswered = events.ask_same(pairs, docs, H._triage_chat)
+    same, tokens, unanswered = events.ask_same(pairs, docs, H._match_chat)
+    got = caught(key_groups(), pos, [p for p, v in same.items() if v and truth(*p)])
+    print(f"Duplicate stories caught: {got} of {sum(len([r for r in g if r in pos]) - 1 for g in key_groups())}. "
+          f"Tokens by model: {dict(H.USED)}")
     agree = sum(1 for (a, b), v in same.items() if v == truth(a, b))
     false_same = [(a, b) for (a, b), v in same.items() if v and not truth(a, b)]
     missed = [(a, b) for (a, b), v in same.items() if not v and truth(a, b)]
@@ -86,9 +103,10 @@ def main():
     def show(a, b):
         return {"A": docs[a]["title"], "A link": docs[a]["url"], "B": docs[b]["title"], "B link": docs[b]["url"]}
     result = {
-        "stories": len(docs), "key_pairs": len(key_pairs), "pairs_asked": len(pairs),
+        "stories": len(docs), "duplicates_caught": got, "key_pairs": len(key_pairs), "pairs_asked": len(pairs),
         "key_pairs_put_forward_by_code": len(found), "tokens": tokens, "unanswered": unanswered,
         "agree_with_key": agree, "agree_share": round(agree / len(same), 3) if same else None,
+        "ai_and_key_say_same": [[ids[a], ids[b]] for (a, b), v in same.items() if v and truth(a, b)],
         "ai_said_same_key_says_different": [show(a, b) for a, b in false_same],
         "ai_said_different_key_says_same": [show(a, b) for a, b in missed],
         "key_pairs_the_code_never_put_forward": [show(a, b) for a, b in never_asked],

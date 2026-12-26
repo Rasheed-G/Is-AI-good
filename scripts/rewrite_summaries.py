@@ -139,7 +139,7 @@ def main():
         time.sleep(COPY_SLEEP)
         if not new:
             stats["skip_copy"] += 1
-            print(f"  ! SKIP (copy not written: error or refusal) {short}")
+            print(f"  ! SKIP (copy not written: {post.get('copy_fail')}) {short}")
             continue
         if not same_event:
             stats["flag_event"] += 1

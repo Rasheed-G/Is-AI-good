@@ -1,27 +1,57 @@
 name: v3 tests
 
-# Tests for the v3 pipeline. They READ Airtable and never write it (AIRTABLE_READONLY), and save results as a
+# Tests for the v3 pipeline. The offline check (no AI, no network) runs on every pull request. The others READ
+# Airtable and never write it (AIRTABLE_READONLY), and save results as a
 # downloadable file on the run (artifact "v3-test-results"). Each uses AI allowance, so each runs only when its
 # label is added to the v3 pull request, after the owner says yes:
 #   v3-duplicate-test   same-event check on the stories in Airtable      ~40K triage-model tokens
+#   v3-ai-limits        each AI model's real limits, one tiny request per model
+#   v3-duplicate-more   the same, only the pairs after the first 300
 #   v3-triage-test      practice sweep + 50 triage drops to the judge   ~45K triage + ~75K judge tokens
 #   v3-health-check     newest story's age, Airtable rows, broken links  no AI
+#   v3-card-test        writes cards for stories whose card failed before, prints them   ~45K card-model tokens
+#   v3-full-run         a whole daily run and weekly pick on a copy of the working files, stored nowhere   a day's allowance
 #   v3-duplicate-code-only  where the duplicate pairs fall on the code's list   no AI
 on:
   pull_request:
-    types: [labeled]
+    types: [labeled, opened, synchronize]
 
 concurrency:
-  group: v3-tests
+  group: v3-tests-${{ github.event.action == 'labeled' && 'ai' || github.sha }}
   cancel-in-progress: false
 
 jobs:
-  test:
-    if: startsWith(github.event.label.name, 'v3-')
+  offline:
+    if: github.event.action != 'labeled'
     runs-on: ubuntu-latest
-    timeout-minutes: 80
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tests/daily_run_test.py
+  test:
+    if: github.event.action == 'labeled' && startsWith(github.event.label.name, 'v3-')
+    runs-on: ubuntu-latest
+    timeout-minutes: 220
+    steps:
+      - name: Token for the archive (duplicate test only)
+        id: app
+        if: startsWith(github.event.label.name, 'v3-duplicate-') && vars.PUBLISH_APP_CLIENT_ID != ''
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ vars.PUBLISH_APP_CLIENT_ID }}
+          private-key: ${{ secrets.PUBLISH_APP_KEY }}
+          owner: ${{ github.repository_owner }}
+          permission-contents: read
+      - uses: actions/checkout@v4
+      - name: Copy the working files (the run changes only the copy)
+        if: github.event.label.name == 'v3-full-run' || github.event.label.name == 'v3-card-test'
+        run: |
+          git fetch origin pipeline-data:refs/remotes/origin/pipeline-data
+          mkdir -p results
+          if [ "${{ github.event.label.name }}" = "v3-full-run" ]; then git archive origin/pipeline-data | tar -x -C results; fi
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -32,12 +62,19 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           AIRTABLE_READONLY: "1"
           RESULTS: results
+          ARCHIVE_REPO: ${{ secrets.ARCHIVE_REPO }}
+          ARCHIVE_PATH: ${{ secrets.ARCHIVE_PATH }}
+          ARCHIVE_TOKEN: ${{ steps.app.outputs.token }}
           PIPELINE_DATA: results
           PYTHONUNBUFFERED: "1"
         run: |
           case "${{ github.event.label.name }}" in
             v3-duplicate-test) python -u tests/duplicate_test.py ;;
+            v3-ai-limits)      python -u tests/ai_limits.py ;;
+            v3-duplicate-more) FROM_PAIR=300 python -u tests/duplicate_test.py ;;
             v3-triage-test)    python -u tests/triage_test.py ;;
+            v3-card-test)      python -u tests/card_test.py ;;
+            v3-full-run)       python -u scripts/harvest_reddit.py; FORCE=1 python -u scripts/weekly_pick.py; python -u scripts/check_run.py ;;
             v3-health-check)   python -u scripts/health_check.py ;;
             v3-duplicate-code-only) CODE_ONLY=1 python -u tests/duplicate_test.py ;;
             *) echo "Unknown test label"; exit 1 ;;
