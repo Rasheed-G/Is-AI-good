@@ -263,7 +263,7 @@ This is one driver's account, reported by Electrek."*
 | Better source window | How far back the search for a better source looks | 14 days |
 | Blocked-page searches ⚙ | Most stories a day whose page we can't read that are looked for at an approved outlet before judging (best first). Not found, or past this number: set aside, not judged | 30 |
 | Cards per day ⚙ | Most cards written a day, best ranked stories first; the rest are written the next day | 25 |
-| Step time limits | Longest each daily step may take (collect, triage, same-event check, reading pages, judge, cards); a step that reaches it stops and the run moves on | 15, 25, 25, 10, 35 and 10 minutes |
+| Step time limits | Longest each daily step may take (collect, triage, same-event check, reading pages, judge, cards); a step that reaches it stops and the run moves on | 15, 25, 25, 10, 35 and 15 minutes |
 
 ---
 

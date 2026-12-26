@@ -38,8 +38,12 @@ MIN_DAYS_BETWEEN = 5      # a second start in the same week does nothing
 def final_duplicates(shortlist):
     """Same-event check on the shortlist only, against each other and the last 60 days' stories: the last chance to
     stop two cards about one event. Returns the shortlist (best ranked first) without the repeats."""
-    docs = [events.doc(it["p"]["title"], it["p"].get("selftext"), H.article_url(it["p"]), "new", k)
-            for k, it in enumerate(shortlist)]
+    # Compared by card where there is one: two outlets' articles can open differently, their cards say what happened.
+    docs = []
+    for k, it in enumerate(shortlist):
+        card = it["q"].get("card") or {}
+        docs.append(events.doc(card.get("title") or it["p"]["title"], card.get("summary") or it["p"].get("selftext"),
+                               H.article_url(it["p"]), "new", k))
     docs += [events.doc(f.get("Source headline") or f.get("Title"), f.get("Summary"), f.get("Source URL"), "airtable")
              for f in H.recent_stories()]
     pairs = events.candidate_pairs(docs, FINAL_CHECK_PAIRS)

@@ -94,6 +94,7 @@ JUDGE_BATCH = int(os.environ.get("JUDGE_BATCH", "4"))
 #   card model     about 25 same-event requests, then cards for the day's passes (CARDS_PER_DAY)
 #   judge model    about 35 requests
 CARDS_PER_DAY = rulebook.setting_int("Cards per day")
+CARD_PAUSE = 30           # seconds before asking again when the card model stays busy (until the step's time is up)
 CARD_TRIES = 2            # a story whose card fails gets one more try the next day
 DAILY_TOKENS = 195_000    # stop using a model at about this many tokens in one run (Groq allows ~200K a day)
 JUDGE_TOKEN_BUDGET = 185_000   # of Groq's ~200K tokens/day for the judge model; the judge stops before it
@@ -885,7 +886,7 @@ def groq_chat(model, prompt, temperature=0.2, json_mode=True, reasoning_effort=N
                     return None, 0, "exhausted"
                 wait = min(wait + 2 if wait else 15, 30)
                 if attempt < 4 and not (STEP["deadline"] and time.time() + wait > STEP["deadline"]):
-                    print(f"  … {model} rate-limited, waiting {wait:.0f}s")
+                    print(f"  … {model} rate-limited ({note}), waiting {wait:.0f}s")
                     time.sleep(wait); continue
                 return None, 0, "rate_limited"     # persistent 429 — let caller decide
             print(f"  ! {model} error {e.code}")
@@ -1734,6 +1735,10 @@ def write_cards(queue, deadline, save):
                 or (q.get("event") and q["event"] in events_done)):
             continue
         result = write_card(q)
+        while result == "wait" and COPY_MODEL not in EXHAUSTED and time.time() + CARD_PAUSE < deadline:
+            print(f"  … card model still busy; trying again in {CARD_PAUSE}s")   # a short limit, not the day's: it passes
+            time.sleep(CARD_PAUSE)
+            result = write_card(q)
         if result == "wait":
             print(f"  ! Cards stopped ({q['p'].get('copy_fail')}); the rest are written tomorrow.")
             cut_short = True

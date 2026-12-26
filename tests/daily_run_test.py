@@ -23,16 +23,24 @@ CARD = {"title": "Our title", "summary": "A clear summary of what happened to a 
 
 class World:
     """The pretend Groq: tokens allowed per model for the day, and how each model misbehaves."""
-    def __init__(self, day=None, minute_storm=(), hang=(), blank=lambda title: False):
+    def __init__(self, day=None, minute_storm=(), hang=(), blank=lambda title: False, busy_cards=0):
         self.left = {**dict.fromkeys((H.TRIAGE_MODEL, H.JUDGE_MODEL, H.MATCH_MODEL, H.COPY_MODEL), 200_000), **(day or {})}
         self.requests = dict.fromkeys(self.left, 100)        # Groq's other daily limit
         self.minute_storm, self.hang, self.blank = set(minute_storm), set(hang), blank
+        self.busy_cards, self.busy_until = busy_cards, None  # seconds the card model stays busy after its second card
+        self.cards_asked = 0
 
     def groq(self, payload):
         model, prompt = payload["model"], payload["messages"][0]["content"]
         clock[0] += 30 if model in self.hang else 2
         if model in self.hang:
             raise TimeoutError("timed out")
+        if "Write the card for" in prompt:
+            self.cards_asked += 1
+            if self.busy_cards and self.cards_asked == 2:
+                self.busy_until = clock[0] + self.busy_cards
+            if self.busy_until and clock[0] < self.busy_until:      # as seen live: a 429 that names no limit and no wait
+                raise urllib.error.HTTPError("u", 429, "m", {}, io.BytesIO(b"{}"))
         cost = 2590 if "pre-filter" in prompt else 5800 if "editorial judge" in prompt else 3050 if prompt.count("   B: ") > 3 else 700 if "SAME EVENT" in prompt else 2350
         kind = "minute" if model in self.minute_storm else "day" if self.left[model] < cost or self.requests[model] < 1 else None
         if kind:
@@ -126,6 +134,8 @@ def main():
     results += [ok(i["judged"] >= 80 and m <= limit + 5, f"judging still happens, inside {limit} minutes")]
     i, w, m, _ = daily("judge model used up", World(day={H.JUDGE_MODEL: 30_000}))
     results += [ok(i["judged"] < 80 and w and len(D._read("waiting.json", [])) > 100, "it warns, and the unjudged stories are kept")]
+    i, w, m, _ = daily("card model busy for three minutes", World(busy_cards=180))
+    results += [ok(i["cards"] == H.CARDS_PER_DAY and not w, "all the day's cards are still written")]
     i, w, m, _ = daily("half the cards fail", World(blank=lambda t: int(re.search(r"x(\d+)", t)[1]) % 2))
     q = D.load_queue()
     results += [ok(i["cards_failed"] > 5 and all(x.get("card_fail") for x in q if x.get("card_tries")), "each failure has a reason and stays for one more try")]
