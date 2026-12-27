@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-27",
+ "rows": {
+  "Stories": 305,
+  "Sources": 111,
+  "Runs": 39,
+  "Gate keywords": 62
+ },
+ "rows_total": 517,
+ "row_cap": 1000,
+ "live_stories": 194,
+ "newest_story": "2026-12-20",
+ "newest_age_days": 7,
+ "links_checked": 30,
+ "links_broken": [],
+ "blocked_outlets": {
+  "pressreader.com": [
+   4,
+   4
+  ],
+  "instagram.com": [
+   3,
+   3
+  ]
+ },
+ "warnings": [
+  "8 source(s) failed 3+ daily runs in a row: r/aidangers (18), r/aisafety (18), r/ArtificialInteligence (18), r/technology (18), r/antiai (18), r/controlproblem (18), r/antiwork (18), r/artificial (18)",
+  "2 outlet(s) blocked our reader on most pages this week: pressreader.com (4 of 4), instagram.com (3 of 3)"
+ ]
+}
