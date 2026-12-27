@@ -12,7 +12,8 @@ import harvest_reddit as H
 import events
 OUT = pathlib.Path(os.environ.get("RESULTS", HERE / "results"))
 DATA = HERE / "data"
-MODES = {"off": False, "on": True}
+MODES = os.environ.get("MODES", "none,low").split(",")     # how hard the card writer thinks
+STORIES = int(os.environ.get("STORIES", "99"))
 
 
 def repeats():
@@ -45,17 +46,18 @@ def card(p, body, think):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    repeats()
+    if STORIES > 5:
+        repeats()
     rows = []
-    for s in json.loads((DATA / "card-stories.json").read_text(encoding="utf-8")):
+    for s in json.loads((DATA / "card-stories.json").read_text(encoding="utf-8"))[:STORIES]:
         p = {"title": s["title"], "selftext": "", "permalink": s["url"], "external_url": s["url"], "provenance": s["type"],
              "source_label": s["source"], "subreddit": None, "created": s["date"]}
         body, note = H.copy_body(p)
         row = {"headline": s["title"], "link": s["url"], "written_from": p.get("copy_from") or s["url"], "note": note,
                "article": body[:H.COPY_READ]}
         print(f"\n{s['title'][:100]}  ({note}, {len(body)} characters)")
-        for mode, think in MODES.items() if body else ():
-            row[mode] = c = card(p, body, think)
+        for mode in MODES if body else ():
+            row[mode] = c = card(p, body, mode)
             print(f"  thinking {mode} [{c['tokens']} tokens, {c['tokens_written']} written, {c['seconds']}s]  "
                   f"{c['title'] or 'NO CARD: ' + c['why_not']}\n      {c['summary']}")
             time.sleep(H.COPY_SLEEP)
