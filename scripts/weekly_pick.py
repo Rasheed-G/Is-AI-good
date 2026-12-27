@@ -31,22 +31,24 @@ def notes(q):
     return " ".join(parts)[:900]
 
 
-FINAL_CHECK_PAIRS = 60    # "same event?" questions on the shortlist, closest pairs first
+FINAL_CHECK_PAIRS = 64    # "same event?" questions on the shortlist, closest pairs first (4 requests)
+FINAL_CHECK_FLOOR = 0.15  # pairs of cards less alike than this (0 to 1) aren't asked about
 MIN_DAYS_BETWEEN = 5      # a second start in the same week does nothing
 
 
 def final_duplicates(shortlist):
-    """Same-event check on the shortlist only, against each other and the last 60 days' stories: the last chance to
-    stop two cards about one event. Returns the shortlist (best ranked first) without the repeats."""
+    """Same-event check on the shortlist only, against each other, every live card and the last 60 days' stories: the
+    last chance to stop two cards about one event. Returns the shortlist (best ranked first) without the repeats."""
     # Compared by card where there is one: two outlets' articles can open differently, their cards say what happened.
     docs = []
     for k, it in enumerate(shortlist):
         card = it["q"].get("card") or {}
         docs.append(events.doc(card.get("title") or it["p"]["title"], card.get("summary") or it["p"].get("selftext"),
                                H.article_url(it["p"]), "new", k))
-    docs += [events.doc(f.get("Source headline") or f.get("Title"), f.get("Summary"), f.get("Source URL"), "airtable")
-             for f in H.recent_stories()]
-    pairs = events.candidate_pairs(docs, FINAL_CHECK_PAIRS)
+    have = {f.get("Source URL"): f for f in H.recent_stories() + [f for f in H.story_copy() if f.get("Status") == "Published"]}
+    docs += [events.doc(f.get("Title") or f.get("Source headline"), f["Summary"], u, "airtable")
+             for u, f in have.items() if f.get("Summary")]
+    pairs = events.card_pairs(docs, FINAL_CHECK_PAIRS, FINAL_CHECK_FLOOR)
     if not pairs:
         return shortlist
     same, _tok, unanswered = events.ask_same(pairs, docs, H._match_chat, deadline=time.time() + 10 * 60)

@@ -9,7 +9,7 @@ name: v3 tests
 #   v3-duplicate-more   the same, only the pairs after the first 300
 #   v3-triage-test      practice sweep + 50 triage drops to the judge   ~45K triage + ~75K judge tokens
 #   v3-health-check     newest story's age, Airtable rows, broken links  no AI
-#   v3-card-test        writes cards for stories whose card failed before, prints them   ~45K card-model tokens
+#   v3-card-test        writes cards for 24 stories twice, thinking off and on, and tests the last duplicate check   ~130K card-model tokens
 #   v3-full-run         a whole daily run and weekly pick on a copy of the working files, stored nowhere   a day's allowance
 #   v3-duplicate-code-only  where the duplicate pairs fall on the code's list   no AI
 on:
@@ -47,11 +47,11 @@ jobs:
           permission-contents: read
       - uses: actions/checkout@v4
       - name: Copy the working files (the run changes only the copy)
-        if: github.event.label.name == 'v3-full-run' || github.event.label.name == 'v3-card-test'
+        if: github.event.label.name == 'v3-full-run'
         run: |
           git fetch origin pipeline-data:refs/remotes/origin/pipeline-data
           mkdir -p results
-          if [ "${{ github.event.label.name }}" = "v3-full-run" ]; then git archive origin/pipeline-data | tar -x -C results; fi
+          git archive origin/pipeline-data | tar -x -C results
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

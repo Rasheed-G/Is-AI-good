@@ -108,6 +108,18 @@ def candidate_pairs(docs, max_pairs, min_shared=2):
     return sorted(chosen, key=lambda x: -x[2])[:max_pairs]
 
 
+def card_pairs(docs, max_pairs, floor):
+    """Pairs (i, j, score) of finished cards worth asking about, closest first; at least one side is new. Unlike
+    candidate_pairs, every word counts, common ones too: a story we already have several times makes its own words
+    common, and would otherwise never be compared."""
+    n = len(docs)
+    df = Counter(t for d in docs for t in d["tok"])
+    w = {t: math.log(n / c) for t, c in df.items()}
+    pairs = [(i, j, _cos(docs[i]["tok"], docs[j]["tok"], w)) for i in range(n) for j in range(i + 1, n)
+             if "new" in (docs[i]["kind"], docs[j]["kind"])]
+    return sorted((p for p in pairs if p[2] >= floor), key=lambda p: -p[2])[:max_pairs]
+
+
 def pair_prompt(pairs, docs):
     lines = []
     for n, (a, b, _s) in enumerate(pairs, 1):

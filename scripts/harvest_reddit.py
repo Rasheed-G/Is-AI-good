@@ -80,6 +80,7 @@ REDDIT_SLEEP = 12         # seconds between Reddit fetches. NB: cloud IPs get IP
 # spacing just keeps each stage under its own TPM. Tune per model in the refine phase.
 TRIAGE_SLEEP = 9          # 20b, batched ~1–2K tok/call
 JUDGE_SLEEP  = 8          # 120b, ~900 tok/call (single-item path)
+COPY_THINK   = os.environ.get("COPY_THINK", "1") == "1"   # the card writer thinks before it writes
 COPY_SLEEP   = 6          # qwen, ~700 tok/call, low volume (keepers only)
 GROQ_SLEEP = JUDGE_SLEEP  # back-compat alias
 # Stage B (judge) batching — send N items per call under ONE rubric copy (like Stage A). The
@@ -823,6 +824,7 @@ def _strip_reasoning(text):
 
 USED = Counter()          # tokens used in this run, per model (every call, whichever step made it)
 CALLS = Counter()         # answered requests in this run, per model
+WRITTEN = Counter()       # tokens the models wrote (thinking included), per model
 STEP_USED = Counter()     # tokens used in this run, per step
 EXHAUSTED = set()         # models whose daily allowance ran out during this run
 STEP = {"name": "", "deadline": None}
@@ -846,7 +848,7 @@ def _limit_kind(e):
     daily = m.group(2) == "day" if m else wait > 120
     return ("day" if daily else "minute"), wait, (f"{m.group(1)}: {m.group(3)}" if m else f"retry after {wait:.0f}s")
 
-def groq_chat(model, prompt, temperature=0.2, json_mode=True, reasoning_effort=None):
+def groq_chat(model, prompt, temperature=0.2, json_mode=True, reasoning_effort=None, reasoning_format=None):
     """One Groq chat-completion call, shared by all stages.
     Returns (content_str_or_None, total_tokens, status) where status is:
       'ok'            — got a reply
@@ -864,6 +866,8 @@ def groq_chat(model, prompt, temperature=0.2, json_mode=True, reasoning_effort=N
         payload["response_format"] = {"type": "json_object"}
     if reasoning_effort:
         payload["reasoning_effort"] = reasoning_effort
+    if reasoning_format:
+        payload["reasoning_format"] = reasoning_format
     body = json.dumps(payload).encode()
     for attempt in range(5):
         try:
@@ -874,6 +878,7 @@ def groq_chat(model, prompt, temperature=0.2, json_mode=True, reasoning_effort=N
                              data=body, method="POST")
             tokens = int((resp.get("usage") or {}).get("total_tokens") or 0)
             USED[model] += tokens
+            WRITTEN[model] += int((resp.get("usage") or {}).get("completion_tokens") or 0)
             CALLS[model] += 1
             STEP_USED[STEP["name"] or "other"] += tokens
             return _strip_reasoning(resp["choices"][0]["message"]["content"]), tokens, "ok"
@@ -1355,43 +1360,21 @@ def read_articles(posts, deadline):
     return [p for p in posts if id(p) not in drop]
 
 def copy_prompt(post, body):
-    """The Stage-C card-copy prompt, built from the rulebook's "Card copy" rules (section 7). The ONE
-    prompt for card copy, shared by the live harvester (write_copy) and the bulk rewrite
-    (rewrite_summaries.py), so rewritten cards read like new ones. Asks for our own title, the
-    summary, and whether the source headline and the summary are about the same event."""
-    return ('Write the card for the item below, for "Is AI Good?", a gallery of real, sourced stories '
-            "of harm from AI. Follow these rules exactly:\n\n"
+    """The Stage-C card-copy prompt, built from the rulebook's short list for the card writer (section 7). The ONE
+    prompt for card copy, shared by the live harvester (write_copy) and the bulk rewrite (rewrite_summaries.py).
+    Kept short on purpose. The article's own published date is left out: the site shows it, and the AI took it for
+    the date of the event."""
+    return ('Write the card for the article below, for "Is AI Good?", a gallery of real, sourced stories of harm from AI.\n\n'
             f"{COPY_RULES}\n\n"
-            'Return STRICT JSON only: {"facts": ["..."], "ai_role": "...", "title": "our own title", "summary": "the summary", '
-            '"same_event": true or false, "when_where_known": true or false, "blank_reason": ""}. Fill in "facts" first: 3 to 6 short phrases copied word for word from '
-            "the body, covering every number, name, place and claim you will use, each with what it refers to. Then write "
-            "the title and summary from those facts alone. Each number must still count exactly what it counts in the "
-            'body: keep words like "about", "up to", "all or most", never join two facts into a cause the body '
-            "doesn't state, and never say the rest did or didn't do something unless the body does. "
-            '"ai_role" is what AI did in this story, in a few words from the body; the title or summary must say it too. '
-            "It must be something AI really did, or a failure or misuse of it that happened: AI mentioned as a "
-            "possibility, ruled out, or only as advice doesn't count. When the body covers several cases, write about "
-            "the one where AI did the harm. Don't add an effect on people that the body doesn't state. "
-            'If the body shows no part played by AI, leave "ai_role", "title" and "summary" as "". '
-            '"same_event" is false when the '
-            "source headline below is about a different event from what the body (and so the summary) "
-            'describes. "when_where_known" is false only when BOTH are missing: when it happened (at least the '
-            "month and year; for a study or report, when it was published counts) and where (at least the country).\n"
-            # The model doesn't know today's date: without the published date it invents one when it
-            # turns "Wednesday" or "last week" into a date (seen in the first judge check).
-            "Work out dates only from the published date below and what the body says; if a date "
-            "can't be worked out exactly, leave it out rather than guess. Write the card whenever the body says what "
-            "happened, or what a study, investigation or official figures found, and who it affects or could affect. "
-            "A named victim is not needed: a group of people, a workforce, patients, voters or the public will do. "
-            'Only when the body is not about the headline\'s story, or describes no harm, risk or failure at all, '
-            'return "title": "" and "summary": "" and say why in "blank_reason" (never put a note about the source '
-            'in the title or summary).\n\n'
-            f"{_origin_line(post)}\nPublished: {(post.get('created') or 'unknown')[:10]}\n"
+            'Return JSON only: {"ai_role": "what AI did, in a few words from the article", "title": "...", "summary": "...", '
+            '"same_event": true, or false if the source headline is about a different event, "blank_reason": ""}. '
+            'To write no card, leave "ai_role", "title" and "summary" empty and give the reason in "blank_reason".\n\n'
+            f"{_origin_line(post)}\n"
             f"Source headline: {post['title']}\n"
-            f"Body: {body[:COPY_READ] or '(no body text)'}")
+            f"Article: {body[:COPY_READ] or '(no text)'}")
 
 COPY_READ = pipeline_data.BODY_KEEP   # characters of the article the card writer reads
-COPY_RULES = rulebook.plain(rulebook.section(7))
+COPY_RULES = rulebook.plain(rulebook.part(7, "What the card writer is told").split("\n\n", 1)[1])   # without the note above the list
 
 YT_MIN_BODY = COPY_MIN_BODY   # a video's own description shorter than this is too thin to write a card from
 
@@ -1451,8 +1434,8 @@ def write_copy(post, body=None):
     """Stage C: our own title and the card summary for a KEPT item, on the qwen bucket.
     Returns (title, summary, same_event, tokens, hold). title and summary are "" when the copy can't be
     written (no readable article, or the AI fails or refuses): the card is then HELD, never filled with raw
-    article text or written from a feed snippet (rulebook section 7), and retried next sweep. hold is
-    "When or where unknown" when the source gives neither, else "". `body` overrides copy_body (tests).
+    article text or written from a feed snippet (rulebook section 7), and retried next sweep. hold is a reason
+    to keep the card for the owner (none at present). `body` overrides copy_body (tests).
     When there is no copy, post["copy_fail"] says why, and post["copy_wait"] is True if it was only the AI's limits."""
     post["copy_fail"], post["copy_wait"] = "", False
     if body is None:
@@ -1460,8 +1443,9 @@ def write_copy(post, body=None):
         if not body:
             post["copy_fail"] = note
             return "", "", True, 0, ""
-    # reasoning_effort='none' → qwen answers directly instead of thinking first (far fewer tokens).
-    content, tokens, status = groq_chat(COPY_MODEL, copy_prompt(post, body), reasoning_effort="none")
+    # Thinking on: the model works through the article before it writes. The thinking itself never reaches the card.
+    think = {"reasoning_effort": "default", "reasoning_format": "hidden"} if COPY_THINK else {"reasoning_effort": "none"}
+    content, tokens, status = groq_chat(COPY_MODEL, copy_prompt(post, body), **think)
     if status != "ok" or not content:
         post["copy_fail"], post["copy_wait"] = f"AI call failed ({status})", status in ("rate_limited", "exhausted")
         return "", "", True, tokens, ""
@@ -1482,8 +1466,7 @@ def write_copy(post, body=None):
     if looks_like_meta(summary) or looks_like_meta(title):
         post["copy_fail"] = "AI wrote a note about the source, not a summary: " + summary[:160]
         return "", "", True, tokens, ""
-    hold = "When or where unknown" if data.get("when_where_known") is False else ""
-    return title, summary, data.get("same_event") is not False, tokens, hold
+    return title, summary, data.get("same_event") is not False, tokens, ""
 
 def _is_clip_item(it):
     """True if a passed item is an embeddable social clip (its external link is an

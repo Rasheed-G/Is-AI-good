@@ -18,7 +18,7 @@ time.sleep = lambda s: clock.__setitem__(0, clock[0] + s)
 WORDS = ("harbour lantern velvet copper meadow falcon ribbon cactus marble tunnel violin orchard pepper glacier "
          "saddle walnut beacon canyon dagger ember fossil garnet hollow island jigsaw kettle ladder magnet nectar").split()
 CARD = {"title": "Our title", "summary": "A clear summary of what happened to a group of workers in Kenya in December 2026.",
-        "same_event": True, "when_where_known": True, "blank_reason": "", "ai_role": "an AI tool"}
+        "same_event": True, "blank_reason": "", "ai_role": "an AI tool"}
 
 
 class World:
@@ -163,6 +163,12 @@ def main():
     results += [ok("already ran" in log.getvalue(), "a second start in the same week does nothing")]
     results += [ok(not H.looks_like_meta("He was arrested and held for 30 hours in Detroit.") and H.looks_like_meta("Held: no date given."),
                    "'held for 30 hours' passes, a note about the source doesn't")]
+    # a story already live several times: its words are no longer rare, but a new copy must still be compared
+    live = [events.doc(f"{WORDS[k]} {WORDS[k + 1]} {WORDS[k + 2]}", f"{WORDS[k + 3]} {WORDS[k + 4]} happened", f"https://l{k}.com", "airtable") for k in range(20)]
+    theft = [events.doc("Hackers stole millions through fake video calls", f"Hackers stole millions from {w}", f"https://t{w}.com", "airtable") for w in WORDS[:5]]
+    fresh = [events.doc("Hackers stole millions using fake video calls", "Hackers stole millions from traders", "https://new.com", "new")]
+    pairs = events.card_pairs(fresh + live + theft, weekly_pick.FINAL_CHECK_PAIRS, weekly_pick.FINAL_CHECK_FLOOR)
+    results += [ok(len(pairs) == 5 and all(0 in (a, b) for a, b, _s in pairs), "a new copy of a story already live 5 times is compared with all 5")]
     print(f"\n{sum(map(bool, results))} of {len(results)} checks passed.")
     raise SystemExit(0 if all(results) else 1)
 

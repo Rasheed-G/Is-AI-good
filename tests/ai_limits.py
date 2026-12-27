@@ -29,6 +29,16 @@ def main():
             print(f"{m}: {e}")
             continue
         print(f"{m}: {note} | " + ", ".join(f"{k} {h.get('x-ratelimit-' + k)}" for k in WANT))
+    # The card writer thinks before it writes: check Groq accepts the settings, and how much it writes.
+    for extra in ({"reasoning_effort": "none"}, {"reasoning_effort": "default", "reasoning_format": "hidden"}):
+        body = json.dumps({"model": "qwen/qwen3.8-27b", "response_format": {"type": "json_object"}, **extra, "messages": [
+            {"role": "user", "content": 'A shop sold 3 red and 4 blue hats. Return JSON {"total": number}.'}]}).encode()
+        try:
+            r = json.loads(urllib.request.urlopen(urllib.request.Request(
+                "https://api.groq.com/openai/v1/chat/completions", data=body, headers=HEAD), timeout=60).read())
+            print(f"card model {extra}: {r['choices'][0]['message']} {r['usage']}")
+        except urllib.error.HTTPError as e:
+            print(f"card model {extra}: {e.code} {e.read().decode('utf-8', 'replace')[:400]}")
 
 
 if __name__ == "__main__":

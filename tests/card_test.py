@@ -1,48 +1,71 @@
-"""Write cards for stories whose card failed before, and print them. Nothing is stored in Airtable or on the site.
-The stories come from the pipeline-data branch's history (tests/data/card-links.txt lists their links).
+"""Write cards for a fixed set of stories, with the card writer's thinking off and then on, and check the last duplicate
+check on pairs of past cards with known answers. Nothing is stored in Airtable or on the site.
 
+The article text each card was written from is saved with it, so every card can be checked against what the AI read.
 Run (GitHub Actions, label "v3-card-test" on a PR):  python tests/card_test.py
 """
-import os, sys, json, pathlib, subprocess, time
+import os, sys, json, pathlib, time
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "scripts"))
 os.environ["AIRTABLE_READONLY"] = "1"
 import harvest_reddit as H
+import events
 OUT = pathlib.Path(os.environ.get("RESULTS", HERE / "results"))
+DATA = HERE / "data"
+MODES = {"off": False, "on": True}
 
 
-def stories():
-    want = [u for u in (HERE / "data" / "card-links.txt").read_text(encoding="utf-8").split() if u]
-    found = {}
-    commits = subprocess.run(["git", "log", "origin/pipeline-data", "--format=%H", "--", "queue.json"],
-                             capture_output=True, text=True, check=True).stdout.split()
-    for c in commits:
-        raw = subprocess.run(["git", "show", f"{c}:queue.json"], capture_output=True).stdout
-        for q in json.loads(raw or b"[]"):
-            u = H.article_url(q["p"])
-            if u in want:
-                found.setdefault(u, q)
-    return [found[u] for u in want if u in found], len(want)
+def repeats():
+    """The last duplicate check's question, on pairs of finished cards whose answer we know."""
+    pairs = json.loads((DATA / "card-pairs.json").read_text(encoding="utf-8"))
+    docs = [events.doc(c["title"], c["summary"], c["url"], "new") for p in pairs for c in (p["a"], p["b"])]
+    asked = [(2 * k, 2 * k + 1, 1.0) for k in range(len(pairs))]
+    got, tokens, unanswered = events.ask_same(asked, docs, H._match_chat)
+    rows = [{"known_same": p["same"], "ai_same": got[(2 * k, 2 * k + 1)], "a": p["a"]["title"], "b": p["b"]["title"]}
+            for k, p in enumerate(pairs)]
+    (OUT / "repeats.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False), encoding="utf-8")
+    known, other = [r for r in rows if r["known_same"]], [r for r in rows if not r["known_same"]]
+    print(f"Repeats: found {sum(r['ai_same'] for r in known)} of {len(known)}; wrongly matched "
+          f"{sum(r['ai_same'] for r in other)} of {len(other)} different stories; {unanswered} unanswered; {tokens} tokens.")
+    for r in rows:
+        if r["ai_same"] != r["known_same"]:
+            print(f"  {'missed' if r['known_same'] else 'wrongly matched'}: {r['a'][:70]} || {r['b'][:70]}")
+
+
+def card(p, body, think):
+    H.COPY_THINK, began, wrote = think, time.time(), H.WRITTEN[H.COPY_MODEL]
+    for _ in range(12):                                  # a short limit passes; the day's doesn't
+        title, summary, same, tokens, hold = H.write_copy(p, body)
+        if not p.get("copy_wait") or H.COPY_MODEL in H.EXHAUSTED:
+            break
+        time.sleep(H.CARD_PAUSE)
+    return {"title": title, "summary": summary, "same_event": same, "why_not": p.get("copy_fail", ""), "tokens": tokens,
+            "tokens_written": H.WRITTEN[H.COPY_MODEL] - wrote, "seconds": round(time.time() - began)}
 
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    items, wanted = stories()
-    print(f"{len(items)} of {wanted} stories found in the working files.\n")
+    repeats()
     rows = []
-    for q in items:
-        p = q["p"]
-        title, summary, same, tok, hold = H.write_copy(p)
-        rows.append({"headline": p["title"], "link": H.article_url(p), "theme": q["theme"], "title": title, "summary": summary,
-                     "words": len(summary.split()), "written_from": p.get("copy_from") or "the article",
-                     "same_event": same, "hold": hold, "why_not": p.get("copy_fail", ""), "tokens": tok})
-        print(f"{'WRITTEN' if summary else 'NO CARD'}  {p['title'][:90]}\n    {title}\n    {summary or p.get('copy_fail')}"
-              + (f"\n    held: {hold}" if hold else "") + ("" if same else "\n    flagged: title and summary differ")
-              + (f"\n    written from {p['copy_from']}" if p.get("copy_from") else "") + "\n")
-        time.sleep(H.COPY_SLEEP)
-    (OUT / "cards.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False), encoding="utf-8")
-    done = sum(bool(r["summary"]) for r in rows)
-    print(f"{done} of {len(rows)} cards written. Tokens: {dict(H.USED)}")
+    for s in json.loads((DATA / "card-stories.json").read_text(encoding="utf-8")):
+        p = {"title": s["title"], "selftext": "", "permalink": s["url"], "external_url": s["url"], "provenance": s["type"],
+             "source_label": s["source"], "subreddit": None, "created": s["date"]}
+        body, note = H.copy_body(p)
+        row = {"headline": s["title"], "link": s["url"], "written_from": p.get("copy_from") or s["url"], "note": note,
+               "article": body[:H.COPY_READ]}
+        print(f"\n{s['title'][:100]}  ({note}, {len(body)} characters)")
+        for mode, think in MODES.items() if body else ():
+            row[mode] = c = card(p, body, think)
+            print(f"  thinking {mode} [{c['tokens']} tokens, {c['tokens_written']} written, {c['seconds']}s]  "
+                  f"{c['title'] or 'NO CARD: ' + c['why_not']}\n      {c['summary']}")
+            time.sleep(H.COPY_SLEEP)
+        rows.append(row)
+        (OUT / "cards.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False), encoding="utf-8")
+    for mode in MODES:
+        got = [r[mode] for r in rows if mode in r]
+        print(f"Thinking {mode}: {sum(bool(c['summary']) for c in got)} of {len(got)} written, "
+              f"{sum(c['tokens'] for c in got)} tokens, {sum(c['seconds'] for c in got) / 60:.0f} minutes")
+    print(f"Tokens: {dict(H.USED)}; requests: {dict(H.CALLS)}")
 
 
 if __name__ == "__main__":
