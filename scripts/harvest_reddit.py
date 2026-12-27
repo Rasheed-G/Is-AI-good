@@ -897,7 +897,11 @@ def groq_chat(model, prompt, temperature=0.2, json_mode=True, reasoning_effort=N
                     print(f"  … {model} rate-limited ({note}), waiting {wait:.0f}s")
                     time.sleep(wait); continue
                 return None, 0, "rate_limited"     # persistent 429 — let caller decide
-            print(f"  ! {model} error {e.code}")
+            try:
+                why = re.sub(r"\s+", " ", json.loads(e.read())["error"]["message"])[:200]
+            except Exception:
+                why = ""
+            print(f"  ! {model} error {e.code} {why}")
             return None, 0, "error"
         except Exception as e:
             print(f"  ! {model} call/parse error: {e}")
