@@ -7,7 +7,7 @@ name: Publish & deploy
 #   commit      -> pushing site/stories.json triggers the host's auto-deploy
 #
 # Runs:
-#   * after the weekly pick completes (workflow_run) — the week's stories go live promptly
+#   * after the weekly pick, which starts it (workflow_dispatch) — the week's stories go live promptly
 #   * once a day (schedule, 06:00 UTC) — picks up manual approvals of Sensitive
 #     items and removals (Status set to Rejected) made in Airtable between weekly picks.
 #     A rebuild re-reads every story (several Airtable requests) and the Free plan limits
@@ -19,9 +19,6 @@ name: Publish & deploy
 # free static host (Cloudflare Pages / Netlify / Vercel), set the site directory
 # to `site/`, no build command. Each commit this workflow pushes then auto-deploys.
 on:
-  workflow_run:
-    workflows: ["Weekly pick"]   # v3: only the weekly pick writes new stories
-    types: [completed]
   schedule:
     - cron: "23 6 * * *"
   # Odd minute on purpose: GitHub delays scheduled runs set on the hour (by up to 6+ hours).

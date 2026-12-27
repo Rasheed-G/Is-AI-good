@@ -1,10 +1,11 @@
 name: Daily harvest
 
 # v3: runs every night over ALL sources, looking at the last 2 days (rulebook section 8). It judges what's
-# new and queues the stories that pass the bar; Sunday's "Weekly pick" puts the week's best live.
+# new, queues the stories that pass the bar and writes their cards; Sunday's "Weekly pick" puts the week's best live.
 # 01:00 UTC ≈ 1–2 am London. The pipeline's working files (the week's queue, the seen list, triage's drops)
 # live on the `pipeline-data` branch, not in Airtable. Also runnable on demand (workflow_dispatch).
-# DISABLED on GitHub since 2026-10-23 (row cap): editing this file doesn't re-enable it.
+# Each step has its own time limit (rulebook "Step time limits"), so the judge always gets its turn. When Sunday's
+# run finishes it starts the weekly pick, so the pick never runs before the week's last stories are judged.
 on:
   schedule:
     - cron: "17 1 * * *"
@@ -13,6 +14,7 @@ on:
 
 permissions:
   contents: write          # push the working files to the pipeline-data branch
+  actions: write           # start the weekly pick on Sundays
 
 concurrency:
   group: pipeline-data     # the daily harvest and the weekly pick never write the working files at once
@@ -21,7 +23,7 @@ concurrency:
 jobs:
   harvest:
     runs-on: ubuntu-latest
-    timeout-minutes: 80
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -40,4 +42,15 @@ jobs:
       - name: Save the working files
         if: always()
         run: bash scripts/pipeline_data.sh push "Daily harvest"
+      - name: Start the weekly pick (Sundays)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(date -u +%u)" = "7" ]; then gh workflow run harvest-weekly.yml --ref main; else echo "Not Sunday."; fi
+      - name: Check the run (emails if too few stories were judged or a step hit its limit)
+        if: always()
+        env:
+          PIPELINE_DATA: pipeline-data
+        run: python -u scripts/check_run.py
 # Daily harvest workflow for AI Harm Watch.

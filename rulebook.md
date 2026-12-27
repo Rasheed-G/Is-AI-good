@@ -1,6 +1,6 @@
 # Editorial rulebook
 
-**Version 4** (2026-12-07: card copy rewritten (the person harmed first, concrete detail, when and where, at most about 70 words, UK dates, no guessing) and a card is never written from a feed snippet; judging unchanged, so no re-judge. Version 3 live 2026-11-09; written 2026-11-02, amended 2026-11-03 and 2026-11-05: judge ceiling 140, same-event check widened (300 pairs a day, closest pairs first) and flags copies instead of dropping them, free outlets before paywalled ones, unpicked passes wait one more week, Incident Database first and past triage, BleepingComputer approved; daily judging and a weekly pick, approved outlets, same-event duplicate check, a better source found automatically, judge randomness off. Version 2 2026-10-30, after the step 5 sample checks: politics rejects removed, rejects 2, 3 and "not in English" clearer, image rule softened; version 1 locked 2026-10-29)
+**Version 5** (2026-12-25: a card can be about a group of people or what a study found, not only a named person; cards are written the day a story passes, so the weekly pick chooses only from stories that have one; a time limit for each daily step; unjudged stories wait up to 3 days; a last duplicate check before the weekly pick, on the finished cards; card instructions cut to a short list, and cards no longer carry a date unless it is the point; Reddit no longer read; judging unchanged, so no re-judge. Version 4 2026-12-07: card copy rewritten (the person harmed first, concrete detail, when and where, at most about 70 words, UK dates, no guessing) and a card is never written from a feed snippet; judging unchanged, so no re-judge. Version 3 live 2026-11-09; written 2026-11-02, amended 2026-11-03 and 2026-11-05: judge ceiling 140, same-event check widened (300 pairs a day, closest pairs first) and flags copies instead of dropping them, free outlets before paywalled ones, unpicked passes wait one more week, Incident Database first and past triage, BleepingComputer approved; daily judging and a weekly pick, approved outlets, same-event duplicate check, a better source found automatically, judge randomness off. Version 2 2026-10-30, after the step 5 sample checks: politics rejects removed, rejects 2, 3 and "not in English" clearer, image rule softened; version 1 locked 2026-10-29)
 
 The one reference point for what the gallery collects, keeps and shows. The pipeline reads this file: the theme
 list, the judge, triage and card copy instructions, and the site's theme summaries all come from here. Change a
@@ -162,72 +162,35 @@ theme page).
 ---
 
 ## 7. Card copy
-**Reader:** a thoughtful, experienced professional. Not technical, but not new to the world. No jargon; never talk
-down.
+### What the card writer is told
+*Sent to the AI word for word, so keep it short: every extra rule makes the facts easier to get wrong.*
 
-**The card's job:** help the reader feel the harm done to real people, and trust that it happened. Specific detail
-does this. Dramatic words and commentary don't.
+- Write a title and 2 or 3 sentences (40 to 60 words) about the one main event or finding in the article.
+- Say who was harmed, what happened, where, and what AI did. When no one is named, start with the group, the finding or
+  the event.
+- Use only facts in the article. Keep each number with exactly what it counts. Don't join separate facts, add
+  comparisons or fill gaps.
+- Leave out dates unless the date is the point of the story. Then use only a date the article gives for the event.
+- If something is claimed, not proven, say who claims it.
+- Don't explain why it matters. Use calm, plain UK English, with no colons or long dashes.
+- The title is our own, about 12 words, about the same event. Never a question or a teaser.
+- Name a child only when the article does and the family has spoken publicly. Say "died by suicide" and never describe
+  the method.
+- If AI played no real part, or is only mentioned as a possible risk, write no card and say why.
 
-**Shape:** 2 or 3 short sentences, usually 40 to 60 words, **at most about 70**. Go past 50 only for detail that
-helps the reader understand the harm (who the person is, what was done to them, what they lost), never for commentary.
-1. **Who was harmed and what happened to them.** When the source names the person harmed, start with them, and name
-   the AI tool and who is responsible in the same sentence. When no one person is named, or many people were
-   affected, start with the event and its scale.
-2. **The concrete detail of the harm,** as the source tells it: what the AI said or did, and what people lost (money,
-   a job, health, freedom, safety, a life). A harm pushed back leads with the outcome (the ruling, the fine, the payout).
-3. **Only if needed, who says so.** If the harm is claimed, not proven, say who claims it ("his mother says", "the
-   lawsuit claims", "police say"). Don't add a status line such as "the case is not yet decided": the card describes
-   the article as it was published.
-
-**When and where:** every card says when (at least the month and year) and where (at least the country), worked into
-the sentences. Give the exact date or the town only when it matters to the story. If the source gives neither when
-nor where, the card is held for the owner, not published vague.
-
-**Title:** we write our own, every time. Never the source headline, never a question, a teaser or clickbait, always in
-English. One line, about 12 words, the same event as the summary, calm. Name the person or the harm where we can. The
-source headline stays stored.
-
-**Rules:**
-- **Say only what the source says.** Keep every number, name, place and date exact; turn "last week" into the
-  date; never guess or round.
-- **Unproven is labelled as unproven.** A lawsuit "claims", police "say", a study "suggests", as the source does.
-- **Name who is responsible** when the source does (the company, the agency, the tool).
-- **"Could", "may" and "potentially" only when the source says it,** and say who said it ("experts say it could").
-  Never our own guess about what might follow.
-- **No stock endings.** Never "this highlights", "this matters because", "this underscores", "raises concerns",
-  "serves as a reminder", "showing how". The detail does that job.
-- **Calm.** No dramatic words ("chilling", "terrifying", "alarming", "devastating") unless quoting a person affected.
-- **Our writing style:** no colons, no em dashes, short sentences. UK English for our own words, and UK dates
-  ("5 October 2026").
-- **Title and summary describe the same event.** If the source headline is about something else (a product
-  launch, while the story is about a death), the card is flagged, not patched.
-- **Children:** name a child only when the source does and the family has spoken publicly; otherwise "a 14-year-old
-  boy".
-- **Suicide and self-harm:** follow safe reporting (say "died by suicide", never describe the method).
-- **Videos and social posts:** describe only what the caption or the video's own description tells us; never invent
-  what the video shows.
+### How cards are handled
+- **The site shows the article's date on every card,** so the text doesn't need one.
 - **Never written from a feed snippet alone.** The card is written from the article itself. Some sites block
   automated reading while readers can still open them: the card keeps its link and is written from a report of the
   same event at an approved outlet we can read. If none is found, or a video's description is too thin, the card is
-  **held, not written**. The same goes for judging: a story whose page we can't read is judged from a readable report
+  **not written**. The same goes for judging: a story whose page we can't read is judged from a readable report
   of the same event, or set aside, never judged from a snippet. We never get around a site's bot check.
-- **If the summary can't be written** (the AI fails or refuses, or the article can't be read), the card is **held,
-  not published**, and retried in the next sweep. After 2 failed tries the story goes to the archive. Raw article
-  text never goes on a card.
-
-**Examples.**
-*Person named.* Before: *"In 2020, Detroit police arrested Robert Williams after facial recognition software matched
-him to a shoplifter. The city has now settled. This case highlights the dangers of relying on AI in policing and raises
-concerns about bias against Black people."* Under these rules: *"Robert Williams, a Black man, was arrested at home in
-front of his wife and young daughters, and held for 30 hours, after face recognition wrongly matched him to a
-shoplifter. Detroit paid him $300,000 and agreed its police can no longer arrest anyone on a face match alone."*
-
-*No one named.* Old: *"On Sunday night, August 16, 2026, Tesla FSD v14.3.6 swerved at 110 km/h on Autoroute 55 in
-Quebec's Mauricie region, attempting a missed exit toward a ditch. The driver intervened, but the passenger screamed
-in fear. This incident highlights how autonomous driving systems can still pose immediate physical danger to
-occupants, even in ideal conditions."* Under these rules: *"In August 2026, Tesla's self-driving software swerved
-towards a ditch at 110 km/h on a Quebec motorway, with a passenger screaming in fear. The driver took back control.
-This is one driver's account, reported by Electrek."*
+- **Videos and social posts:** described only from the caption or the video's own description.
+- **Title and summary describe the same event as the source headline.** If not, the card is flagged, not patched. The
+  source headline stays stored.
+- **If the card can't be written** (the AI fails or refuses, or the article can't be read), the story isn't stored or
+  published. The reason is saved and it gets one more try the next day, then it is dropped, so Sunday's pick chooses
+  only from stories that have a card. Raw article text never goes on a card.
 
 ---
 
@@ -253,13 +216,15 @@ This is one driver's account, reported by Electrek."*
 | Gallery cap | Most live stories per theme | 20 |
 | Age limit | How old a live story can be | 6 months (exemptions in section 4) |
 | Held-story expiry | How long a held sensitive story waits before it's dropped | 4 weeks |
-| Card length | Summary length | Usually 40 to 60 words, at most about 70, plus our own title (about 12 words) |
+| Card length | Summary length | Usually 40 to 60 words, plus our own title (about 12 words) |
 | Yield windows | Periods used to count each source's kept stories | 10 and 30 days |
 | Duplicate check | What counts as a story we already have | Same link; or a title 90% alike, or a summary 72% alike, within 14 days; or the same event (shared rare words, then a cheap AI yes or no) within 60 days |
-| Same-event checks ⚙ | Most pairs the cheap AI checks per day (up to 8 per new story). A copy of a story already live is dropped; other copies of one event are flagged, judged last, and the weekly pick takes one | 300 |
+| Waiting list | Days a story that passed triage but wasn't judged keeps competing for a place | 3 days |
+| Same-event checks ⚙ | Most pairs the cheap AI checks per day (up to 8 per new story). A copy of a story already live is dropped; other copies of one event are flagged, judged last, and the weekly pick takes one | 400 |
 | Better source window | How far back the search for a better source looks | 14 days |
-| Blocked-page searches ⚙ | Most stories a day whose page we can't read that are looked for at an approved outlet before judging (best first). Not found, or past this number: set aside, not judged | 60 |
-| Time limit | Longest a sweep may run | 70 minutes |
+| Blocked-page searches ⚙ | Most stories a day whose page we can't read that are looked for at an approved outlet before judging (best first). Not found, or past this number: set aside, not judged | 30 |
+| Cards per day ⚙ | Most cards written a day, best ranked stories first; the rest are written the next day | 25 |
+| Step time limits | Longest each daily step may take (collect, triage, same-event check, reading pages, judge, cards); a step that reaches it stops and the run moves on | 15, 25, 25, 10, 35 and 15 minutes |
 
 ---
 
@@ -290,7 +255,7 @@ doesn't see the themes table or the examples (cost).
 least one theme.
 
 **Every source has a label:** one of the 13 themes, or **General** (it feeds every theme on purpose: news feeds,
-the AI Incident Database, AI subreddits, news channels). The label is for counting; the judge picks each story's
+the AI Incident Database, news channels). The label is for counting; the judge picks each story's
 theme.
 
 **Enough is about one kept story a week per theme.** That keeps a theme full under the gallery cap. When a theme

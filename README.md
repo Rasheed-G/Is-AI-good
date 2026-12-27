@@ -14,7 +14,7 @@ is no server or database to run. An autonomous pipeline keeps it fed:
 
 ```
 Every day (GitHub Actions)
-  → collect candidates   (Reddit RSS + Google-Alert RSS + news/RSS feeds + YouTube)
+  → collect candidates   (Google-Alert RSS + news/RSS feeds + YouTube)
   → same-event check     (one story per event, the more reputable outlet kept)
   → AI triage & judge    (theme · a score per criterion · verdict · sensitivity; approved outlets trusted)
   → better source        (a strong story held back by its outlet moves to an approved one)
