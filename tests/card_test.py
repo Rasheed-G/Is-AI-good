@@ -1,4 +1,4 @@
-"""Write cards for a fixed set of stories, with the card writer's thinking off and then on, and check the last duplicate
+"""Write cards for a fixed set of stories with each AI model that could do it, and check the last duplicate
 check on pairs of past cards with known answers. Nothing is stored in Airtable or on the site.
 
 The article text each card was written from is saved with it, so every card can be checked against what the AI read.
@@ -12,8 +12,7 @@ import harvest_reddit as H
 import events
 OUT = pathlib.Path(os.environ.get("RESULTS", HERE / "results"))
 DATA = HERE / "data"
-MODES = os.environ.get("MODES", "none,low").split(",")     # how hard the card writer thinks
-STORIES = int(os.environ.get("STORIES", "99"))
+MODES = ["qwen/qwen3.8-27b", "openai/gpt-oss-20b", "openai/gpt-oss-120b"]     # the first writes without thinking, the others think
 
 
 def repeats():
@@ -33,8 +32,8 @@ def repeats():
             print(f"  {'missed' if r['known_same'] else 'wrongly matched'}: {r['a'][:70]} || {r['b'][:70]}")
 
 
-def card(p, body, think):
-    H.COPY_THINK, began, wrote = think, time.time(), H.WRITTEN[H.COPY_MODEL]
+def card(p, body, model):
+    H.COPY_MODEL, began, wrote = model, time.time(), H.WRITTEN[model]
     for _ in range(12):                                  # a short limit passes; the day's doesn't
         title, summary, same, tokens, hold = H.write_copy(p, body)
         if not p.get("copy_wait") or H.COPY_MODEL in H.EXHAUSTED:
@@ -46,10 +45,9 @@ def card(p, body, think):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    if STORIES > 5:
-        repeats()
+    repeats()
     rows = []
-    for s in json.loads((DATA / "card-stories.json").read_text(encoding="utf-8"))[:STORIES]:
+    for s in json.loads((DATA / "card-stories.json").read_text(encoding="utf-8")):
         p = {"title": s["title"], "selftext": "", "permalink": s["url"], "external_url": s["url"], "provenance": s["type"],
              "source_label": s["source"], "subreddit": None, "created": s["date"]}
         body, note = H.copy_body(p)
@@ -58,14 +56,14 @@ def main():
         print(f"\n{s['title'][:100]}  ({note}, {len(body)} characters)")
         for mode in MODES if body else ():
             row[mode] = c = card(p, body, mode)
-            print(f"  thinking {mode} [{c['tokens']} tokens, {c['tokens_written']} written, {c['seconds']}s]  "
+            print(f"  {mode} [{c['tokens']} tokens, {c['tokens_written']} written, {c['seconds']}s]  "
                   f"{c['title'] or 'NO CARD: ' + c['why_not']}\n      {c['summary']}")
             time.sleep(H.COPY_SLEEP)
         rows.append(row)
         (OUT / "cards.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False), encoding="utf-8")
     for mode in MODES:
         got = [r[mode] for r in rows if mode in r]
-        print(f"Thinking {mode}: {sum(bool(c['summary']) for c in got)} of {len(got)} written, "
+        print(f"{mode}: {sum(bool(c['summary']) for c in got)} of {len(got)} written, "
               f"{sum(c['tokens'] for c in got)} tokens, {sum(c['seconds'] for c in got) / 60:.0f} minutes")
     print(f"Tokens: {dict(H.USED)}; requests: {dict(H.CALLS)}")
 

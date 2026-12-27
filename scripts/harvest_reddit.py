@@ -80,8 +80,10 @@ REDDIT_SLEEP = 12         # seconds between Reddit fetches. NB: cloud IPs get IP
 # spacing just keeps each stage under its own TPM. Tune per model in the refine phase.
 TRIAGE_SLEEP = 9          # 20b, batched ~1–2K tok/call
 JUDGE_SLEEP  = 8          # 120b, ~900 tok/call (single-item path)
-COPY_THINK   = os.environ.get("COPY_THINK", "low")   # how hard the card writer thinks first: none, low, medium, high ("default" doesn't think)
-COPY_MAX_OUT = 1000       # Groq refuses a request to the card model that may write more than this (its limit a minute); thinking counts
+# The card model may write only 1,000 tokens a minute, and thinking counts: even its lowest level used all of them on one
+# card and wrote nothing (tests/thinking_test.py), so it writes without thinking. The gpt-oss models have room to think.
+COPY_THINK   = {"qwen/qwen3.8-27b": "none"}      # any other model: medium
+COPY_MAX_OUT = {"qwen/qwen3.8-27b": 500}         # a card is about 100-150 tokens; asking for less room avoids needless waits
 COPY_SLEEP   = 6          # qwen, ~700 tok/call, low volume (keepers only)
 GROQ_SLEEP = JUDGE_SLEEP  # back-compat alias
 # Stage B (judge) batching — send N items per call under ONE rubric copy (like Stage A). The
@@ -849,7 +851,7 @@ def _limit_kind(e):
     daily = m.group(2) == "day" if m else wait > 120
     return ("day" if daily else "minute"), wait, (f"{m.group(1)}: {m.group(3)}" if m else f"retry after {wait:.0f}s")
 
-def groq_chat(model, prompt, temperature=0.2, json_mode=True, reasoning_effort=None, reasoning_format=None, max_out=None):
+def groq_chat(model, prompt, temperature=0.2, json_mode=True, reasoning_effort=None, max_out=None):
     """One Groq chat-completion call, shared by all stages.
     Returns (content_str_or_None, total_tokens, status) where status is:
       'ok'            — got a reply
@@ -867,8 +869,6 @@ def groq_chat(model, prompt, temperature=0.2, json_mode=True, reasoning_effort=N
         payload["response_format"] = {"type": "json_object"}
     if reasoning_effort:
         payload["reasoning_effort"] = reasoning_effort
-    if reasoning_format:
-        payload["reasoning_format"] = reasoning_format
     if max_out:
         payload["max_completion_tokens"] = max_out
     body = json.dumps(payload).encode()
@@ -1450,9 +1450,8 @@ def write_copy(post, body=None):
         if not body:
             post["copy_fail"] = note
             return "", "", True, 0, ""
-    # Thinking on: the model works through the article before it writes. The thinking itself never reaches the card.
-    content, tokens, status = groq_chat(COPY_MODEL, copy_prompt(post, body), reasoning_effort=COPY_THINK, max_out=COPY_MAX_OUT,
-                                        reasoning_format=None if COPY_THINK == "none" else "hidden")
+    content, tokens, status = groq_chat(COPY_MODEL, copy_prompt(post, body), reasoning_effort=COPY_THINK.get(COPY_MODEL, "medium"),
+                                        max_out=COPY_MAX_OUT.get(COPY_MODEL))
     if status != "ok" or not content:
         post["copy_fail"], post["copy_wait"] = f"AI call failed ({status})", status in ("rate_limited", "exhausted")
         return "", "", True, tokens, ""

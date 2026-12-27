@@ -9,7 +9,7 @@ name: v3 tests
 #   v3-duplicate-more   the same, only the pairs after the first 300
 #   v3-triage-test      practice sweep + 50 triage drops to the judge   ~45K triage + ~75K judge tokens
 #   v3-health-check     newest story's age, Airtable rows, broken links  no AI
-#   v3-card-test        writes cards for 24 stories twice, thinking off and on, and tests the last duplicate check   ~130K card-model tokens
+#   v3-card-test        writes cards for 24 stories with 3 models, and tests the last duplicate check   ~40K tokens a model
 #   v3-card-sample      one card, at several thinking levels   ~15K tokens
 #   v3-full-run         a whole daily run and weekly pick on a copy of the working files, stored nowhere   a day's allowance
 #   v3-duplicate-code-only  where the duplicate pairs fall on the code's list   no AI
