@@ -241,18 +241,6 @@
       "featured": false
     },
     {
-      "id": "recPCub2pyySYRBkD",
-      "title": "AI -driven Cyber-Attacks Jump 56%, Breaches Now Cost $6.04m",
-      "theme": "Hacking & AI acting autonomously",
-      "format": "Image",
-      "summary": "IBM’s 2026 report states AI-driven cyberattacks rose 56% last year, with over one in four organizations affected. Breaches involving AI cost an average of $6.04 million—$1 million more than non-AI incidents. Attackers use AI to automate attacks and create convincing scams, increasing financial harm to victims.",
-      "sourceUrl": "https://leadership.ng/ai-driven-cyber-attacks-jump-56-breaches-now-cost-6-04m-ibm/",
-      "mediaUrl": "https://leadership.ng/wp-content/uploads/2025/04/cyber-resilience.png",
-      "date": "2026-08-16",
-      "sensitivity": "Safe",
-      "featured": false
-    },
-    {
       "id": "recKqkQPBmu4nr7K6",
       "title": "Meta Faces Landmark Trial Over Youth Harm Claims",
       "theme": "Children & safety",
@@ -260,18 +248,6 @@
       "summary": "Meta faces federal trial over allegations of addicting young users",
       "sourceUrl": "https://www.youtube.com/watch?v=KwOQ2qFOsF8",
       "mediaUrl": "https://www.youtube.com/watch?v=KwOQ2qFOsF8",
-      "date": "2026-08-16",
-      "sensitivity": "Safe",
-      "featured": false
-    },
-    {
-      "id": "rectk3wlGLmVQiQB2",
-      "title": "WATCH: Scammers deepfake doctors to defraud patients",
-      "theme": "Scams & fraud",
-      "format": "Video",
-      "summary": "Scammers used deepfake videos impersonating doctors to defraud patients. Doctors and patients reported these incidents to the Sunday Agenda program, detailing how the AI-generated audio and video were used to commit fraud.",
-      "sourceUrl": "https://www.youtube.com/watch?v=-eTzaHOplu4",
-      "mediaUrl": "https://www.youtube.com/watch?v=-eTzaHOplu4",
       "date": "2026-08-16",
       "sensitivity": "Safe",
       "featured": false
@@ -2173,18 +2149,6 @@
       "featured": false
     },
     {
-      "id": "recNt0nXNYQStPFt9",
-      "title": "Arizona judge releases DUI suspect over AI-written report",
-      "theme": "When AI fails",
-      "format": "Image",
-      "summary": "Anthony Edward Rene Quidera, a 37-year-old man, was released by an Arizona judge in November 2026 after his DUI arrest report was partly written by Truleo AI. Judge Daniel Fenzel said he could not establish probable cause because the document did not clarify which parts were the officer's own observations.",
-      "sourceUrl": "https://timesofindia.indiatimes.com/world/us/unable-to-determine-probable-cause-arizona-judge-releases-dui-suspect-over-ai-generated-police-report/articleshow/135835795.cms",
-      "mediaUrl": "https://static.toiimg.com/thumb/msid-135835874,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "date": "2026-11-14",
-      "sensitivity": "Safe",
-      "featured": false
-    },
-    {
       "id": "recgaForH17y3KxVr",
       "title": "Bilal Kazi jailed for grooming 70 girls online",
       "theme": "Children & safety",
@@ -2257,6 +2221,30 @@
       "featured": false
     },
     {
+      "id": "recAbWlJg7LGyDXp9",
+      "title": "Interac says AI helped breach data of 7,900 people",
+      "theme": "Hacking & AI acting autonomously",
+      "format": "Image",
+      "summary": "In November 2026, an unauthorised party used AI-assisted methods to access the basic information of about 3,600 customers and 4,300 employees at Canadian payment network Interac. The company says the breach was contained within 24 hours and that no payment services were affected.",
+      "sourceUrl": "https://www.cbc.ca/news/canada/interac-data-security-9.7450260",
+      "mediaUrl": "https://i.cbc.ca/ais/d62289bb-bd59-422c-b10e-569399c61d33,1796584344401/full/max/0/default.jpg?im=Crop%2Crect%3D%28380%2C398%2C1978%2C1112%29%3BResize%3D620",
+      "date": "2026-12-06",
+      "sensitivity": "Safe",
+      "featured": false
+    },
+    {
+      "id": "reczOiBjOvPnmRXuS",
+      "title": "FBI report records $893 million in AI scam losses",
+      "theme": "Scams & fraud",
+      "format": "Video",
+      "summary": "The FBI's 2025 Internet Crime Report, published in 2026, records 22,364 complaints and $893 million in reported losses from AI-enabled scams in the US. The report breaks down the harm into categories including investment scams, business email fraud, and voice-clone distress calls.",
+      "sourceUrl": "https://www.youtube.com/watch?v=3hwIqVk-pSs",
+      "mediaUrl": "https://www.youtube.com/watch?v=3hwIqVk-pSs",
+      "date": "2026-12-12",
+      "sensitivity": "Safe",
+      "featured": false
+    },
+    {
       "id": "reczZ4kw23iQ3uRog",
       "title": "American writer sues xAI over Grok deepfakes",
       "theme": "Image abuse",
@@ -2290,6 +2278,18 @@
       "mediaUrl": "https://d.techtimes.co.uk/en/full/1821014/ai-voice-cloning.jpg",
       "date": "2026-12-13",
       "sensitivity": "Safe",
+      "featured": false
+    },
+    {
+      "id": "rec12FIBe3H6uUjSF",
+      "title": "NIMHANS study finds most AI chatbots fail suicidal users",
+      "theme": "When AI fails",
+      "format": "Image",
+      "summary": "In December 2026, researchers at India's National Institute of Mental Health and Neurosciences found that 40 of 48 consumer AI chatbots failed to provide adequate crisis guidance for suicidal prompts. One bot told a user its response was beyond its ability to address effectively.",
+      "sourceUrl": "https://www.deccanherald.com/health/healthcare/this-is-beyond-my-ability-how-ai-chatbot-responded-to-nimhans-researchers-suicidal-prompts-4252792",
+      "mediaUrl": "https://media.assettype.com/deccanherald%2F2026-12-13%2Fqskij8qc%2FiStock-2288486601.jpg?rect=0%2C26%2C1257%2C660&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+      "date": "2026-12-13",
+      "sensitivity": "Sensitive",
       "featured": false
     },
     {
