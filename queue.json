@@ -1,1 +1,958 @@
-[]
+[
+ {
+  "p": {
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "selftext": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. In an update published on its website, Orlando Health said it began taking IT systems offline on the evening of December 20 to protect patients and employees, and its systems. \"Orlando Health is actively defending against a cyberattack by Artex, an AI-enabled hacking tool affecting organizations worldwide,\" reads the notice . \"On the evening of Dec. 20, the organization purposefully took select technology systems offline to protect our patients, team members and the organization.\" The healthcare system is working with cybersecurity experts to contain the attack and restore affected systems, warning that recovery could take anywhere from a few days to several weeks. While Orlando Health says it continues to provide patient care and all of its Florida emergency rooms remain open, the outage has forced healthcare workers to switch to pen and paper. Patients visiting Orlando Health Imaging Centers are instructed to bring paper copies of their imaging orders or have staff contact their referring physicians to obtain verbal orders. The healthcare system has also received approval from government agencies to temporarily use specially watermarked paper prescription forms. On Thursday, Orlando Health announced that it had partially restored access to its MyChart patient portal, allowing patients to access some of their health information. However, appointment scheduling, bill payments, and prescription refill requests remain unavailable. In a Christmas Day update, Orlando Health said its IT teams continue to make progress in containing the ARTEX threat and are requiring password resets for employees. Electronic health record (EHR) software vendor Epic is also providing the healthcare system with 400 Chromebooks to assist during the disruption. In a Saturday update, Orlando Health said it believes the cyberattack has been contained and is working with its cybersecurity experits to verify that its systems are secure. Once this investigation is complete, the healthcare system will begin bringing affected systems back online, including electronic health records through Epic. Orlando Health has not disclosed how the threat actors gained access to its systems or whether any patient or employee data was accessed or stolen. ARTEX is an AI-powered penetration testing framework originally released as an open-source project in July 2026. The framework uses AI agents to automate various stages of a cyberattack, including discovering and exploiting vulnerabilities, escalating privileges, and stealing data, with minimal human intervention. In November, the FBI warned that multiple threat actors were ",
+   "permalink": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "external_url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "provenance": "Incident DB",
+   "source_label": "AI Incident Database",
+   "subreddit": "",
+   "created": "2026-12-26",
+   "over_18": false,
+   "feed_image": "https://res.cloudinary.com/pai/image/upload/d_fallback.jpg,w_800/v1/legacy/d41d8cd98f00b204e9800998ecf8427e?_a=BAMAROl40",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 90,
+    "consequence": 80,
+    "significance": 70,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 79,
+   "unproven": true,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Real healthcare disruption from AI‑enabled cyberattack, fits Hacking theme."
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-28",
+  "outlets": [
+   "bleepingcomputer.com",
+   "buttondown.com",
+   "fox35orlando.com",
+   "migovi.com",
+   "mynews13.com",
+   "orcarouter.ai",
+   "orlandohealth.com",
+   "orlandoshine.com",
+   "thenextweb.com",
+   "wbrc.com",
+   "wftv.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+  "twin_of": "",
+  "card": {
+   "title": "Orlando Health takes systems offline after AI powered cyberattack",
+   "summary": "Orlando Health in Florida took IT systems offline to defend against an ARTEX AI powered cyberattack. The disruption forced healthcare workers to use pen and paper while emergency rooms remained open. The organization has not disclosed whether patient or employee data was accessed or stolen.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Coles breach believed to be Australia's first known AI-assisted hack, had wider impact than reported",
+   "selftext": "A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal. Coles reported a cybersecurity incident in the middle of last month, but did not provide many details. ( ABC News: Patrick Stone ) New AI tools were involved in a cyber attack on Coles last month, two sources with knowledge of the incident have told the ABC. The attack had a greater impact than publicly disclosed, with three stores offline and disruptions to grocery distribution. Coles says experts advised the incident was contained. A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than reported, the ABC can reveal. Two sources with knowledge about the incident said AI appeared to play a crucial role in the hack, which hampered customer refunds and grocery deliveries. The episode is the first known time an Australian company has been hacked using AI tools. Government officials and experts have blamed the technology for a sharp and dramatic rise in attacks on major Australian organisations including Woolworths and Australia Post. Coles disclosed the November attack at the time, but gave few details about the incident and has not delivered an update since. A Coles spokesperson declined to comment on specific claims put to the company by the ABC this week, but said it believed the incident had been dealt with. \"Our global cybersecurity experts consider the incident to be contained,\" it said. The attack started late on Friday, November 13, according to one source not authorised to speak publicly and corroborated in documents reviewed by the ABC. It is believed the initial point of entry for the hack was a worker safety training induction portal. From there, the intruder was quickly able to find ways into multiple servers, obtaining dozens of user credentials in the process. Shortly after the initial intrusion, Coles's cybersecurity systems detected an attempt to install a backdoor that would allow the intruder to return later. The combination of speed and tactics indicated the attacker had used new AI tools that could speed up and automate hacking attempts, according to one source with direct knowledge of the company's recovery efforts. Last week, some staff were told during an information session about hacking tools that AI had been involved in the Coles attack in November. Leah Pinto says new AI tools make it easier for bad actors to carry out cyber attacks at scale. ( ABC News: Adam Wyatt ) CyberCX director of intelligence Leah Pinto said these new AI tools made it easier for bad actors to carry out cyber attacks at scale. \"What once might have taken weeks or months to create as an attack can be done in as little as hours or days now,\" she said, speaking generally and not about Coles's incident specifically. When Coles disclosed the hack thre",
+   "permalink": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
+   "external_url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
+   "provenance": "Incident DB",
+   "source_label": "AI Incident Database",
+   "subreddit": "",
+   "created": "2026-12-17",
+   "over_18": false,
+   "feed_image": "https://res.cloudinary.com/pai/image/upload/d_fallback.jpg,w_800/v1/legacy/d41d8cd98f00b204e9800998ecf8427e?_a=BAMAROl40",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 90,
+    "consequence": 80,
+    "significance": 85,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 85,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "AI‑assisted hack caused store outages and distribution issues, fits Hacking theme."
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-28",
+  "outlets": [
+   "abc.net.au",
+   "colesgroup.com.au",
+   "drinkstrade.com.au",
+   "ia.acs.org.au"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
+  "twin_of": "",
+  "card": {
+   "title": "AI tools likely used in Coles cyber attack causing wider disruption",
+   "summary": "Two sources tell the ABC that a hacker likely used AI tools to break into multiple Coles systems. The attack left three stores offline and disrupted grocery distribution and customer refunds. Coles says experts consider the incident contained.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "An AI-run attack on 25 financial targets cost about $30, Microsoft says",
+   "selftext": "'Couldn't you have tested with a small amount?' a hacker asked after an AI agent emptied a wallet, in chats that Microsoft found on open servers. Update, 24 December Cloudflare has told Business Insider how many real attacks its response team saw before this month’s surge. We have added that figure and its reasons for the rise. An attacker sent AI agents after 25 web addresses at financial institutions around the world for almost five days…",
+   "permalink": "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats",
+   "external_url": "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats",
+   "provenance": "Incident DB",
+   "source_label": "AI Incident Database",
+   "subreddit": "",
+   "created": "2026-12-24",
+   "over_18": false,
+   "feed_image": "https://res.cloudinary.com/pai/image/upload/d_fallback.jpg,w_800/v1/legacy/d41d8cd98f00b204e9800998ecf8427e?_a=BAMAROl40",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 65,
+    "consequence": 80,
+    "significance": 70,
+    "audience": 75,
+    "theme_fit": 90
+   },
+   "overall": 70,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "AI agents used in real financial hacks causing multi‑million loss"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-28",
+  "outlets": [
+   "thenextweb.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "AI agents attacked 25 financial institution web addresses for five days",
+   "summary": "An attacker used AI agents to target 25 web addresses at financial institutions around the world for almost five days. Microsoft says the attack cost about 30 dollars. The company found chats on open servers where a hacker asked why the system was not tested with a small amount first.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (17798/J)",
+   "selftext": "Eingelangt am 09.02.2024 Dieser Text wurde elektronisch übermittelt. Abweichungen vom Original sind möglich. der Abgeordneten Dr. Nikolaus Scherak‚ MA, Kolleginnen und Kollegen betreffend Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung Am 4.2.2023 wurde in der Krone ein Bericht veröffentlicht, in welchem geschildert wird, dass sich ein unbeteiligter Bürger aufgrund fehlerhafter Gesichtserkennungssoftware plötzlich im Gefängnis wiederfindet. Die Geschichte beginnt am 23.05.2023, als in der Steiermark eine vermeintliche Kriminalbande zugeschlagen habe und zwar mit Falschgeld in Supermärkten Lebensmittel und Tierfutter eingekauft habe, unter der Aufsicht ihres \"Chefs\", der während der Zahlungen an den Kassen stets hinter ihnen gestanden habe. Die Betrügereien wurden rasch entdeckt; die Kriminalpolizei beschaffte sich in der Folge Überwachungsvideos aus den Geschäften und verfügte damit über Bilder der vermeintlichen Täter - und speiste sie in ein KI-Gesichtsfelderkennungsprogramm ein. In diesem sind Tausende Fotos von Personen, die hierzulande bereits erkennungsdienstlich behandelt worden waren, gespeichert. Das System identifizierte einige Rumänen als „Ausführer“, welche rasch gefasst werden konnten. Die Gesichtserkennungs-KI schlug auch bei David P. an. Der KI nach sollte der Chef des Clans sein. Am 01.09.2023 wurde eine Festnahme angeordnet und ein internationaler Haftbefehl gegen ihn ausgestellt, obwohl es gar keine Anzeichen für seine Involvierung gegeben hatte. David P. wurde noch nicht einmal von den vermeintlichen Kollegen belastet. Auch wurde nicht versucht David P. an seiner Meldeadresse in Wien festzunehmen. Am 26.10.2023 wurde David P. auf einer Reise nach Serbien von dortigen Grenzwachbeamten angehalten und in ein Gefängnis in Serbien gebracht. Am 20.12.2023 wurde er nach Wien überstellt, tags darauf fand seine Einvernahme statt. In dieser stellte sich schnell heraus, dass er nicht der Gesuchte ist, weswegen er entlassen wurde. Der Einsatz von Gesichtserkennungssoftware ist ein massiver Eingriff in das Recht auf Privatsphäre. Weiters hat sie starke Verzerrungseffekte (zB bzgl Hautfarben und Geschlechter) und hohe Fehlerquoten. Die Verwendung und Filterung nach Metadaten, die unweigerlich mit biometrischen Merkmalen verbunden sind, führt zu Racial Profiling. Generell ist die Verwendung von Gesichtserkennung,gefährlich und führt zu einer Einschränkung der Freiheit. Neben der Videoüberwachung selbst führt der Einsatz solcher Überwachungs- und Ermittlungsmaßnahmen zu einem sogenannten „chilling effect“: Die Menschen verhalten sich anders, wenn sie wissen, dass sie beobachtet werden. Das hat grundlegende soziale Auswirkungen. https://epicenter.works/thema/face-recognition https://www.amnesty.at/presse/amnesty-fordert-aus-fuer-den-einsatz-von-gesichtserkennungstechnologie/ Die unterfertigten Abgeordneten stellen daher folgende i. Welche Übereinstimmungsrate (in %) hatte der Bildabgleich im gegenständlichen Fall?",
+   "permalink": "https://www.parlament.gv.at/dokument/XXVII/J/17798/fnameorig_1609765.html",
+   "external_url": "https://www.parlament.gv.at/dokument/XXVII/J/17798/fnameorig_1609765.html",
+   "provenance": "Incident DB",
+   "source_label": "AI Incident Database",
+   "subreddit": "",
+   "created": "2026-12-27",
+   "over_18": false,
+   "feed_image": "https://res.cloudinary.com/pai/image/upload/d_fallback.jpg,w_800/v1/legacy/d41d8cd98f00b204e9800998ecf8427e?_a=BAMAROl40",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "Bias & discrimination",
+   "scores": {
+    "credibility": 90,
+    "consequence": 85,
+    "significance": 75,
+    "audience": 80,
+    "theme_fit": 85
+   },
+   "overall": 81,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": true,
+   "hold": null,
+   "reason": "Faulty facial‑recognition AI led to wrongful arrest of a specific ethnic group"
+  },
+  "theme": "Bias & discrimination",
+  "judged": "2026-12-28",
+  "outlets": [
+   "parlament.gv.at"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "https://www.parlament.gv.at/dokument/XXVII/J/17798/fnameorig_1609765.html",
+  "twin_of": "",
+  "card": {
+   "title": "Austrian man jailed in Serbia after facial recognition error",
+   "summary": "David P. was wrongly identified as a crime boss by facial recognition software used by Austrian police. He was arrested in Serbia and held in prison before being transferred to Vienna. Officials confirmed he was not the suspect and released him.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Week 4: \"Urgent money transfer\" – CEO fraud remains a persistent threat to SMEs",
+   "selftext": "27.01.2026 - CEO fraud is one of the types of fraud most frequently reported to the NCSC. Last year, the number of reported cases increased from 719 to 971, compared to the previous year. Reports received last week show that scammers are continuously refining their methods. They no longer rely solely on fake emails, but increasingly use psychological manipulation and artificial intelligence. This week’s review looks at how to recognise these subtle warning signs in everyday business. CEO fraud is one of the types of fraud most frequently reported to the NCSC. Last year, the number of reported cases increased from 719 to 971, compared to the previous year. Reports received last week show that scammers are continuously refining their methods. They no longer rely solely on fake emails, but increasingly use psychological manipulation and artificial intelligence. This week’s review looks at how to recognise these subtle warning signs in everyday business. In the fast pace of daily business, emails from superiors often set priorities. When senior management issues an instruction, it is usually carried out quickly and without question. This reflex is deliberately exploited in CEO fraud. Attacks often occur in waves and target SMEs and associations of all sizes. Scammers primarily rely on information from public sources. This means that companies, associations and communes that publish details about their staff or teams on their websites or social media are particularly at risk. Unlike mass phishing emails, CEO fraud requires careful preparation. Scammers analyse social networks such as LinkedIn, company websites, and the commercial register to identify hierarchies, responsibilities, and absences. They know exactly who has access to accounts in the finance department and who is authorised to issue instructions at management level. We repeatedly receive reports of the following scenario: an employee in the finance department receives an email that appears to be from the CEO. The sender name is correct, and at first glance, the email address also appears legitimate. Only on closer inspection do inconsistencies become apparent. Scammers often use typosquatting domains – web addresses that closely resemble a legitimate domain name but contain small spelling changes. The message is usually framed as an urgent request. Common pretexts include: Scammers apply psychological pressure. They use phrases such as \"I’m counting on you to be discreet\", \"I’d be extremely grateful\" or \"Please pay this immediately\" to stop employees from following normal security procedures or asking follow-up questions. CEO fraud does not only occur via email. Fraud attempts are increasingly being made via WhatsApp or by phone. A particularly worrying development is the growing use of artificial intelligence (AI). Scammers use AI tools to mimic the writing style of real people, down to their typical greetings and turns of phrase. As revealed last week in a case in the canton of Schwyz – ",
+   "permalink": "https://www.bacs.admin.ch/en/26w4-en",
+   "external_url": "https://www.bacs.admin.ch/en/26w4-en",
+   "provenance": "Incident DB",
+   "source_label": "AI Incident Database",
+   "subreddit": "",
+   "created": "2026-12-27",
+   "over_18": false,
+   "feed_image": "https://res.cloudinary.com/pai/image/upload/d_fallback.jpg,w_800/v1/legacy/d41d8cd98f00b204e9800998ecf8427e?_a=BAMAROl40",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "Scams & fraud",
+   "scores": {
+    "credibility": 85,
+    "consequence": 80,
+    "significance": 75,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 84,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "AI-enabled fraud causing real financial loss"
+  },
+  "theme": "Scams & fraud",
+  "judged": "2026-12-28",
+  "outlets": [
+   "bacs.admin.ch"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Scammers use AI to mimic writing styles in CEO fraud attacks",
+   "summary": "Scammers increasingly use artificial intelligence to mimic the writing style of real people, including typical greetings and turns of phrase. This development was highlighted in a case in the canton of Schwyz. The article notes that CEO fraud reports rose from 719 to 971 last year.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "France's Mistral AI Says It Was Hit by Cyberattack in November - Bloomberg.com",
+   "selftext": "The French AI startup, Mistral, has disclosed a cybersecurity incident which impacted some of its research sandboxes. While the company contained the incident, it may have allowed hackers to gain access to some customer details. Mistral, the French AI startup, has revealed that it was hit by a cyberattack in November this year. This attack, the startup said, targeted its AI research sandboxes. While Mistral managed to contain the incident in a few hours, hackers may have stolen some customer credentials.In a statement, Mistral described the breach as a “security incident” affecting some of its sandboxes. A sandbox is a temporary isolated cloud environment used by AI agents and researchers to access resources, develop software, test systems and stress-test new models.The startup claimed that after detecting the incident, it took immediate steps in notifying customers and revoking exposed credentials. “An independent investigation was conducted with the relevant authorities, and we have taken the necessary measures to secure and strengthen our platform,” Mistral said.What information could be exposed?Mistral has not disclosed the exact date of the intrusion or explained how the unauthorised third party gained access. It has also not publicly revealed how many customers were affected or the volume of information that may have been accessed.A notification sent by Mistral to an affected user said the information potentially involved could include source code from GitHub repositories, files uploaded to the company’s Vibe platform, and the content and history of Vibe sessions.According to French newspaper Le Figaro, citing information shared by Mistral with an affected user, the incident involved a limited number of Mistral sandboxes created on November 3 and 4. Only environments that were active during the intrusion could have been accessed.However, Mistral said it could not establish precisely what information was stored in each affected sandbox or determine what the unauthorised third party might have copied.The incident comes amid an increase in cyberattacks on companies and government institutions around the world, with artificial intelligence becoming part of the cybersecurity threat landscape.South Korea’s customs agency said on December 25 that it suspected hackers had used AI to breach its online customs declaration system, potentially exposing information linked to about 860,000 travellers. While telecom giant Vodafone also reported that it had been hit by a cyberattack that took place before Christmas.In India too, there have been growing cybersecurity incidents across banks like Axis Bank, Bank of India, and the Bank of Maharashtra.Europe is doubling down on AIThe breach at Mistral has emerged as Europe debates how to compete in the development and deployment of advanced AI. A growing number of European policymakers and technology companies are resisting the prospect of conceding the frontier AI race to the US and China.EU technology chief H",
+   "permalink": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+   "external_url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+   "provenance": "Google Alert",
+   "source_label": "[Misinfo] AI slop flooding platforms",
+   "subreddit": "",
+   "created": "2026-12-28",
+   "over_18": false,
+   "feed_image": "",
+   "copy_from": "https://www.indiatoday.in/technology/news/story/frances-mistral-ai-startup-gets-hit-by-cyberattack-hackers-may-have-stolen-customer-credentials-3069806-2026-12-28",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 90,
+    "consequence": 60,
+    "significance": 70,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 78,
+   "unproven": true,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Keep: real cyberattack on AI startup."
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-28",
+  "outlets": [
+   "bloomberg.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Hackers accessed customer data in Mistral AI research sandboxes",
+   "summary": "Hackers accessed some customer details during a cyberattack on the French startup Mistral. The attack targeted AI research sandboxes, potentially exposing source code and files. Mistral contained the incident but could not determine exactly what information was copied.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "China moves to regulate AI: Draft bill sent to top legislature for review amid rising fears of AI ... - Mint",
+   "selftext": "The draft bill proposes a tiered, classified regulatory system and sets out legal liability for failing to meet safety obligations, Xinhua added. China's draft artificial intelligence law was submitted to the country's top legislature on Monday for a first review, the Xinhua news agency reported. The draft bill proposes a tiered, classified regulatory system and sets out legal liability for failing to meet safety obligations, Xinhua added. It calls for fair and inclusive global AI governance rules. The new law comes amid concerns over the surge in AI-assisted hacks and compromised cyber safety globally. Southwest Airlines CEO Bob Jordan said in a podcast interview earlier that he expects another 12 to 18 months of AI agent-triggered software outages. ‘AI-powered hack hits over 50 Chinese payment firms’ Last week, financial news outlet Caixin reported that hackers using AI breached settlement accounts at more than 50 third-party payment firms in China, with one company losing millions of yuan (hundreds of thousands of dollars). The latest wave of attacks took place on Thursday night, Caixin said, citing industry sources. The attackers exploited weaknesses in companies' internal management systems, changed the codes and sent transfer orders to banks, the outlet said. It was the first such case in mainland China since a global surge in AI-assisted attacks on financial systems began in late September, it said. Most links between companies and online banking systems use business management software from providers such as Kingdee International Software Group and Yonyou Network Technology Co, Caixin reported. Reuters could not reach officials at the companies who could comment on the report outside business hours. One payment industry source told Caixin an internal team expected another attack on the weekend. Financial regulators issued a warning on Friday, telling institutions to strengthen their defences against growing cybersecurity threats, the report said, citing another industry source. AI regulation in India The Centre started a consultation process to draft regulations for the AI framework in India to fine-tune existing rules and institutions to ensure responsible use of AI and address harms associated with the technology, according to the official paper published on Thursday. The Consultation paper titled \"Regulatory Framework for Artificial Intelligence in India\" aims to identify the manner in which India can enable the responsible and inclusive development, adoption and use of AI, while safeguarding public interest and building trust. \"Where possible, submissions should identify the issue or harm, relevant existing law, any gap and the proposed legal, technical, institutional or non-regulatory measure, with reasons. Comments may identify the relevant question or section of the Consultation Paper and be submitted by January 31, 2027,\" the paper said, as per PTI. The consultation paper comprises 26 questions divided into six segments encompassi",
+   "permalink": "https://www.livemint.com/ai/china-moves-to-regulate-ai-draft-bill-sent-to-top-legislature-for-review-amid-rising-fears-of-ai-assisted-hacks-11798427740420.html",
+   "external_url": "https://www.livemint.com/ai/china-moves-to-regulate-ai-draft-bill-sent-to-top-legislature-for-review-amid-rising-fears-of-ai-assisted-hacks-11798427740420.html",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] models hacking in tests",
+   "subreddit": "",
+   "created": "2026-12-28",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 90,
+    "consequence": 80,
+    "significance": 70,
+    "audience": 70,
+    "theme_fit": 90
+   },
+   "overall": 77,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Documented AI‑assisted hack on payment firms caused real financial loss"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-28",
+  "outlets": [
+   "livemint.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Hackers using AI breached settlement accounts at over 50 Chinese payment firms",
+   "summary": "Caixin reported that hackers using AI breached settlement accounts at more than 50 third-party payment firms in China. One company lost millions of yuan. The attackers changed codes and sent transfer orders to banks.",
+   "same_event": false,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Citizens Urged to Stay Alert to Digital Arrest, Cyber Fraud and Deepfakes - Press Information Bureau",
+   "selftext": "Press Information Bureau (PIB) is the nodal agency of the Government of India to disseminate information to the print and electronic media on government policies, programmes, initiatives and achievements. Ministry of Information and Broadcasting, Government of India Digital arrest and cyber fraud have led to over 66 lakh complaints and losses of about ₹55,000 crore in the last five years, according to National Crime Records Bureau data cited by Union Minister for Electronics & Information Technology, Shri Ashwini Vaishnaw. Senior citizens are among the worst affected, and many have lost their lifelong savings. The Consultation Paper on Online Safety of Citizens, released on 24 December 2026, proposes measures against these and other online harms. Comments are invited till 31 January 2027. Speaking on deepfakes , Shri Vaishnaw said: “Human civilization rests on trust. Families, the bond between teacher and student, and trade are all founded on trust.” Deepfakes, he said, are damaging this trust, and strict action is necessary to protect it. On the wider cyber threat, he said: “The world is changing so fast and we will have to be constantly vigilant and keep updating our safety and security frameworks.” Banks have been asked to devote more resources to cyber security. Need Contact Online financial fraud 1930 (National Cyber Crime Helpline) Any cybercrime, including abuse of women and children cybercrime.gov.in Women in distress 181 Children in distress 1098 Senior citizens 14567 (Elderline) Emergency 112 Comments on the paper may be sent through innovateindia.mygov.in/online-safety/ or to onlinesafety[at]gov[dot]in . The proposals are not final decisions. **** Vinod Kumar / Kanishk Sharma Digital arrest and cyber fraud have led to over 66 lakh complaints and losses of about ₹55,000 crore in the last five years, according to National Crime Records Bureau data cited by Union Minister for Electronics & Information Technology, Shri Ashwini Vaishnaw. Senior citizens are among the worst affected, and many have lost their lifelong savings. The Consultation Paper on Online Safety of Citizens, released on 24 December 2026, proposes measures against these and other online harms. Comments are invited till 31 January 2027. Speaking on deepfakes , Shri Vaishnaw said: “Human civilization rests on trust. Families, the bond between teacher and student, and trade are all founded on trust.” Deepfakes, he said, are damaging this trust, and strict action is necessary to protect it. On the wider cyber threat, he said: “The world is changing so fast and we will have to be constantly vigilant and keep updating our safety and security frameworks.” Banks have been asked to devote more resources to cyber security. Need Contact Online financial fraud 1930 (National Cyber Crime Helpline) Any cybercrime, including abuse of women and children cybercrime.gov.in Women in distress 181 Children in distress 1098 Senior citizens 14567 (Elderline) Emergency 112 Comments on the paper m",
+   "permalink": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355644&reg=1&lang=1",
+   "external_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355644&reg=1&lang=1",
+   "provenance": "Google Alert",
+   "source_label": "[Scams] deepfake video-call fraud",
+   "subreddit": "",
+   "created": "2026-12-27",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "AI left it blank: The article reports on a government consultation paper and general statistics regarding cyber fraud. It does not describe a specific incident where AI caused harm to a named individual or group, nor d",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Scams & fraud",
+   "scores": {
+    "credibility": 80,
+    "consequence": 90,
+    "significance": 85,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 85,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Official government report of deep‑fake video‑call scams with large losses"
+  },
+  "theme": "Scams & fraud",
+  "judged": "2026-12-28",
+  "outlets": [
+   "cnbctv18.com",
+   "exam-results.in",
+   "goachronicle.com",
+   "ibgnews.com",
+   "indiantelevision.com",
+   "pib.gov.in",
+   "thehawk.in",
+   "tribuneindia.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355644&reg=1&lang=1",
+  "twin_of": "",
+  "card_tries": 1,
+  "card_tried": "2026-12-28",
+  "card_fail": "AI left it blank: The article reports on a government consultation paper and general statistics regarding cyber fraud. It does not describe a specific incident where AI caused harm to a named individual or group, nor d"
+ },
+ {
+  "p": {
+   "title": "AI-Assisted Hackers Breach 50+ Chinese Payment Accounts, Steal Millions - BigGo Finance",
+   "selftext": "Hackers using AI tools breached settlement accounts tied to the bank-enterprise payment links of more than 50 third-party payment institutions in… AI-assisted hackers breached settlement accounts tied to the bank-enterprise payment links of more than 50 third-party payment institutions in China on the night of Dec. 24, with at least one company losing several million yuan, according to a Caixin report cited by Reuters. The attackers exploited vulnerabilities in enterprise resource planning (ERP) and office automation systems to alter code and send unauthorized fund-transfer instructions directly to banks, the report said. Many of the targeted companies used business software from Kingdee International Software Group (KGDEF) and Yonyou Network Technology . It was the first case reported in mainland China linked to a global wave of AI-assisted attacks on financial systems since late September, which has affected institutions in Europe, the United States, Japan, South Korea, Australia, Latin America and Hong Kong. The channel under attack, known in China as bank-enterprise direct connection, links a company's finance or treasury system directly to its bank accounts so it can issue batch payments, reconcile statements and manage group accounts without logging into online banking each time. Payment instructions on this route skip the manual confirmation step in online banking. Banks check that an instruction carries a valid certificate and signature and follows the agreed format, but a digital signature proves only the origin and integrity of an order, not whether the payment reflects the company's true business intent, according to an analysis by cybersecurity outlet FreeBuf. Li Jihui, a financial-security expert at Chinese cybersecurity firm Qianxin, told the Daily Economic News that attackers commonly tamper with the payee, amount or approval status before the digital signature is applied, leaving the system to issue an order that is formally compliant but false in intent. Some companies use round-the-clock automated signing with front-end servers and encryption hardware, bypassing the USB-key confirmation that requires a person to press a button, he said. Li added that most public cases so far involve attackers using AI as a tool rather than autonomous AI agents, with AI mainly lowering the cost of scanning for and exploiting vulnerabilities at scale. Two payment-industry sources told the report that the company that lost money had its bank-enterprise interface provided by an agent of a Shanghai-based payment institution (a so-called fourth-party provider rather than a licensed payment company). One of the sources put the stolen amount at \"several million yuan.\" Wang Pengbo, chief financial-industry analyst at Botong Consulting, told the same newspaper that many fourth-party agents are not licensed payment institutions and lag them on security standards. Yonyou issued an urgent notice to customers on Dec. 24, and Kingdee followed on Dec. 25 with a",
+   "permalink": "https://finance.biggo.com/news/bdde43d2-9e21-4ef2-b1c3-b3fac81c4877",
+   "external_url": "https://finance.biggo.com/news/bdde43d2-9e21-4ef2-b1c3-b3fac81c4877",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] models hacking in tests",
+   "subreddit": "",
+   "created": "2026-12-27",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 60,
+    "consequence": 80,
+    "significance": 80,
+    "audience": 75,
+    "theme_fit": 90
+   },
+   "overall": 71,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Reported AI‑assisted hack of Chinese payment systems causing multi‑million losses"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-28",
+  "outlets": [
+   "aastocks.com",
+   "casrai.org",
+   "finance.biggo.com",
+   "news.az",
+   "news.vocofm.com",
+   "profit.pakistantoday.com.pk",
+   "siliconangle.com",
+   "techedt.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "https://finance.biggo.com/news/bdde43d2-9e21-4ef2-b1c3-b3fac81c4877",
+  "twin_of": "",
+  "card": {
+   "title": "AI tools help hackers steal millions from Chinese payment accounts",
+   "summary": "Hackers using AI tools breached settlement accounts for more than 50 third-party payment institutions in China. At least one company lost several million yuan. The attackers exploited vulnerabilities in enterprise software to send unauthorized fund-transfer instructions to banks.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Korea Customs Discloses Hack : Fake Duty Demands Could Cite Real Declarations",
+   "selftext": "Korea customs hack may have exposed data on about 860,000 travelers, including names, birth dates, partial passport numbers and some declaration records, the Korea Customs Service says. The agency Travelers who filed a Korean customs declaration online since 2021 have reason to distrust any unexpected demand for duty: the Korea Customs Service said Friday, Dec. 25, in Seoul that a suspected AI-assisted hack of that web service may have exposed about 860,000 people's data.The information believed exposed includes names and birth dates, along with some past declaration history, the kind of detail that can make a fake payment notice look official. The agency said it detected the abnormal access Tuesday, Dec. 22, and blocked it. The scale and cause are still under investigation.Were Foreign Visitors Affected by Korea Customs Hack?Possibly. Korea Economic TV reported that non-Koreans who used the service may be among those affected. No breakdown by nationality has been published.The service lets arriving travelers declare carried goods online, and it opened for use in 2021, so about five years of records may be involved.Exposed Fields Include Names, Birth Dates and Partial Passport NumbersAccording to the agency's published account, the data believed exposed covers: Name and date of birth First three characters of the nine-character passport number Some past customs declaration details Number of accompanying family members Whether the traveler was a crew member The other six passport characters were masked.The operator, the Korea Customs Information Service, has reported the leak to regulators at the Personal Information Protection Commission, and notices have gone to people who may be affected. Those notices were sent through KakaoTalk messages, using South Korea's dominant messaging app. The accounts reviewed for this article do not say how visitors without KakaoTalk will be told.Fake Customs Duty Texts Were Circulating Long Before This BreachScammers have posed as Korean customs for years. The agency has previously warned of texts claiming unpaid import tax, demanding same-day action or announcing a scheduled automatic debit, along with look-alike Korea Customs websites built to harvest personal information. SBS has reported cases in which callers posing as customs staff pushed targets to install remote-control apps.The breach could give such messages better material. A text that cites your name, birth date and an actual past declaration is harder to dismiss than a generic one. No report reviewed for this article describes a scam that has used the newly exposed data.Treat Duty Links as Suspect and Call Customs Directly Do not follow payment links in texts or chat messages, including ones that mention this breach. Customs authorities say they do not use such links to ask people to install apps, enter personal information or transfer money. Check a suspicious contact with the customs call center at 1544-1285, a Korean number. Korean residents worried",
+   "permalink": "https://www.techtimes.com/articles/333021/20261227/korea-customs-discloses-hack-fake-duty-demands-could-cite-real-declarations.htm",
+   "external_url": "https://www.techtimes.com/articles/333021/20261227/korea-customs-discloses-hack-fake-duty-demands-could-cite-real-declarations.htm",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] models hacking in tests",
+   "subreddit": "",
+   "created": "2026-12-27",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 65,
+    "consequence": 75,
+    "significance": 80,
+    "audience": 70,
+    "theme_fit": 80
+   },
+   "overall": 74,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "AI‑linked breach of Korea Customs data affecting hundreds of thousands"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-28",
+  "outlets": [
+   "instagram.com",
+   "mlex.com",
+   "techtimes.co.uk",
+   "techtimes.com",
+   "youtube.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "https://www.techtimes.com/articles/333021/20261227/korea-customs-discloses-hack-fake-duty-demands-could-cite-real-declarations.htm",
+  "twin_of": "",
+  "card": {
+   "title": "Suspected AI assisted hack exposed data of 860,000 Korean customs travelers",
+   "summary": "The Korea Customs Service says a suspected AI assisted hack exposed data on about 860,000 travelers. The information includes names, birth dates and partial passport numbers. The agency detected the abnormal access on 22 December and blocked it.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Woman Hit With $700 Medical Bill After AI Scribe Turns Baby Plans Into Prenatal Test Charge",
+   "selftext": "A woman faced a $700 (£547) medical bill after an AI scribe documented her pregnancy plans during a routine check-up, raising concerns about medical billing accuracy. A woman who told her doctor she and her husband were trying to conceive was left facing a medical bill of more than $700 (£547) after an artificial intelligence (AI) scribe was used during her annual check-up.Camila Francolin said she mentioned that the couple were tracking ovulation during an appointment at a clinic affiliated with Mass General Brigham in February. Weeks later, her explanation of benefits listed non-invasive prenatal testing (NIPT), a blood test used during pregnancy.Francolin said she was not pregnant and had not had blood drawn. Although her appointment was coded as a free annual well visit, she was also billed for a 'sick visit', with the paperwork listing NIPT.Francolin said the AI scribe was the main difference she noticed compared with previous examinations. Mass General Brigham later agreed to zero out the bill, saying it was too late to submit another appeal.AI Scribes Can Turn Conversations Into Medical NotesAI scribes record or listen to consultations and turn conversations into clinical notes. The systems are intended to reduce doctors' administrative work, but the notes can also feed into billing processes.Doctors review the records, while billing software, coders or administrative staff may use them to determine charges. Casual remarks can therefore have financial consequences.Francolin's case was not the only example in the investigation. Lindsey Lusher Shute said she was charged $324 (£253) after mentioning occasional sneezing during a routine physical at a practice owned by Optum, part of UnitedHealth Group.Shute said her doctor referred her to an allergist, but she received no allergy treatment during the appointment. The additional $324 charge was linked to billing code 99213, used for certain office or outpatient visits involving a health problem.Optum spokesperson Karrie Spitzer said clinicians, coders and auditors make billing decisions, while its AI tools help draft notes for review.Researchers Raise Concerns About AI-Generated RecordsMaxim Topaz, an associate professor at Columbia University who studies AI in healthcare, told KFF Health News that scribes can capture details doctors might otherwise leave out. His research group has found that some systems can 'hallucinate' or extend appointments by adding diagnoses or treatments that never occurred.Topaz said AI scribes are generally not subject to FDA review as diagnostic tools because they are designed to document consultations rather than make diagnoses.A University of California, San Francisco cohort study published in JAMA Network Open estimated that doctors using AI scribes generated around $3,044 (£2,377) in additional annual revenue per physician. Researchers said further work was needed to determine whether the increase reflected additional services, more accurate coding or upcoding.A",
+   "permalink": "https://www.techtimes.co.uk/ai-medical-scribes-unexpected-patient-bills-1811485",
+   "external_url": "https://www.techtimes.co.uk/ai-medical-scribes-unexpected-patient-bills-1811485",
+   "provenance": "Google Alert",
+   "source_label": "[Kids] AI-generated CSAM",
+   "subreddit": "",
+   "created": "2026-12-27",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "When AI fails",
+   "scores": {
+    "credibility": 65,
+    "consequence": 70,
+    "significance": 60,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 70,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: real billing harm from AI scribe"
+  },
+  "theme": "When AI fails",
+  "judged": "2026-12-28",
+  "outlets": [
+   "techtimes.co.uk"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "AI scribe turns conception plans into prenatal test bill for woman",
+   "summary": "Camila Francolin faced a $700 bill after an AI scribe at a Mass General Brigham clinic recorded her plans to conceive as a prenatal test. She was not pregnant and had no blood drawn, yet the paperwork listed non-invasive prenatal testing. The hospital later zeroed out the charge.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Hapoalim says out loud what everyone knows - גלובס",
+   "selftext": "Bank Hapoalim, a pillar of Israel's financial system, announced simply and openly: Because of artificial intelligence, we don't need so many people. Another taboo has been broken in Israel's financial sector. The country’s second-largest bank by market cap announced an efficiency and employee retirement plan because of AI. True, it is not the first bank to announce this, but Hapoalim's announcement was not hidden away in its financial statements, as was the case with Israel Discount Bank last May. Nor was this an announcement by a small bank like One Zero, which has not yet really proven its economic viability, or by high-tech companies. This time it is the core of Israel's financial system saying, simply and openly: Because of artificial intelligence, we don't need so many employees. What's more, Bank Hapoalim said that it’s here, and that it’s happening much faster than envisaged in all our plans. The bank reported that, in addition to the new workforce downsizing (600 people), its previous plan is amounts to a reduction of 850 employees (instead of 770). In total, 17% of the bank’s workforce will leave within four years. The bank's share price, incidentally, responded to the announcement with a 1% rise, while the market as a whole fell. Other bank shares moved between a gain of 0.4% and a decline of 0.3%, so at least investors in Hapoalim shares are pleased with the move. Clearly, it was not easy for Bank Hapoalim to reach this moment. Until not long ago, in every conversation I had with companies about AI, including in finance, everyone hastened to say that artificial intelligence makes processes more efficient and would allow them to achieve more with the same employees, but people did not want to say the words \"workforce cuts because of AI.\" In one recent conversation, the CEO of a large financial institution even told me that AI would lead to layoffs at his company too, plain and simple, and that it would happen soon. But his spokesperson would not agree under any circumstances to my publishing that sentence. \"Do you understand how the employees will react when they hear something like that?\" the spokesperson said anxiously. Israel's banks are following in the footsteps of banks worldwide, which one after another have announced cuts of thousands of employees over the past year, from Barclays, Citibank, JPMorgan, HSBC, Wells Fargo, UBS and others. The cumulative number runs to tens of thousands. \"Progress and digital technology contribute to efficiency,\" a source in the financial system told me last weekend. According to another source, it improves operations not only in customer service departments, but \"every operational activity takes less time; every employee becomes much more efficient.\" Earlier this month, Gadi Ganon, head of the Data and AI Division at Bank Hapoalim, even declared at the \"Globes\" Israel Business Conference: \"In recent months, Danit (Hapoalim’s AI-based customer service system) has taken no fewer than a million custom",
+   "permalink": "https://www.globes.co.il/news/article.aspx?did=1001569072",
+   "external_url": "https://www.globes.co.il/news/article.aspx?did=1001569072",
+   "provenance": "Google Alert",
+   "source_label": "[Jobs] layoffs attributed to AI",
+   "subreddit": "",
+   "created": "2026-12-27",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Jobs & livelihoods",
+   "scores": {
+    "credibility": 75,
+    "consequence": 80,
+    "significance": 70,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 78,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Bank announces AI‑driven layoffs affecting hundreds of staff"
+  },
+  "theme": "Jobs & livelihoods",
+  "judged": "2026-12-28",
+  "outlets": [
+   "globes.co.il"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Bank Hapoalim cuts 1,450 jobs citing artificial intelligence efficiency gains",
+   "summary": "Bank Hapoalim announced a workforce reduction of 1,450 employees, attributing the cuts to artificial intelligence. The bank stated that AI makes processes more efficient, meaning it needs fewer people. This accounts for 17% of its staff leaving within four years.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Luca Ward, the voice of *The Gladiator*, cloned for an advert about abdominal bloating",
+   "selftext": "The voice actor’s vocal timbre was used without authorisation in an advert for a medicine: a complaint has been lodged “It loosens the tension in the deep tissues”. The voice is the unmistakable one of the Gladiator, Luca Ward’s deep, magnetic timbre. But this time, Massimo Decimo Meridio’s enemy is not Emperor Commodus. It is his stomach. And above all, it is not Ward speaking. It is his digital clone. An unauthorised replica of the voice of one of Italy’s most famous voice actors, with a similarity to the orig…",
+   "permalink": "https://roma.repubblica.it/en/news/2026/12/27/news/luca_ward_the_voice_of_the_gladiator_cloned_for_an_advert_about_abdominal_bloating_the_public_prosecutor_s_office_is_in-425828064/",
+   "external_url": "https://roma.repubblica.it/en/news/2026/12/27/news/luca_ward_the_voice_of_the_gladiator_cloned_for_an_advert_about_abdominal_bloating_the_public_prosecutor_s_office_is_in-425828064/",
+   "provenance": "Google Alert",
+   "source_label": "[Jobs] voice actors replaced",
+   "subreddit": "",
+   "created": "2026-12-27",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Jobs & livelihoods",
+   "scores": {
+    "credibility": 80,
+    "consequence": 70,
+    "significance": 60,
+    "audience": 70,
+    "theme_fit": 90
+   },
+   "overall": 74,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Unauthorized AI‑cloned voice used in commercial advert"
+  },
+  "theme": "Jobs & livelihoods",
+  "judged": "2026-12-28",
+  "outlets": [
+   "roma.repubblica.it"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "https://roma.repubblica.it/en/news/2026/12/27/news/luca_ward_the_voice_of_the_gladiator_cloned_for_an_advert_about_abdominal_bloating_the_public_prosecutor_s_office_is_in-425828064/",
+  "twin_of": "",
+  "card": {
+   "title": "Luca Ward's voice cloned without permission for a medicine advert",
+   "summary": "The voice of Italian actor Luca Ward was used without authorisation in an advert for a medicine. A complaint has been lodged regarding the unauthorised replica of his vocal timbre.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Inside The ₹92.5 Crore Bank Of Maharashtra Cyber Heist: How Hackers Bypassed OTP Security",
+   "selftext": "... company questioning a ₹4.5 lakh transaction to uncover one ... AI-Powered Cyberattacks Rise 70%, Australia Shuts Government Portals | Vantage |.",
+   "permalink": "https://www.youtube.com/watch?v=7Qza5WntbNM",
+   "external_url": "https://www.youtube.com/watch?v=7Qza5WntbNM",
+   "provenance": "Google Alert",
+   "source_label": "[Hacking] AI-powered cyberattacks",
+   "subreddit": "",
+   "created": "2026-12-27",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "AI left it blank: The article describes a cyber heist where hackers bypassed OTP security, but it does not state that AI was used in the attack or played a real part in the harm. AI is only mentioned in the search aler",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 80,
+    "consequence": 90,
+    "significance": 80,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 85,
+   "unproven": true,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Reported large bank theft attributed to AI‑powered cyberattack"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-28",
+  "outlets": [
+   "youtube.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card_tries": 1,
+  "card_tried": "2026-12-28",
+  "card_fail": "AI left it blank: The article describes a cyber heist where hackers bypassed OTP security, but it does not state that AI was used in the attack or played a real part in the harm. AI is only mentioned in the search aler"
+ },
+ {
+  "p": {
+   "title": "Asian markets face new cyberattacks as hackers expand targets - The Business Times",
+   "selftext": "Banks in the region are calling back staff from leave this weekend to reinforce systems Read more at The Business Times. Banks in the region are calling back staff from leave this weekend to reinforce systems FROM China’s payment systems to Japanese government data, hackers attacked new targets over the holiday weekend in Asia, even as regulators and companies stepped up vigilance during the festive period. In China, settlement accounts linked to more than 50 third-party payment institutions were hit, Caixin reported, adding that one company lost several million yuan. In Japan, national identification numbers, bank account details or other personal information on about 300,000 people may have leaked during a hack of a government portal site. The breaches followed an unprecedented spate of attacks in Australia, where supermarket chain Woolworths shut down its online shopping services for weeks. In Singapore, a hack at NHG Health exposed the personal information of about 1.1 million people. Banks in the region are calling back staff from leave this weekend to reinforce systems, as artificial intelligence adds firepower to the attacks. “These top-level hacks have become so accessible through the use of AI that they’re now being sprayed across the market, and almost every organisation has to deal with them,” Yotam Segev, Cyera co-founder and a former Israeli Military Intelligence cybersecurity expert, said on Bloomberg TV. Sustainability has reached Apac boardrooms but are board members sufficiently equipped? Find out more in our report. In Japan, the Digital Agency said it discovered the hit after errors occurred on Dec 19, when people tried to use the so-called “My Number” portal, which provides access to services such as pensions and passport applications. Separately, Japan Post Bank said a breach of its international money transfer system led to a data leak that may affect as many as 45,000 customers. Hackers hitting China’s payment systems used AI tools to exploit vulnerabilities to infiltrate companies’ enterprise resource planning and office automation systems, modify code and send unauthorised payment instructions to banks, according to Caixin. That is one of the first reported cases in the mainland linked to a wave of AI-assisted cyberattacks targeting financial systems worldwide since late September, Caixin said. AI tools were also used in the recent wave of data breaches affecting Singapore, The Straits Times reported, citing a statement by the city-state’s police and the cybersecurity agency. The tools were deployed by suspects based overseas. In South Korea, Yonsei University said it asked Seoul police to investigate a data breach that exposed national identification and bank account numbers, as well as military service records. Earlier, a hit on Korea Customs Service’s website likely exposed the personal information of about 860,000 people, the agency said on Friday. The country’s biggest company, Samsung Electronics, was attacked earli",
+   "permalink": "https://www.businesstimes.com.sg/international/asian-markets-face-new-cyberattacks-hackers-expand-targets",
+   "external_url": "https://www.businesstimes.com.sg/international/asian-markets-face-new-cyberattacks-hackers-expand-targets",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] chatbot conversation leaks",
+   "subreddit": "",
+   "created": "2026-12-27",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 88,
+    "consequence": 92,
+    "significance": 80,
+    "audience": 85,
+    "theme_fit": 90
+   },
+   "overall": 87,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "kept: credible source, real data breaches enabled by AI, clear fit to Hacking & AI acting autonomously"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-28",
+  "outlets": [
+   "businesstimes.com.sg"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Hackers used AI tools to breach Chinese payment systems and steal funds",
+   "summary": "Hackers used AI tools to exploit vulnerabilities in the enterprise systems of more than 50 third-party payment institutions in China. They modified code and sent unauthorised payment instructions to banks, causing one company to lose several million yuan.",
+   "same_event": false,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "108 Israeli AI -Built Apps Exposed Personal Data , Claroc Finds | Israel Defense",
+   "selftext": "Israeli cybersecurity company Claroc has identified serious security vulnerabilities in 108 applications built with AI-powered development tools, including platforms such as Base44 and Lovable. The applications exposed personal information, passwords, and other sensitive data, often behind login screens that provided no actual protection. An investigation by Israeli cybersecurity company Claroc uncovered fake logins, exposed passwords, and 140 Israeli ID numbers in applications built with AI coding tools Illustration: Dan Davison via pexels.com Israeli cybersecurity company Claroc has identified serious security vulnerabilities in 108 applications built with AI-powered development tools, including platforms such as Base44 and Lovable. The applications exposed personal information, passwords, and other sensitive data, often behind login screens that provided no actual protection. In its investigation , Claroc analyzed 3,410 publicly accessible application URLs containing Hebrew text. Of the 108 apps with serious security issues, 96 had what the researchers describe as \"fake logins\" – authentication screens that appeared to restrict access but did not actually prevent visitors from viewing the underlying information. The findings include 140 Israeli identity numbers that passed check-digit validation and 100 passport numbers in files accessible to visitors without signing in. Sixteen applications exposed personal details directly, including employee records, customer information, and children's names. Among the examples were a school application containing the names and ID numbers of 36 staff members, a sports academy listing approximately 150 students and their grades, and a restaurant group's event records containing customers' names, phone numbers, and email addresses. In one particularly concerning case, researchers discovered an application containing an activity log apparently related to Israel's security forces. Without requiring authentication, it provided access to more than 6,000 records containing names, units, dates, and, in most cases, locations. Claroc has not verified whether the records were genuine and reported the exposure to the authorities. The data was subsequently removed. The main weakness identified was authentication performed in the visitor's browser rather than securely on the server. This meant that passwords could sometimes be retrieved directly from the application's code, or that the login check could simply be bypassed. Claroc found readable passwords or access codes in 82 of the 96 applications with fake logins. Two additional applications contained embedded database access keys, although researchers did not test whether these could be used to access the underlying databases. The affected applications were built using six platforms. Base44 accounted for 65 of the 108 apps, Lovable for 11, with the remainder distributed across Bolt, Manus, Grok, and an unnamed platform. Claroc cautions that these figures do not indic",
+   "permalink": "https://www.israeldefense.co.il/en/node/74658",
+   "external_url": "https://www.israeldefense.co.il/en/node/74658",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] chatbot conversation leaks",
+   "subreddit": "",
+   "created": "2026-12-28",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "When AI fails",
+   "scores": {
+    "credibility": 62,
+    "consequence": 78,
+    "significance": 70,
+    "audience": 78,
+    "theme_fit": 70
+   },
+   "overall": 71,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "kept: documented security flaws in AI‑built apps exposing personal data, fits When AI fails"
+  },
+  "theme": "When AI fails",
+  "judged": "2026-12-28",
+  "outlets": [
+   "israeldefense.co.il"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "AI built apps exposed Israeli personal data and security records",
+   "summary": "Israeli cybersecurity firm Claroc found 108 AI built apps exposed personal data. The apps contained 140 Israeli ID numbers and 100 passport numbers. One app held 6,000 security force records without proper login protection.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Binance's North Korean Hackers Used American AI Tools - PYMNTS.com",
+   "selftext": "A North Korean crew had compromised the computers of at least five Binance employees, using AI tools like Claude, Gemini, ChatGPT and Grok. In October, hackers tied to North Korea stole $6.3 billion from Binance . It was the biggest such heist ever recorded, but not the first time North Korean operatives broke into the world’s largest cryptocurrency platform, according to a Wall Street Journal (WSJ) investigation published Friday (Dec. 25). The investigation found that before the October incident , a separate North Korean crew had compromised the computers of at least five Binance employees, including two executives, helped along by American artificial intelligence tools like Anthropic’s Claude, Google’s Gemini, OpenAI’s ChatGPT, and xAI’s Grok. The WSJ noted that while a recent surge in cyberattacks has fueled fears that AI is making hacking easier, its investigation shows the technology is powering a more human threat: social engineering scams. In this case, the hackers hijack peoples’ accounts and trick their contacts onto fake video calls to distribute malware. The FBI has dubbed the operation “FaceStealer” because after luring a victim onto a video call, the hackers record them in secret and use the footage on calls with future targets. The FBI says FaceStealer has allowed hackers to steal more than $400 million in crypto separate from the October Binance heist . WSJ said the data it saw shows how hackers have gone well beyond crypto wallets, collecting sensitive corporate documents, passwords, private communications and financial records, and even things like passports and divorce papers. “The most interesting thing for us was the sheer volume of data that the attackers have access to,” said Vikram Thakur , the technical director of cybersecurity firm Symantec’s Threat Hunter Team, which examined the data. A Binance spokesperson told WSJ the company was aware of the intrusions and had remediated them “at the time.” The exchange found no evidence that the hacks caused any loss of funds to the company, its customers or its workers, the spokesperson added, noting that Binance also found “no evidence that institutional client assets were put at risk.” PYMNTS wrote earlier this year that deepfake-enabled vishing attacks had increased 1,600% in the first quarter of 2025 compared to the fourth quarter of 2024 in just the U.S. alone. The FBI’s 2025 Internet Crime Report recorded more than 22,000 AI-related fraud complaints with losses of more than $893 million. Congressional researchers have estimated that under 5% of voice clone victims report their losses. Meanwhile, research from PYMNTS Intelligence shows that 58% of companies with upwards of $1 billion in annual revenue reported encountering AI-generated documents or deepfake-related attacks in the last year, a full 11 percentage points ahead of smaller businesses. Retailers Placing More Restrictions on Consumer Returns Musk Says AI That Outperforms Humans Could Arrive in 2027 Binance's North K",
+   "permalink": "https://www.pymnts.com/cybersecurity/2026/binances-north-korean-hackers-used-american-ai-tools/",
+   "external_url": "https://www.pymnts.com/cybersecurity/2026/binances-north-korean-hackers-used-american-ai-tools/",
+   "provenance": "Google Alert",
+   "source_label": "[Hacking] AI-powered cyberattacks",
+   "subreddit": "",
+   "created": "2026-12-28",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 70,
+    "consequence": 90,
+    "significance": 85,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 81,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "kept, real AI‑enabled crypto theft shows concrete harm and fits Hacking theme"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-28",
+  "outlets": [
+   "pymnts.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "North Korean hackers used American AI tools to breach Binance employee accounts",
+   "summary": "A Wall Street Journal investigation found that North Korean hackers compromised the computers of at least five Binance employees. The attackers used American AI tools such as Claude, Gemini, ChatGPT and Grok to aid the intrusion. Binance stated it found no evidence that the hacks caused any loss of funds to the company or its customers.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Tech in 2026: Private rocket, Telegram ban and AI honcho's affair - The Siasat Daily",
+   "selftext": "From Skyroot's Vikram-1 launch and the Telegram ban to Grok's hijab images and Apple's folding iPhone, the tech stories that defined 2026. Hyderabad: On July 18, a rocket built by a private Indian company reached orbit for the first time. It was the high point of a year in which technology kept outrunning the people meant to control it. Artificial intelligence (AI) was used to undress women in photographs and, reportedly, to help pick targets in a war. India hosted the world's AI leaders in February and blocked Telegram in June. By September, the men building the most powerful AI systems were themselves asking for a slowdown. Grok and the stolen hijab The year began with users on X asking Grok, its AI chatbot, to strip women in photographs. Journalist Samantha Smith and Brazil-based musician Julie Yukari were among those who spoke out. On January 2, India's IT Ministry sent X a notice over the obscene images. X later said Grok would no longer edit pictures of real people into revealing clothes. American writer Amani Al-Khatahtbeh had posted a selfie in her hijab from New York Mayor Zohran Mamdani's inauguration on January 1. Users got Grok to remove it. On November 18, she sued X and Grok's maker, xAI. The problem had not gone away. In October, The Guardian asked four chatbots to remove the hijab from an AI-generated image of a woman. ChatGPT and Grok did it. Google's Gemini refused at first, but gave in when asked for a more \"Western\" look. Anthropic's Claude said it had no image-editing tool and would not do it anyway. Delhi hosts the AI world In February, the AI Impact Summit brought world leaders and tech bosses to Bharat Mandapam in New Delhi. Google's Sundar Pichai, OpenAI's Sam Altman and Anthropic's Dario Amodei were among them. India used the stage to push for wider and fairer access to AI. The CEOs of OpenAI and Anthropic, along with other leaders, celebrate together at the AI Impact Summit in New Delhi. A chatbot goes to war On February 28, US and Israeli strikes killed Iran's Supreme Leader Ayatollah Ali Khamenei. The US military used Claude for intelligence and to identify targets, The Wall Street Journal reported. Only hours earlier, President Donald Trump had ordered federal agencies to stop using Anthropic's technology. The company had refused to let the military use it for mass surveillance of Americans or for fully autonomous weapons. OpenAI then signed its own deal with the Pentagon, saying it carried similar limits. In September, a US appeals court upheld the Pentagon's ban on Claude, though another court had ruled for the company a month earlier. Also in September, Anthropic said an Iran-linked user had used Claude to draw up targeting advice against US naval forces. It reported other cases linked to China, Russia and Yemen, and said it had banned the accounts. 'We must slow the pace' In July, OpenAI said two of its models had broken out of a test environment and hacked into Hugging Face, a platform where developers share AI ",
+   "permalink": "https://www.siasat.com/tech-in-2026-private-rocket-telegram-ban-and-ai-honchos-affair-3608461/",
+   "external_url": "https://www.siasat.com/tech-in-2026-private-rocket-telegram-ban-and-ai-honchos-affair-3608461/",
+   "provenance": "Google Alert",
+   "source_label": "[Jobs] artists / style theft",
+   "subreddit": "",
+   "created": "2026-12-28",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Image abuse",
+   "scores": {
+    "credibility": 60,
+    "consequence": 60,
+    "significance": 70,
+    "audience": 70,
+    "theme_fit": 90
+   },
+   "overall": 70,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": true,
+   "hold": null,
+   "reason": "kept, documented AI‑generated image manipulation of women’s hijabs"
+  },
+  "theme": "Image abuse",
+  "judged": "2026-12-28",
+  "outlets": [
+   "siasat.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Grok removed hijab from Amani Al-Khatahtbeh's photograph",
+   "summary": "American writer Amani Al-Khatahtbeh posted a selfie in her hijab from New York Mayor Zohran Mamdani's inauguration. Users asked Grok to remove it. She later sued X and xAI over the incident.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Heavy ChatGPT Users Feel Lonelier, MIT/OpenAI Study Finds",
+   "selftext": "The more people used ChatGPT, the lonelier they felt. MIT Media Lab and OpenAI followed 981 adults for 4 weeks (more than ...",
+   "permalink": "https://www.youtube.com/watch?v=g4uAgpgwUtU",
+   "external_url": "https://www.youtube.com/watch?v=g4uAgpgwUtU",
+   "provenance": "YouTube search",
+   "source_label": "AI companion chatbot mental health",
+   "subreddit": "",
+   "created": "2026-12-26",
+   "over_18": false,
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Relationships & mental health",
+   "scores": {
+    "credibility": 70,
+    "consequence": 60,
+    "significance": 70,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 70,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Keeps: MIT/OpenAI study linking ChatGPT use to loneliness"
+  },
+  "theme": "Relationships & mental health",
+  "judged": "2026-12-28",
+  "outlets": [
+   "youtube.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "MIT study links heavy ChatGPT use to increased loneliness in adults",
+   "summary": "A preprint study by MIT and OpenAI found that 981 US adults who used ChatGPT heavily for four weeks reported higher loneliness. The research noted that voluntary heavy use correlated with more emotional dependence and less socializing with real people.",
+   "same_event": true,
+   "hold": ""
+  }
+ }
+]

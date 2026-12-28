@@ -1,0 +1,530 @@
+{
+ "bleepingcomputer.com": [
+  1,
+  0
+ ],
+ "indianexpress.com": [
+  1,
+  1
+ ],
+ "uwm.edu": [
+  1,
+  0
+ ],
+ "abc.net.au": [
+  2,
+  0
+ ],
+ "unite.ai": [
+  1,
+  0
+ ],
+ "poderjudicial.es": [
+  1,
+  0
+ ],
+ "amnesty.at": [
+  1,
+  0
+ ],
+ "announcements.asx.com.au": [
+  2,
+  2
+ ],
+ "threatintel.co.nz": [
+  1,
+  0
+ ],
+ "thehindu.com": [
+  2,
+  0
+ ],
+ "engadget.com": [
+  1,
+  0
+ ],
+ "reuters.com": [
+  2,
+  2
+ ],
+ "ungeneva.org": [
+  1,
+  0
+ ],
+ "hallattorneys.com": [
+  1,
+  1
+ ],
+ "parlament.gv.at": [
+  5,
+  4
+ ],
+ "epicenter.works": [
+  2,
+  0
+ ],
+ "oe1.orf.at": [
+  1,
+  0
+ ],
+ "derstandard.at": [
+  1,
+  0
+ ],
+ "govinfo.gov": [
+  1,
+  1
+ ],
+ "kb.wisc.edu": [
+  1,
+  0
+ ],
+ "entrepriseromande.ch": [
+  1,
+  0
+ ],
+ "thenextweb.com": [
+  2,
+  0
+ ],
+ "opensecurity.es": [
+  1,
+  0
+ ],
+ "krone.at": [
+  1,
+  0
+ ],
+ "ris.bka.gv.at": [
+  1,
+  0
+ ],
+ "europapress.es": [
+  1,
+  0
+ ],
+ "biometricupdate.com": [
+  1,
+  0
+ ],
+ "it.vcustatus.com": [
+  1,
+  0
+ ],
+ "cms.gov": [
+  1,
+  1
+ ],
+ "bacs.admin.ch": [
+  1,
+  0
+ ],
+ "srf.ch": [
+  1,
+  0
+ ],
+ "medicaleconomics.com": [
+  1,
+  0
+ ],
+ "rsi.ch": [
+  1,
+  0
+ ],
+ "euronews.com": [
+  1,
+  0
+ ],
+ "bbc.com": [
+  1,
+  0
+ ],
+ "bloomberg.com": [
+  2,
+  2
+ ],
+ "theguardian.com": [
+  1,
+  0
+ ],
+ "livemint.com": [
+  1,
+  0
+ ],
+ "securityweek.com": [
+  1,
+  0
+ ],
+ "aroundprague.cz": [
+  3,
+  3
+ ],
+ "pib.gov.in": [
+  1,
+  0
+ ],
+ "finance.biggo.com": [
+  2,
+  0
+ ],
+ "techtimes.com": [
+  1,
+  0
+ ],
+ "chosun.com": [
+  2,
+  2
+ ],
+ "yahoo.com": [
+  2,
+  0
+ ],
+ "aidrivenattacks.com": [
+  1,
+  0
+ ],
+ "aol.ca": [
+  1,
+  0
+ ],
+ "odt.co.nz": [
+  1,
+  0
+ ],
+ "periskopi.com": [
+  1,
+  0
+ ],
+ "deccanchronicle.com": [
+  1,
+  0
+ ],
+ "ctpublic.org": [
+  1,
+  0
+ ],
+ "casrai.org": [
+  2,
+  0
+ ],
+ "english.mathrubhumi.com": [
+  1,
+  0
+ ],
+ "timeextension.com": [
+  1,
+  0
+ ],
+ "rediff.com": [
+  3,
+  0
+ ],
+ "news9live.com": [
+  1,
+  0
+ ],
+ "haaretz.com": [
+  1,
+  0
+ ],
+ "globalnews.ca": [
+  1,
+  0
+ ],
+ "karlobag.eu": [
+  1,
+  0
+ ],
+ "techtimes.co.uk": [
+  3,
+  0
+ ],
+ "thehrdirector.com": [
+  1,
+  0
+ ],
+ "technology.org": [
+  1,
+  1
+ ],
+ "newsbreak.com": [
+  1,
+  0
+ ],
+ "instagram.com": [
+  2,
+  2
+ ],
+ "facebook.com": [
+  2,
+  2
+ ],
+ "imdb.com": [
+  1,
+  1
+ ],
+ "hoodline.com": [
+  1,
+  0
+ ],
+ "globes.co.il": [
+  1,
+  0
+ ],
+ "roma.repubblica.it": [
+  1,
+  0
+ ],
+ "en.defence-ua.com": [
+  3,
+  0
+ ],
+ "techbullion.com": [
+  1,
+  0
+ ],
+ "zamin.uz": [
+  1,
+  0
+ ],
+ "trtworld.com": [
+  1,
+  0
+ ],
+ "gamingbible.com": [
+  1,
+  0
+ ],
+ "the420.in": [
+  1,
+  0
+ ],
+ "earth.com": [
+  1,
+  0
+ ],
+ "hindustantimes.com": [
+  1,
+  0
+ ],
+ "nairobileo.co.ke": [
+  1,
+  0
+ ],
+ "t.co": [
+  1,
+  1
+ ],
+ "threads.com": [
+  1,
+  1
+ ],
+ "santanvalley.com": [
+  1,
+  1
+ ],
+ "digitalmusicnews.com": [
+  1,
+  1
+ ],
+ "etvbharat.com": [
+  1,
+  0
+ ],
+ "indiagazette.com": [
+  1,
+  0
+ ],
+ "businesstimes.com.sg": [
+  1,
+  0
+ ],
+ "escudodigital.com": [
+  1,
+  0
+ ],
+ "israeldefense.co.il": [
+  1,
+  0
+ ],
+ "pymnts.com": [
+  1,
+  0
+ ],
+ "siasat.com": [
+  1,
+  0
+ ],
+ "en.tempo.co": [
+  1,
+  1
+ ],
+ "fashiontimes.co.uk": [
+  1,
+  0
+ ],
+ "legal.economictimes.indiatimes.com": [
+  1,
+  0
+ ],
+ "thedefiant.io": [
+  1,
+  1
+ ],
+ "tribuneindia.com": [
+  1,
+  0
+ ],
+ "business-standard.com": [
+  1,
+  0
+ ],
+ "securityaffairs.com": [
+  1,
+  0
+ ],
+ "prpchannel.com": [
+  1,
+  1
+ ],
+ "sea.peoplemattersglobal.com": [
+  1,
+  0
+ ],
+ "asiaone.com": [
+  1,
+  0
+ ],
+ "kevinmd.com": [
+  1,
+  0
+ ],
+ "remio.ai": [
+  1,
+  0
+ ],
+ "newindianexpress.com": [
+  1,
+  0
+ ],
+ "economictimes.com": [
+  1,
+  0
+ ],
+ "cdapress.com": [
+  1,
+  0
+ ],
+ "thefinancialexpress.com.bd": [
+  1,
+  0
+ ],
+ "newsbytesapp.com": [
+  1,
+  1
+ ],
+ "xenospectrum.com": [
+  1,
+  0
+ ],
+ "cybersecuritynews.com": [
+  1,
+  1
+ ],
+ "wien.orf.at": [
+  1,
+  0
+ ],
+ "nomios.co.uk": [
+  1,
+  0
+ ],
+ "cyberscoop.com": [
+  1,
+  0
+ ],
+ "colesgroup.com.au": [
+  1,
+  1
+ ],
+ "obsidiansecurity.com": [
+  1,
+  0
+ ],
+ "wbrc.com": [
+  1,
+  0
+ ],
+ "ia.acs.org.au": [
+  1,
+  0
+ ],
+ "status.ivanticloud.com": [
+  1,
+  0
+ ],
+ "microsoft.com": [
+  2,
+  0
+ ],
+ "websitedc.s3.amazonaws.com": [
+  1,
+  1
+ ],
+ "stockwirex.com": [
+  1,
+  0
+ ],
+ "iberley.es": [
+  2,
+  1
+ ],
+ "fox35orlando.com": [
+  1,
+  0
+ ],
+ "orlandoshine.com": [
+  1,
+  0
+ ],
+ "all-about-security.de": [
+  1,
+  0
+ ],
+ "wftv.com": [
+  2,
+  0
+ ],
+ "efe.com": [
+  1,
+  0
+ ],
+ "mynews13.com": [
+  1,
+  0
+ ],
+ "expel.com": [
+  1,
+  0
+ ],
+ "orlandohealth.com": [
+  1,
+  1
+ ],
+ "drinkstrade.com.au": [
+  1,
+  1
+ ],
+ "oecd.ai": [
+  1,
+  0
+ ],
+ "thehackernews.com": [
+  1,
+  0
+ ],
+ "emergent.sh": [
+  1,
+  0
+ ]
+}
