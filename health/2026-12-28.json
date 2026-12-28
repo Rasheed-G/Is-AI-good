@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-28",
+ "rows": {
+  "Stories": 302,
+  "Sources": 111,
+  "Runs": 40,
+  "Gate keywords": 62
+ },
+ "rows_total": 515,
+ "row_cap": 1000,
+ "live_stories": 194,
+ "newest_story": "2026-12-27",
+ "newest_age_days": 1,
+ "links_checked": 30,
+ "links_broken": [],
+ "blocked_outlets": {
+  "parlament.gv.at": [
+   5,
+   4
+  ],
+  "aroundprague.cz": [
+   3,
+   3
+  ],
+  "instagram.com": [
+   4,
+   4
+  ],
+  "newsbytesapp.com": [
+   3,
+   3
+  ]
+ },
+ "warnings": [
+  "4 outlet(s) blocked our reader on most pages this week: parlament.gv.at (4 of 5), instagram.com (4 of 4), aroundprague.cz (3 of 3), newsbytesapp.com (3 of 3)"
+ ]
+}
