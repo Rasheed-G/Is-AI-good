@@ -39,10 +39,13 @@
    "bleepingcomputer.com",
    "buttondown.com",
    "fox35orlando.com",
+   "healthcarefinancenews.com",
+   "healthcareitnews.com",
    "migovi.com",
    "mynews13.com",
    "orcarouter.ai",
    "orlandohealth.com",
+   "orlandosentinel.com",
    "orlandoshine.com",
    "thenextweb.com",
    "wbrc.com",
@@ -314,6 +317,7 @@
    "meteoraweb.com",
    "mlq.ai",
    "neowin.net",
+   "scworld.com",
    "securityweek.com",
    "techradar.com",
    "thehackernews.com",
@@ -423,6 +427,7 @@
    "exam-results.in",
    "goachronicle.com",
    "ibgnews.com",
+   "indiaeducationdiary.in",
    "indiantelevision.com",
    "orissadiary.com",
    "pib.gov.in",
@@ -482,8 +487,11 @@
    "news.az",
    "news.vocofm.com",
    "news24.com",
+   "newscord.org",
+   "palsawa.com",
    "profit.pakistantoday.com.pk",
    "reuters.com",
+   "sana.sy",
    "siliconangle.com",
    "techedt.com",
    "vietnam.vn"
@@ -1005,7 +1013,7 @@
    "created": "2026-12-29",
    "over_18": false,
    "feed_image": "",
-   "copy_fail": "AI left it blank: The article states that the method used in the Maybank attack has yet to be publicly established. AI is mentioned only as a general trend making attacks faster and harder to detect, not as a confirmed",
+   "copy_fail": "",
    "copy_wait": false
   },
   "t": {
@@ -1038,7 +1046,13 @@
   "twin_of": "",
   "card_tries": 1,
   "card_tried": "2026-12-29",
-  "card_fail": "AI left it blank: The article states that the method used in the Maybank attack has yet to be publicly established. AI is mentioned only as a general trend making attacks faster and harder to detect, not as a confirmed"
+  "card_fail": "AI left it blank: The article states that the method used in the Maybank attack has yet to be publicly established. AI is mentioned only as a general trend making attacks faster and harder to detect, not as a confirmed",
+  "card": {
+   "title": "Maybank cyberattack affects customers as AI makes attacks harder to detect",
+   "summary": "A cyberattack on Maybank Singapore resulted in unauthorised fund transfers for 138 customers, totalling $227,000. The incident affected about 1,160 customers in total. Experts say AI is making such attacks faster and harder to detect.",
+   "same_event": true,
+   "hold": ""
+  }
  },
  {
   "p": {
@@ -1200,7 +1214,8 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.biometricupdate.com/202612/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-violations"
   },
   "t": {
    "i": 2,
@@ -1241,8 +1256,8 @@
   "p": {
    "title": "Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find",
    "selftext": "Anthropic removed a hidden Claude Desktop scanner that collected 136 device data fields after researchers exposed the undisclosed feature. Anthropic included a hidden scanner in Claude Desktop, and outside researchers had to examine the app’s code to discover how much information it collected. The company has now removed the feature from its latest releases, but only after researchers exposed it. The component, called Umber Finch, was hidden inside an encrypted file bundled with the app. A Chinese developer known as Wild Variable examined version 20.3155.1 and found that the scanner ran 153 system checks, collecting information across 136 data fields. “The new native addon was successfully loaded into the offline harness and ran successfully: the inner layer actually executed 153 native queries , ultimately generating a JSON report with 136 fields.” reads the report published by the researcher. “This report describes the offline testing process ( node.exesome inputs are placeholders) and is not equivalent to the actual content reported by Claude at the time.” This included device identifiers, security chip keys, antivirus status, IP addresses, open network ports, changes to the hosts file, usernames, group memberships, disk encryption and Secure Boot status, and signs that the device was running inside a virtual machine. It also collected counts of keyboard and mouse activity, although researchers found no evidence that it recorded actual keystrokes. The LiteLoaderCC project, which builds an unofficial plugin tool for Claude Desktop, published the technical report that got this noticed in the first place. Anthropic’s server would send a key that unlocked the bundled program and a list of what to check, and the client then sent collected data back as an encrypted payload. In one captured exchange on December 25, the server asked for just 26 of the possible fields, not the full 136. Addy Osmani, who works on Claude Code at Anthropic, confirmed what was happening once outside developers had already published their findings. “This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy.” said Osmani. This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn’t read your chats and we’ve turned off the test. We’ll share more about how it works if we decide to make this part of our… He added that the test didn’t read chats, and that Anthropic would share more if it decided to fold the check into its permanent abuse defenses. That didn’t land well. Osmani followed up with a second post putting some distance between himself and the decision. “I was not involved in the set of changes here being made, but did push for them to be turned off as soon as I learned about them today. I’ve asked that we hold a higher bar in the future.” he added. I was not involved in the set of chang",
-   "permalink": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html",
-   "external_url": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html",
+   "permalink": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+   "external_url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
    "provenance": "Google Alert",
    "source_label": "[Breaches] chatbot conversation leaks",
    "subreddit": "",
@@ -1250,14 +1265,15 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html"
   },
   "t": {
    "i": 2,
    "reject": null,
    "theme": "Surveillance & privacy",
    "scores": {
-    "credibility": 70,
+    "credibility": 90,
     "consequence": 75,
     "significance": 80,
     "audience": 85,
@@ -1273,11 +1289,14 @@
   "theme": "Surveillance & privacy",
   "judged": "2026-12-29",
   "outlets": [
-   "securityaffairs.com"
+   "cnbc.com",
+   "indianexpress.com",
+   "securityaffairs.com",
+   "theguardian.com"
   ],
-  "approved": false,
-  "swapped_from": "",
-  "event": "",
+  "approved": true,
+  "swapped_from": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html",
+  "event": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html",
   "twin_of": "",
   "card": {
    "title": "Anthropic removes hidden scanner that collected 136 device data fields",
@@ -1397,7 +1416,9 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+   "twin_of": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users"
   },
   "t": {
    "i": 0,
@@ -1424,8 +1445,8 @@
   ],
   "approved": false,
   "swapped_from": "",
-  "event": "",
-  "twin_of": "",
+  "event": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+  "twin_of": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users",
   "card": {
    "title": "Mistral AI breach may have exposed customer source code and session histories",
    "summary": "Mistral AI of France notified customers that a security breach may have exposed source code, files, and AI session histories. The incident affected cloud-based sandboxes used for the company's vibe coding and productivity tools. Security experts warned the exposure could reveal intellectual property and development credentials.",
@@ -1445,7 +1466,7 @@
    "created": "2026-12-28",
    "over_18": false,
    "feed_image": "",
-   "copy_fail": "AI left it blank: The article describes a human-operated romance and investment scam. It does not state that AI created the profile, generated the messages, or played any part in the fraud.",
+   "copy_fail": "AI left it blank: The article describes a human-operated romance and investment scam. It mentions that syndicates use technical specialists to build fake apps, but it does not state that AI generated the messages, imag",
    "copy_wait": false
   },
   "t": {
@@ -1475,9 +1496,9 @@
   "swapped_from": "",
   "event": "",
   "twin_of": "",
-  "card_tries": 1,
-  "card_tried": "2026-12-29",
-  "card_fail": "AI left it blank: The article describes a human-operated romance and investment scam. It does not state that AI created the profile, generated the messages, or played any part in the fraud."
+  "card_tries": 2,
+  "card_tried": "2026-12-30",
+  "card_fail": "AI left it blank: The article describes a human-operated romance and investment scam. It mentions that syndicates use technical specialists to build fake apps, but it does not state that AI generated the messages, imag"
  },
  {
   "p": {
@@ -1570,8 +1591,8 @@
   "swapped_from": "",
   "event": "",
   "twin_of": "",
-  "card_tries": 1,
-  "card_tried": "2026-12-29",
+  "card_tries": 2,
+  "card_tried": "2026-12-30",
   "card_fail": "AI left it blank: The article describes a traditional online romance scam involving human deception and financial fraud. It contains no mention of artificial intelligence, generative AI, or AI tools being used to creat"
  },
  {
@@ -1684,7 +1705,7 @@
    "created": "2026-12-28",
    "over_18": false,
    "feed_image": "",
-   "copy_fail": "AI left it blank: The article describes a legal dispute over the administrative procedures for renewing electronic tickets in Lutsk. It does not mention any AI, algorithm, or automated decision-making system causing ha",
+   "copy_fail": "AI left it blank: The article describes a legal dispute over administrative procedures for electronic tickets and does not state that an AI system made the decision to cut benefits or caused harm.",
    "copy_wait": false
   },
   "t": {
@@ -1714,9 +1735,9 @@
   "swapped_from": "",
   "event": "",
   "twin_of": "",
-  "card_tries": 1,
-  "card_tried": "2026-12-29",
-  "card_fail": "AI left it blank: The article describes a legal dispute over the administrative procedures for renewing electronic tickets in Lutsk. It does not mention any AI, algorithm, or automated decision-making system causing ha"
+  "card_tries": 2,
+  "card_tried": "2026-12-30",
+  "card_fail": "AI left it blank: The article describes a legal dispute over administrative procedures for electronic tickets and does not state that an AI system made the decision to cut benefits or caused harm."
  },
  {
   "p": {
@@ -1730,7 +1751,7 @@
    "created": "2026-12-28",
    "over_18": false,
    "feed_image": "",
-   "copy_fail": "AI left it blank: The article discusses a 2026 report on the scale of online child sexual exploitation and abuse. It does not mention AI-generated content or AI systems playing a role in the harm described. The focus i",
+   "copy_fail": "AI left it blank: The article discusses a 2026 report on the scale of online child sexual exploitation and abuse. It does not mention AI, AI-generated content, or any specific event where AI played a role in the harm d",
    "copy_wait": false
   },
   "t": {
@@ -1760,9 +1781,9 @@
   "swapped_from": "",
   "event": "",
   "twin_of": "",
-  "card_tries": 1,
-  "card_tried": "2026-12-29",
-  "card_fail": "AI left it blank: The article discusses a 2026 report on the scale of online child sexual exploitation and abuse. It does not mention AI-generated content or AI systems playing a role in the harm described. The focus i"
+  "card_tries": 2,
+  "card_tried": "2026-12-30",
+  "card_fail": "AI left it blank: The article discusses a 2026 report on the scale of online child sexual exploitation and abuse. It does not mention AI, AI-generated content, or any specific event where AI played a role in the harm d"
  },
  {
   "p": {
@@ -1777,7 +1798,8 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://ca.style.yahoo.com/exclusive-fake-celebrity-investment-ads-210000256.html"
   },
   "t": {
    "i": 1,
@@ -1800,15 +1822,1059 @@
   "theme": "Scams & fraud",
   "judged": "2026-12-29",
   "outlets": [
+   "aol.co.uk",
    "ca.style.yahoo.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "https://ca.style.yahoo.com/exclusive-fake-celebrity-investment-ads-210000256.html",
+  "twin_of": "",
+  "card": {
+   "title": "Deepfake celebrity ads fuelled a surge in AI investment scams",
+   "summary": "Fraudsters used AI to create deepfake videos of celebrities endorsing investments. Reports of AI fraud rose by 87 percent between April and December last year. Losses approached seven million dollars, with Martin Lewis the most impersonated figure.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+   "selftext": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack. The tech company said on Tuesday that a hacker broke into ⁠a testing environment hosting its Gemini models on Christmas Eve and Christmas Day. The hacker ⁠stole copies of code from two of its latest AI ⁠models, Gemini 4 Hydrogen and Gemini 4 ​Carbon. In a ‌ blogpost , ‌the company said the rogue actor ‌exploited a vulnerability “involving an employee credential” – such as a username or password – to obtain the code. The company did not detail the scope of the theft. The breach is the latest in a series of cyber-attacks on companies around the world which have been attributed to the emergence of powerful new AI systems that can pepper an unprecedented number of targets with hacking attempts. Google, which is owned by Alphabet , did not confirm whether the hack was AI-enabled. In a reply to the Guardian, Google said it could not comment beyond its statement due to law enforcement involvement in investigating the incident. In its post, Google ​said the breach came amid “a number of attempts” to access or exfiltrate the code used by ⁠AI models belonging to Google “as well ​as ​other AI companies”. It also referred to attempts to “distill” its models. This is a technique whereby models are copied – a tactic which has also been flagged by the White House, which has accused “foreign entities, principally based in China” of trying to steal AI secrets . The attack on the Gemini models was carried out by accessing “standalone cloud testing environment”, meaning the hackers got into remote servers used to test AI models – the technology that underpins tools such as chatbots and image generators. Google said there was no sign of insider involvement, model tampering or unauthorised access to customer, user or training data. No other Google models were accessed, the company said, including unreleased next-generation models. Other recent hacking victims include the UK’s Department for Work and Pensions, state unemployment insurance systems in the US and the retailer Woolworths in Australia. Last month, the FBI warned that an AI system called Artex was being used by hackers “with minimal technical expertise” to launch attacks against numerous targets at once. One cybersecurity expert recently told the Guardian that Artex was akin to a “mech suit” that could allow aspiring basketball players to “jump, dunk, run and throw a ball with perfect accuracy”. Heidy Khlaaf, chief scientist at the AI Now Institute research body, said it was “difficult” to gauge the level of risk created by the attack because Google had not confirmed the exact details of what was taken. “Copies of code could mean weights, which are the numerical parameters that underpi",
+   "permalink": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "external_url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "provenance": "News/RSS",
+   "source_label": "Guardian — AI",
+   "subreddit": "",
+   "created": "2026-12-29",
+   "over_18": false,
+   "feed_image": "https://i.guim.co.uk/img/media/82c6f54c2122e4ef8aa03af395d78ddc07bbd4dc/180_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=012de430d1c548f5dff90b3e565348e7",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 90,
+    "consequence": 60,
+    "significance": 80,
+    "audience": 85,
+    "theme_fit": 70
+   },
+   "overall": 71,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: real hack stealing Google Gemini model code, fits Hacking & AI acting autonomously"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-30",
+  "outlets": [
+   "appleinsider.com",
+   "astig.ph",
+   "chosun.com",
+   "instagram.com",
+   "jpost.com",
+   "marca.com",
+   "nacionale.com",
+   "news.sky.com",
+   "newsbreak.com",
+   "securityaffairs.com",
+   "securityweek.com",
+   "somoynews.com.bd",
+   "techgig.com",
+   "theguardian.com",
+   "theweek.in",
+   "wsj.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+  "twin_of": "",
+  "card": {
+   "title": "Hackers stole code from two Google Gemini AI models",
+   "summary": "Google said hackers stole code from its Gemini 4 Hydrogen and 4 Carbon models. The breach involved an employee credential in a testing environment. The company did not confirm whether the hack was AI-enabled.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Google says cutting-edge AI code stolen in Christmas hack - BBC",
+   "selftext": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems. Google said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas. The tech giant says a hacker broke into a testing platform to obtain the codes of one of its latest AI systems called Gemini 4 Hydrogen and its most advanced model Gemini 4 Carbon. Google says it is working with the Federal Bureau of Investigation (FBI) to \"investigate the incident and identify the attacker\". The FBI declined to comment. The latest breach adds to a recent wave of cyber-attacks around the world that have been linked to the rise of sophisticated new AI systems that can carry out huge hacking campaigns. The firm experienced a \"cyber intrusion\" on 24 and 25 December into a digital testing environment hosting its Gemini models, Google's Vice President of Security Engineering Heather Adkins and Google Cloud's information security chief Chris Betz said in a blog post. The attacker exploited a vulnerability involving an employee's credential - such as a password - to obtain copies of Gemini 4 Hydrogen and Carbon code, according to the post. The two models were released in November, though the codes were kept secret by Google, which is part of technology group Alphabet. They specialise in carrying out autonomous tasks on behalf of users, with Carbon the more advanced of the two. The incident is believed to be the first publicly disclosed attack where code has been stolen from a major AI company, Paul Spain, chief executive of Gorilla Cyber Security, told the BBC. Spain added that tech companies are frequently targeted by attackers that aim to steal their code and other intellectual property that can potentially boost the performance of competing AI models. Google's security teams managed to block the attacker's access to the testing environment and there are no signs of tampering with any model or unauthorised access to customer data, Adkins and Betz said. It was part of a \"number of attempts\" to access and steal code of AI models from Google and other AI firms, they added. \"Our products and operations continue to operate normally. We are working with law enforcement to investigate the incident and identify the attacker,\" they added. The Google executives also said there had been a number of attempts to \"distill\" its AI models, referring to the process of extracting data from a more advanced AI model to train a less sophisticated one. US tech companies and authorities have repeatedly accused Chinese AI companies like DeepSeek and MoonShot of distilling American models to improve their own. The Chinese government has denied those claims, saying the progress of the country's companies was \"the result of its own dedication and effort as well as international cooperation\". The latest incident is likely to raise concerns that even one of the world's largest techno",
+   "permalink": "https://www.bbc.com/news/articles/cw3dd82971jgo",
+   "external_url": "https://www.bbc.com/news/articles/cw3dd82971jgo",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] AI platform hacks / breaches",
+   "subreddit": "",
+   "created": "2026-12-30",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 90,
+    "consequence": 60,
+    "significance": 80,
+    "audience": 85,
+    "theme_fit": 70
+   },
+   "overall": 71,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: BBC report of code theft, same theme as item 0"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-30",
+  "outlets": [
+   "bbc.com",
+   "clubofmozambique.com",
+   "cyprus-mail.com",
+   "daily-sun.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "https://www.bbc.com/news/articles/cw3dd82971jgo",
+  "twin_of": "",
+  "card": {
+   "title": "Hackers stole code for two advanced Google AI models during Christmas",
+   "summary": "Google says a hacker stole code for its Gemini 4 Hydrogen and Carbon models after breaching a testing platform over Christmas. The attacker used an employee credential to access the systems. Google is working with the FBI to identify the attacker.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Misinformation quickly circulates online in hours after US attack on Cuba - The Guardian",
+   "selftext": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social media users shared AI-generated videos and misattributed footage that included fake fiery explosions of the attack and of Cubans celebrating in Havana waving flags and wearing identical white T-shirts that said “Libertad”. “Thank you [Donald Trump] and [Marco Rubio] for doing what many before you talked about but never had the courage to do,” one user named Hank posted on X with an AI video of purported celebrations in Cuba. “The only ones not happy are Communist Democrats in Washington, DC!” The post had nearly 5,000 views and was reshared 50 times. Some commenters noted the video was misleading and asked the platform’s AI chatbot, Grok, if the post was real. Grok stated it was “not authentic footage from Havana” and was likely AI-generated. The chatbot also said there haven’t been reports of mass celebrations inside Cuba and that the crowds are in Miami’s Little Havana. Trump announced the airstrike on the island nation in the early hours of Monday morning. He said the goal was to eliminate what he claimed to be Cuba’s “significant” offensive drone and missile program. The president later warned that the US “may go all the way” in a push to topple the country’s communist government. Global leaders and bipartisan lawmakers across the US have decried the attack. Miguel Díaz-Canel, Cuba’s president, called the strikes “entirely unjustified” and said “the pretext used by the US government is completely slanderous and false”. He also sought to defuse tensions, saying Cuba would “do everything in its power to prevent a military escalation”. One of the false videos being shared online shows a night-time strike on a facility that explodes into a large ball of fire and smoke, claiming it was the airstrike on Cuba. According to the AFP , the footage is actually from a 12 December blast at an explosives factory in Serbia. “Partisan social media users shared many of these videos either to exaggerate the scale of US strikes, or to portray Cuban locals as welcoming the US military intervention,” said Ines Chomnalez, deputy news verification editor at NewsGuard, which studies online misinformation. She said she’s seen a “high volume” of misattributed footage and AI videos, including one that falsely shows a US ground invasion in Cuba and another that portrays the capture of Díaz-Canel in a scenario similar to how the US captured Nicolás Maduro, Venezuela’s then president. “The proliferation of this footage mirrors what NewsGuard tracked after the first wave of US strikes in Iran, and after the capture of Nicolás Maduro ,” Chomnalez said. “When a headline relates to a heavily restricted media environment like Cuba’",
+   "permalink": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+   "external_url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+   "provenance": "Google Alert",
+   "source_label": "[Misinfo] fabricated images of real events",
+   "subreddit": "",
+   "created": "2026-12-29",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "Misinformation",
+   "scores": {
+    "credibility": 90,
+    "consequence": 70,
+    "significance": 80,
+    "audience": 85,
+    "theme_fit": 90
+   },
+   "overall": 83,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: AI‑generated videos misled viewers after US strike, clear misinformation case"
+  },
+  "theme": "Misinformation",
+  "judged": "2026-12-30",
+  "outlets": [
+   "explainx.ai",
+   "periskopi.com",
+   "theguardian.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+  "twin_of": "",
+  "card": {
+   "title": "AI videos falsely show Cubans celebrating US military strike",
+   "summary": "Social media users shared AI generated videos claiming Cubans celebrated a US military strike on the island. The footage showed people in Havana waving flags and wearing identical shirts. Experts said the videos were fake and exaggerated the scale of the attack.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "UK jobs being 'devoured' by AI , says boss of recruitment firm Reed - The Guardian",
+   "selftext": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said. James Reed , the chief executive and chair of Reed, said there would be a “massive adjustment” as the London-based company reported a near 80% drop in the number of graduate jobs advertised on its website over the past four years, from 180,000 to 40,000. “There are significant swathes of the labour market where jobs are just being devoured, literally by artificial intelligence,” Reed told the BBC’s Today programme. Areas such as computer programming and data entry are particularly affected, but the impact is more wide-ranging than previously thought, he added. He said the jobs market in 2026 had been defined by two powerful forces that would continue to shape the market in the new year: the rapid advance of AI, which is leading to the loss of jobs “across a much wider range of occupations than anticipated”, and the impact of higher taxes. Vacancies have been declining throughout 2026, and employers are evaluating how many people they need to provide a process or service, he said. “This is a point of some danger because if employers make the decision that they just want to cut costs and focus entirely on efficiency, it could mean more people losing their jobs,” Reed said. “This is a massive adjustment that we’re about to experience. I think it’s more likely than not to accelerate.” Official figures show wage growth after inflation has ground to a halt and unemployment has risen over the past year. Economists have said that AI could displace tens of millions of jobs globally, but also say rapid advances in technology could help create jobs and power growth in living standards. The accountancy firm PwC said computer programming could drive almost a fifth of UK economic growth in 2027, likely because of increased demand for AI services. However, growth is increasingly concentrated in tech-intensive industries, with the 10 most AI-exposed sectors accounting for about half of the overall rise in GDP next year, compared with 15% in 2022. Reed said that fewer people were looking to change jobs and young people were hardest hit, but that employers were still hiring in some areas. “It’s entry-level jobs in the first instance that have been affected,” he added.",
+   "permalink": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+   "external_url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+   "provenance": "Google Alert",
+   "source_label": "[Jobs] entry-level job collapse",
+   "subreddit": "",
+   "created": "2026-12-29",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Jobs & livelihoods",
+   "scores": {
+    "credibility": 90,
+    "consequence": 85,
+    "significance": 80,
+    "audience": 85,
+    "theme_fit": 90
+   },
+   "overall": 86,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "kept as clear Jobs & livelihoods example of AI-driven job loss"
+  },
+  "theme": "Jobs & livelihoods",
+  "judged": "2026-12-30",
+  "outlets": [
+   "finance.yahoo.com",
+   "shattered.io",
+   "theguardian.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+  "twin_of": "",
+  "card": {
+   "title": "Reed reports near 80% drop in UK graduate job adverts",
+   "summary": "James Reed, chief executive of recruitment firm Reed, said UK jobs are being devoured by artificial intelligence. The company reported a near 80% drop in graduate jobs advertised on its website over the past four years, from 180,000 to 40,000. He claimed entry-level roles in areas like computer programming are particularly affected.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Pendik principal İsmail Bayram's suicide: Suspects Belinay Bozkurt, 17, and Fatih Tileyi's ...",
+   "selftext": "Pendik Anatolian High School principal İsmail Bayram died after reportedly receiving threats and AI-generated images via a foreign WhatsApp number. Three suspects, including a 17-year-old student and a school staff member, were detained; two were arrested. Officials continue a multi-faceted investigation into the alleged blackmail as social media posts linked to the suspects circulate widely. The death of 64-year-old İsmail Bayram, principal of Pendik Anatolian High School in Istanbul, has drawn intense attention across Turkey after he reportedly told his wife he had been threatened with AI-generated images. On 24 December 2026 he left home for work, boarded a ferry, and his body was later recovered from the sea in Yalova.The case quickly moved from a missing-person report to a formal blackmail investigation, with two suspects arrested and one placed under house arrest. Social media has since filled with named individuals, older posts, and claims about relationships at the school, while the prosecutor’s office has limited its public statements to confirmed timeline details and court decisions. Here's everything know so far.According to the Istanbul Anadolu Chief Public Prosecutor’s Office, Bayram informed his wife that he had received threatening messages and AI-generated images from a WhatsApp line with a +44 country code. He then left home to go to work.Camera records show he boarded a ferry from the Topçular-Eskihisar IDO pier around 07:20. His phone was later turned off and he did not arrive at the school. A missing-person report was filed the same day. Around 15:30 his body was found in the sea in the Yalova shipyard area and identified as his.Reports from multiple Turkish outlets state that the alleged blackmail involved AI-generated images, personal data, and footage linked to his office.The amount demanded has been reported as 10 to 15 million Turkish lira. Bayram’s wife has been quoted saying the pressure had continued for several days and that she had urged him to go to the police; he reportedly told her he would handle the situation himself. Shortly before leaving, he posted on social media the phrases “Honor comes before life” and a short note thanking people for a beautiful life.The prosecutor’s office statement, widely quoted in Turkish media, confirms the ferry boarding time, the recovery of the body in Yalova, the missing-person report, and the subsequent detention of three people in connection with the blackmail offence. It describes the investigation as continuing in a multi-faceted and meticulous manner. An administrative review by the Ministry of National Education has also been reported.İsmail Bayram was 64 years old and had worked as an educator for approximately 40 years. He served as principal of Pendik Anatolian High School. Colleagues and students described him as approachable and careful in his professional conduct.His brother, Vahdettin Bayram, spoke at the graveside after the burial in Lalaşan Cemetery in Mustafakemal",
+   "permalink": "https://www.indiatimes.com/trending/pendik-principal-ismail-bayrams-suicide-suspects-belinay-bozkurt-17-and-fatih-tileyis-cosy-posts-resurface-amid-ai-generated-image-blackmail-allegations/articleshow/137139132.html",
+   "external_url": "https://www.indiatimes.com/trending/pendik-principal-ismail-bayrams-suicide-suspects-belinay-bozkurt-17-and-fatih-tileyis-cosy-posts-resurface-amid-ai-generated-image-blackmail-allegations/articleshow/137139132.html",
+   "provenance": "Google Alert",
+   "source_label": "[Deepfakes] sextortion & blackmail",
+   "subreddit": "",
+   "created": "2026-12-29",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "Image abuse",
+   "scores": {
+    "credibility": 85,
+    "consequence": 95,
+    "significance": 85,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 85,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": true,
+   "hold": "Risky picture or video",
+   "reason": "Kept – AI‑generated sextortion images led to suicide, clear Image abuse case."
+  },
+  "theme": "Image abuse",
+  "judged": "2026-12-30",
+  "outlets": [
+   "dailysabah.com",
+   "en.haberler.com",
+   "indiatimes.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "https://www.indiatimes.com/trending/pendik-principal-ismail-bayrams-suicide-suspects-belinay-bozkurt-17-and-fatih-tileyis-cosy-posts-resurface-amid-ai-generated-image-blackmail-allegations/articleshow/137139132.html",
+  "twin_of": "",
+  "card": {
+   "title": "School principal dies after receiving AI generated blackmail threats",
+   "summary": "İsmail Bayram, a school principal in Istanbul, died by suicide after reportedly receiving threats and AI generated images via WhatsApp. Three suspects were detained in connection with the alleged blackmail, which reportedly demanded ten to fifteen million Turkish lira. Officials continue a multi faceted investigation into the case.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Nearly half of workers have been forced to take on former colleagues' duties after AI-linked layoffs",
+   "selftext": "AI isn’t directly replacing laid-off workers A new JobAssist study of over 3,000 UK, US, Canadian and Australian employees has found two in five (41%) have permanently taken on responsibilities previously handled by redundant colleagues following AI-induced layoffs. A third (34%) say they inherited additional duties without actually getting a pay rise for them, while another one in three (33%) report heavier overall workloads even though AI was meant to save them time, likely tied to the extra workload negating time savings. But workers are worried that picking up that extra work could actually spell out even more layoffs. One in four (25%) fear that successfully managing that extra workload could encourage their employer to lay off even more workers, with a clear mismatch between management and workers. A fifth (21%) reported leadership crediting AI for strong team performance even though they worked overtime to pick up the slack. Workers are even starting to intentionally drag out tasks into the next working day just to highlight their capacity constraints to higher up, largely to protect their own jobs from future AI-induced layoffs. “For workers concerned about further layoffs, however, helping their department maintain its performance can carry a separate risk if management interprets that performance as evidence that the team could operate with even fewer people,” the report explained. Sign up to the TechRadar Pro newsletter to get all the top news, opinion, features and guidance your business needs to succeed! But while workers are looking to preserve their jobs, they’re also increasingly dissatisfied. A fifth (18%) now blame looking for another job on their additional responsibilities as a result of redundancies, with a quarter (23%) specifically looking in job ads for signs that multiple jobs have been consolidated into one. Follow TechRadar on Google News and add us as a preferred source to get our expert news, reviews, and opinion in your feeds. With several years’ experience freelancing in tech and automotive circles, Craig’s specific interests lie in technology that is designed to better our lives, including AI and ML, productivity aids, and smart fitness. He is also passionate about cars and the decarbonisation of personal transportation. As an avid bargain-hunter, you can be sure that any deal Craig finds is top value! Please follow our community guidelines . You must confirm your public display name before commenting Please logout and then login again, you will then be prompted to enter your display name.",
+   "permalink": "https://www.techradar.com/pro/nearly-half-of-workers-have-been-forced-to-take-on-former-colleagues-duties-after-ai-linked-layoffs",
+   "external_url": "https://www.techradar.com/pro/nearly-half-of-workers-have-been-forced-to-take-on-former-colleagues-duties-after-ai-linked-layoffs",
+   "provenance": "Google Alert",
+   "source_label": "[Jobs] layoffs attributed to AI",
+   "subreddit": "",
+   "created": "2026-12-29",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Jobs & livelihoods",
+   "scores": {
+    "credibility": 85,
+    "consequence": 70,
+    "significance": 90,
+    "audience": 90,
+    "theme_fit": 90
+   },
+   "overall": 85,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "kept; credible TechRadar report showing real AI‑linked layoffs and workload increases"
+  },
+  "theme": "Jobs & livelihoods",
+  "judged": "2026-12-30",
+  "outlets": [
+   "techradar.com"
   ],
   "approved": false,
   "swapped_from": "",
   "event": "",
   "twin_of": "",
   "card": {
-   "title": "Deepfake celebrity ads fuelled a surge in AI investment scams",
-   "summary": "Fraudsters used AI to create deepfake videos of celebrities endorsing investments. Reports of AI fraud rose by 87 percent between April and December last year. Losses approached seven million dollars, with Martin Lewis the most impersonated figure.",
+   "title": "Thousands of workers take on duties after AI linked layoffs",
+   "summary": "A JobAssist study of over 3,000 employees in the UK, US, Canada and Australia found that 41% have permanently taken on responsibilities from redundant colleagues. The study attributes these layoffs to AI. A further 34% inherited additional duties without a pay rise.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "AI-generated documents and videos used by criminal gangs for bank account money laundering",
+   "selftext": "The Department of Finance has published the 2025 Annual Report of the Anti-Money Laundering Steering Committee. Sign in. It’s quick, free and it’s up to you. An account is an optional way to support the work we do. Find out more. AI-GENERATED DOCUMENTS AND fake videos are being used by criminal gangs to open bank accounts to launder money and commit financial crime, a new report has found. The Department of Finance has published the 2025 Annual Report of the Anti-Money Laundering Steering Committee. The report details the scale of enforcement activity by a range of agencies, including An Garda Síochána, the Revenue Commissioners and the Central Bank of Ireland. It said that 951 people were charged with 1,800 counts of money laundering last year. Confiscation and forfeiture orders totalling more than €12 million were made by the courts through the exercise of the Director of Public Prosecutions (DPP)’s powers under the 1994 Criminal Justice Act. The scale of the problem is vast, with 58,309 suspicious transaction reports received by Ireland’s Financial Intelligence Unit, including reports relating to activity elsewhere in the EU and EEA. There were 19,234 suspicious transaction reports submitted by banks and 3,362 by credit unions. There were Eleven companies prosecuted for failing to comply with beneficial ownership registration requirements, with eight convictions secured. As many as 366 anti-money laundering audits were conducted by the Property Services Regulatory Authority, with areas of non-compliance identified in 29 businesses, all of which subsequently provided evidence of compliance. The report states that criminals are now using artificial intelligence more than ever as they commit financial crime. The gangs are using the AI-generated Know-Your-Customer forms to significantly target credit unions and then used to apply for loans which then went unpaid. The report also found that throughout last year, AI-generated videos were generated and used by criminals as an aid in many online cyber-enabled crimes. Another area of increased activity sees international crime groups using Chinese underground banking systems in money laundering operations. In previous years the hawala money transfer system in Africa has been used. This is an informal method of moving money among people without bank transfers. Hawala uses agents to honour the balance of deposits. The Chinese underground banking system is similar in its method – both are informal money transfer systems. Another issue identified by the report is the rise in Chinese Organised Crime Groups using shell companies to exploit “existing and legitimate business structures to buy, sell, and transfer property ownership as an emergent means of money laundering”. The shell companies and other legal structures are used to obscure the ownership and control of both illicit and legitimate funds by using nominee shareholders, intermediaries and opaque corporate structures to help avoid detection by tax au",
+   "permalink": "https://www.thejournal.ie/ai-used-for-money-laundering-7270935-Dec2026/",
+   "external_url": "https://www.thejournal.ie/ai-used-for-money-laundering-7270935-Dec2026/",
+   "provenance": "Google Alert",
+   "source_label": "[Hacking] AI-powered cyberattacks",
+   "subreddit": "",
+   "created": "2026-12-29",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Scams & fraud",
+   "scores": {
+    "credibility": 70,
+    "consequence": 80,
+    "significance": 70,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 74,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Credible report of AI‑generated docs used in real money‑laundering schemes"
+  },
+  "theme": "Scams & fraud",
+  "judged": "2026-12-30",
+  "outlets": [
+   "thejournal.ie"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Criminal gangs use AI generated documents and videos to launder money",
+   "summary": "A report by the Anti-Money Laundering Steering Committee found that criminal gangs used AI generated documents and fake videos to open bank accounts. The gangs targeted credit unions with AI generated Know Your Customer forms to apply for unpaid loans. The report also noted that AI generated videos aided online cyber enabled crimes.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Niko Montero Charged by Miami Police Over Alleged $300K Suspected AI Porn Extortion ...",
+   "selftext": "Police say a Miami attorney faced a US$300,000 demand over suspected AI-made images. How federal and Florida deepfake law applies at each stage, and what the one reported count covers. On 16 October, a Miami attorney began receiving text messages that demanded money and carried threats. As the exchange went on, the demand climbed to US$300,000 (about £234,800), backed by a threat to release sexually explicit images that investigators believe were made with artificial intelligence.Police say the sender was Niko Montero, 52, a former client of the attorney, who was arrested on 22 December on a charge of threats or extortion, a second-degree felony. Federal and Florida law reach most stages of a threat like this, yet the arrest reports name only the extortion count.Phone Records and a Cloud Warrant Tied the Messages to HerPolice say Montero first asked for $3,000 (£2,350) through PayPal, then told him to withdraw $150,000 (£117,400) in cash and leave it in a locked book bag. She then set the total at twice that figure, the balance payable in gold or by wire.The texts accused him of insurance fraud and settling a legal claim without authorisation. Montero also said she had hired a professional hacker to fabricate the explicit material.She claimed an automated system would release the material if she missed an hourly check-in. 'This is not a game', she wrote, according to the arrest report, and she named his wife and children.Investigators traced the messages' phone number and email address to Montero. Subscriber records and an iCloud search warrant linked her to them. The Miami Herald, citing the arrest affidavit, reports fake photographs and videos of him on an iCloud account belonging to her.Federal and Florida Law Now Reach Threats, Possession and PostingThe first stage is the threat itself. The TAKE IT DOWN Act, law since 19 May 2025, criminalises intentionally threatening to publish an intimate digital forgery of an adult where the threatened publication would violate the Act and the threat is made to intimidate, coerce, extort or cause mental distress. The offence carries up to 18 months in prison.The second is the material itself. Florida's section 836.13 covers altered sexual depictions: realistic images that show another person's or computer-generated nude body parts as an identifiable person's own, or show them in sexual conduct they did not engage in.Wilfully and maliciously promoting one, or possessing one with intent to maliciously promote it, without the person's consent is a third-degree felony where the accused knew or should have known it was altered, and 'promote' includes offering to share.The third is posting. Under Brooke's Law, signed on 10 June 2025, covered platforms must remove an altered sexual depiction published without consent within 48 hours of a valid request.The last is the aftermath. The DEFIANCE Act, if enacted, would let victims claim $150,000 (£117,400) in statutory damages, rising to $250,000 (£195,700) where the ",
+   "permalink": "https://www.techtimes.co.uk/miami-attorney-ai-images-extortion-case-1811528",
+   "external_url": "https://www.techtimes.co.uk/miami-attorney-ai-images-extortion-case-1811528",
+   "provenance": "Google Alert",
+   "source_label": "[Deepfakes] non-consensual nudes (adults)",
+   "subreddit": "",
+   "created": "2026-12-29",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Scams & fraud",
+   "scores": {
+    "credibility": 65,
+    "consequence": 80,
+    "significance": 85,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 78,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": true,
+   "hold": null,
+   "reason": "Kept: AI deepfake used for extortion, fits Scams & fraud"
+  },
+  "theme": "Scams & fraud",
+  "judged": "2026-12-30",
+  "outlets": [
+   "techtimes.co.uk"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Miami attorney charged over suspected AI image extortion demand",
+   "summary": "Police say a Miami attorney faced a US$300,000 demand backed by threats to release sexually explicit images. Investigators believe the material was made with artificial intelligence. Niko Montero was arrested on a charge of threats or extortion.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "The Deepfake Video Call That Cost Arup $25 Million - YouTube",
+   "selftext": "... deepfake -video-conference- scam -involving-HK200- million [S3] The Register, \" Deepfake CFO ... The Deepfake Video Call That Cost Arup $25 Million .",
+   "permalink": "https://www.youtube.com/watch?v=TFH8AycKTMY",
+   "external_url": "https://www.youtube.com/watch?v=TFH8AycKTMY",
+   "provenance": "Google Alert",
+   "source_label": "[Scams] deepfake video-call fraud",
+   "subreddit": "",
+   "created": "2026-12-29",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "Scams & fraud",
+   "scores": {
+    "credibility": 85,
+    "consequence": 90,
+    "significance": 80,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 85,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Well‑documented deepfake video‑call scam that cost a firm $25 M; credible source (The Register) and clear theme fit."
+  },
+  "theme": "Scams & fraud",
+  "judged": "2026-12-30",
+  "outlets": [
+   "youtube.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Deepfake video call tricked Arup employee into losing twenty five million dollars",
+   "summary": "An Arup employee in Hong Kong joined a video call with colleagues who were not real. A week later, HK$200 million was gone. The deepfake meeting involved a fake chief financial officer.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Wheaton man charged with sexual exploitation of a minor - Cassville Democrat",
+   "selftext": "A Wheaton man has been charged with two felonies following a Southwest Missouri Cyber Crimes Task Force investigation into suspected child sexual abuse material allegedly uploaded to a cloud media service. Investigation reveals alleged sexual abuse images, AI generated material A Wheaton man has been charged with two felonies following a Southwest Missouri Cyber Crimes Task Force investigation into suspected child sexual abuse material allegedly uploaded to a cloud media service. Kevin Vallee Jr., 40, of Wheaton, is charged with sexual exploitation of a minor and possession of child pornography. According to a probable cause statement filed by Officer Jordan Tomlinson, with the Task Force, on Sept. 24, he was assigned to investigate four CyberTipline Reports to the National Center for Missing and Exploited Children. Synchronoss, a cloud-based storage provider for content stored on Verizon Cloud, made the reports, identifying Vallee by his phone number and providing uploaded images of suspected child sexual abuse material. Across the four reports, there were 11 media files showed as uploaded between June 26 and Sept. 11, all with the same IP address. In his statement, Tomlinson provided descriptions for two of the files: one depicting a male subject allegedly touching the exposed genitalia of a child appearing to be under the age of 6, and the second depicting a male subject allegedly partially inserting his genitalia into a child appearing to be under the age of 6. A subpoena was obtained to identify the subscriber associated with the phone number listed in the reports, which identified Vallee. The listed service address and billing addresses were locations within the jurisdiction of Barry County. A search warrant obtained through Barry County Circuit Court for the Synchronoss account associated with the phone number also allegedly produced responsive records and additional apparent child sexual abuse material. Artificially altered or generated images and videos were allegedly discovered within the warrant return, some of which depicted an identified minor victim in a nude state and also depicting sexually explicit content. On Dec. 18, a search warrant was executed on Vallee’s residence, and additional files of alleged child sexual abuse material was located on the electrical device Vallee has in his possession. Vallee also provided his telephone number, which allegedly matched the number in the reports. Vallee was arrested at the time of the search and remains in the Barry County jail, being held on no bond. He has been arraigned, pleading not guilty, and a bond appearance hearing was held on Monday in the courtroom of Judge Robert Foulke.",
+   "permalink": "https://www.cassville-democrat.com/2026/12/29/wheaton-man-charged-with-sexual-exploitation-of-a-minor/",
+   "external_url": "https://www.cassville-democrat.com/2026/12/29/wheaton-man-charged-with-sexual-exploitation-of-a-minor/",
+   "provenance": "Google Alert",
+   "source_label": "[Kids] AI-generated CSAM",
+   "subreddit": "",
+   "created": "2026-12-29",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Children & safety",
+   "scores": {
+    "credibility": 80,
+    "consequence": 90,
+    "significance": 80,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 85,
+   "unproven": true,
+   "harm_documented": true,
+   "sensitive": true,
+   "hold": "Child could be identified",
+   "reason": "Kept: credible local news, real charges, AI‑generated CSAM harms a child"
+  },
+  "theme": "Children & safety",
+  "judged": "2026-12-30",
+  "outlets": [
+   "cassville-democrat.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Man charged with possessing AI generated images of a minor",
+   "summary": "A Wheaton man was charged with sexual exploitation of a minor after investigators found AI generated images and videos on his devices. The material allegedly depicted an identified minor in a nude state and sexually explicit content. He pleaded not guilty to the two felony charges.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Life Under AI Watch in Kashmir | Pulitzer Center",
+   "selftext": "Life Under AI Watch in Kashmir. Since the abrogation of Article 370 in 2019, Kashmir has become one of the most surveilled regions in India. This reporting project investigates how artificial intelligence (AI) is being used to... Project December 28, 2026 Country: Since the abrogation of Article 370 in 2019, Kashmir has become one of the most surveilled regions in India. This reporting project investigates how artificial intelligence (AI) is being used to monitor, control, and shape the everyday lives of Kashmiris through facial recognition cameras, biometric mapping, and predictive policing. In June 2025, a carpenter from South Kashmir was reportedly arrested after an AI-powered camera flagged him as a militant “overground worker,” marking what may be the first confirmed AI-led arrest in the region. Through field reporting and interviews with residents, digital rights and experts, this project explores the human cost of India’s expanding AI surveillance regime. With AI-enabled cameras installed along highways, markets, and pilgrimage routes under the Smart City initiative, Kashmiris face routine stops, unconsented photography, and intrusive “Census 2024” data drives collecting personal identifiers. This investigation reveals how digital surveillance is reshaping public life, deepening fear, and eroding privacy in one of the world’s most militarized regions. April 2, 2025 December 17, 2024 March 27, 2024 Initiative AI Accountability Network Topic AI Accountability Topic Technology and Society 2000 Pennsylvania Ave NW Suite #7000 Washington, DC 20006 (202) 332-0982 [email protected] [email protected] Privacy Policy Sign up for our newsletter © 2026 Pulitzer Center · Privacy Policy",
+   "permalink": "https://pulitzercenter.org/projects/life-under-ai-watch-kashmir",
+   "external_url": "https://pulitzercenter.org/projects/life-under-ai-watch-kashmir",
+   "provenance": "Google Alert",
+   "source_label": "[Surveillance] predictive policing bias",
+   "subreddit": "",
+   "created": "2026-12-29",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Bias & discrimination",
+   "scores": {
+    "credibility": 90,
+    "consequence": 90,
+    "significance": 90,
+    "audience": 85,
+    "theme_fit": 85
+   },
+   "overall": 88,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: reputable Pulitzer Center report of AI‑driven arrest showing bias"
+  },
+  "theme": "Bias & discrimination",
+  "judged": "2026-12-30",
+  "outlets": [
+   "pulitzercenter.org"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Carpenter arrested after AI camera flags him as militant in Kashmir",
+   "summary": "A carpenter from South Kashmir was reportedly arrested in June 2025 after an AI-powered camera flagged him as a militant overground worker. This event marks what may be the first confirmed AI-led arrest in the region, where residents face routine stops and unconsented photography.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Google confirms a holiday break-in, hacker manages to steal code for two Gemini AI models",
+   "selftext": "Google reports an outside attacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon during a December 24 and 25 intrusion, with no user data exposed. In an interesting turn of events, Google has shared news about a cyber intrusion into a standalone cloud testing environment that hosts Gemini models. Writing on their official blog , Google explained that an outside party managed to gain access on December 24th and 25th by taking advantage of a vulnerability tied to an employee credential. Once inside that separate testing space, the intruder copied code from versions of two widely available models: Gemini 4 Hydrogen and Gemini 4 Carbon . Google says its security teams shut down the intruder’s access and found zero signs of tampering with the models or involvement from an insider. More importantly, there are no signs that customer records, personal user files, or training data were accessed. Google also says there is no sign that the attacker reached other models, including their unreleased next-generation models. Google products and services will continue running as usual, so home users do not need to panic or rush to reset passwords because of the break-in itself. Still, the incident shows why behind-the-scenes security matters even when personal accounts are safe. A standalone testing setup is built apart from live customer systems, yet a single credential weakness allowed outside access and code copying during a busy holiday stretch. Google notes that it and other artificial intelligence companies have seen ongoing attempts to reach, copy, or extract model code and capabilities. To push back, Google relies on automated threat detection, anti-distillation methods, fast account enforcement, and layered protections under its Secure AI Framework. Google is working with law enforcement to track down who was behind the intrusion, while reminding the broader tech community that shared defense helps keep pace with fast-moving attackers.",
+   "permalink": "https://www.digitaltrends.com/computing/google-confirms-a-holiday-break-in-hacker-manages-to-steal-code-for-two-gemini-ai-models/",
+   "external_url": "https://www.digitaltrends.com/computing/google-confirms-a-holiday-break-in-hacker-manages-to-steal-code-for-two-gemini-ai-models/",
+   "provenance": "Google Alert",
+   "source_label": "[Misinfo] AI slop flooding platforms",
+   "subreddit": "",
+   "created": "2026-12-29",
+   "over_18": false,
+   "feed_image": ""
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 70,
+    "consequence": 55,
+    "significance": 70,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 73,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: real hack of AI model code, fits Hacking & AI acting autonomously."
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-30",
+  "outlets": [
+   "digitaltrends.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": ""
+ },
+ {
+  "p": {
+   "title": "Google Says Attacker Stole Code of Two Gemini AI Models in Data Breach - Ground News",
+   "selftext": "Alphabet-owned Google said on Tuesday that a hacker broke into a cloud testing environment hosting its Gemini models over the Christmas holiday and stole copies of code from two of its widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Gemini (Google) Hacking US Crime Crime Technology Cyberattacks Wall Street Gemini (Google) Hacking US Crime Crime Technology Cyberattacks Wall Street Company Help Tools Terms & Policies © 2026 Snapwise Inc Sign up to follow topics and collections Give the gift of perspective Daily Business, News podcast featuring Carol Massar and Tim Stenovec Daily Business, News podcast featuring Carol Massar and Tim Stenovec Google Says Attacker Breached Gemini Cloud Testing Environment Bloomberg Businessweek discusses the Christmas breach in which a hacker stole code from two Google Gemini models, while Google said customer and user data were not accessed. REUTERS / Dado Ruvic/Reuters REUTERS / Radovan Stoklasa/Reuters A dark-themed laptop screen displaying digital green code resembling a hacker environment. by Rafael Minguet Delgado/Pexels / Pexels Medical professional drawing blood from donor's arm in a clinical setting. by Kirill Dratsevich/Pexels / Pexels",
+   "permalink": "https://ground.news/article/google-says-attacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+   "external_url": "https://ground.news/article/google-says-attacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+   "provenance": "Google Alert",
+   "source_label": "[Hacking] AI-powered cyberattacks",
+   "subreddit": "",
+   "created": "2026-12-29",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 70,
+    "consequence": 60,
+    "significance": 80,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 70,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "kept as documented hacking breach of Google Gemini code"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-30",
+  "outlets": [
+   "ground.news"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Hacker stole code from two Google Gemini AI models during Christmas breach",
+   "summary": "A hacker broke into a Google cloud testing environment over the Christmas holiday. The attacker stole copies of code from two widely available Gemini models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google said customer and user data were not accessed.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Google AI Code Stolen By Hacker - iHeart",
+   "selftext": "Google has revealed that a hacker stole code from two of its advanced AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, over Christmas. The breach occurred on Christmas Eve and Christmas Day when the hacker exploited an employee credential to access a cloud testing environment, as reported by Sky News . The theft marks one of the first disclosed incidents of AI technology being stolen from a major Silicon Valley company. Google stated that its security teams blocked the attacker's access and there is no evidence of model tampering, insider involvement, or unauthorized access to customer, user, or training data. The company is collaborating with law enforcement to identify the hacker. According to MacRumors , the Gemini models are already released, but Google did not specify if the hacker accessed model weights, which are crucial for replicating AI models. Hydrogen is a smaller model, while Carbon is Google's most advanced AI model with strong cybersecurity capabilities. The breach comes amid several attempts to access or copy code from Google's AI models and follows a \"security incident\" reported by French AI company Mistral, which affected its testing environments. Google continues to operate normally and assures that its other models, including unreleased ones, remain secure. Google's parent company, Alphabet, made the announcement in a filing on Tuesday (December 29), stating that the FBI is now investigating the theft, as noted by the New York Post .",
+   "permalink": "https://www.iheart.com/content/2026-12-30-google-ai-code-stolen-by-hacker/",
+   "external_url": "https://www.iheart.com/content/2026-12-30-google-ai-code-stolen-by-hacker/",
+   "provenance": "Google Alert",
+   "source_label": "[Jobs] artists / style theft",
+   "subreddit": "",
+   "created": "2026-12-30",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 70,
+    "consequence": 60,
+    "significance": 80,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 70,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "kept as another source reporting the Gemini code theft"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-30",
+  "outlets": [
+   "iheart.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Hacker stole code from two Google Gemini AI models over Christmas",
+   "summary": "A hacker stole code from Google's Gemini 4 Hydrogen and Gemini 4 Carbon models over Christmas. The attacker used an employee credential to access a cloud testing environment. Google says there is no evidence of model tampering or unauthorized access to customer data.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "AI eases financial complaints in Korea but adds to firms' workload - CHOSUNBIZ",
+   "selftext": "AI empowers financial consumers but raises verification burden for firms Advances in artificial intelligence (AI) are making it easier for customers to… Advances in artificial intelligence (AI) are making it easier for customers to file complaints with financial institutions. Customers can now use AI to check terms and conditions and laws, write complaints and even make calls to customer service. But financial institutions must check every complaint, including those based on incorrect information, increasing their workload. The Ministry of the Interior and Safety plans to unveil measures this week for handling inquiries from AI assistants, the government said on the 29th. The ministry is considering allowing customer service agents to use their own judgment to end a call if an AI assistant repeats the same question. The measures would apply to government offices, however, and would not immediately apply to financial institutions. For customers, AI is a tool that saves time and money. A woman in her 30s used ChatGPT to prepare court documents after she was denied reimbursement under her health insurance policy, and won her case in the first trial of a lawsuit seeking 4.88 million won in insurance benefits. Hiring a lawyer for an insurance claim lawsuit typically costs 4 million to 5 million won, close to the amount she sought. Until now, customers often put up with grievances against financial institutions. In a 2025 survey by the Korean Institute of Criminology and Justice, 37.2% of the 2,259 people who had experienced consumer problems said they had given up trying to resolve them. The most common reasons were psychological exhaustion and stress (35.1%), the time involved (23.7%) and not knowing how to resolve the problem (21.0%). Many of those burdens are ones AI can help ease. Advances in AI have increased the workload for financial institutions handling customer complaints. Call centers at the five largest banks received a total of 2,039 calls from AI assistants last month. KB Kookmin Bank provides guidance and then ends the call when it identifies an AI assistant, while Shinhan Bank provides only basic information for a maximum of 2 minutes and 30 seconds. The banks believe longer calls could reduce other customers' opportunities to speak with an agent. Insurers say written complaints are more burdensome than phone calls. Complaints that once ran one or two lines have grown to 10 pages, and some contain incorrect case numbers or legal provisions, an insurer said. At the insurer, an employee checks complaints that cite laws before they undergo a legal review. The process takes anywhere from a day to a week. The Financial Supervisory Service also faces a significant challenge. Complainants are not held responsible if they submit incorrect information, but the regulator's responses must be accurate. The Financial Supervisory Service (FSS) has been conducting a trial of a Generative AI-based complaints and disputes portal since September. But it",
+   "permalink": "https://biz.chosun.com/en/en-finance/2026/12/29/HSGPSCHI6FCZ3JXUULF77QHFJA/",
+   "external_url": "https://biz.chosun.com/en/en-finance/2026/12/29/HSGPSCHI6FCZ3JXUULF77QHFJA/",
+   "provenance": "Google Alert",
+   "source_label": "[Welfare] insurance claim auto-denials",
+   "subreddit": "",
+   "created": "2026-12-29",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Automated decision making",
+   "scores": {
+    "credibility": 88,
+    "consequence": 78,
+    "significance": 70,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 81,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Keeps a real lawsuit showing AI‑enabled claim denial and its impact"
+  },
+  "theme": "Automated decision making",
+  "judged": "2026-12-30",
+  "outlets": [
+   "biz.chosun.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Woman wins insurance lawsuit after using ChatGPT to prepare court documents",
+   "summary": "A woman in her 30s used ChatGPT to prepare court documents after her health insurance reimbursement was denied. She won her first trial for 4.88 million won in benefits. Hiring a lawyer typically costs 4 million to 5 million won, close to the amount she sought.",
+   "same_event": false,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "ARIVE cleanup error deleted borrower documents with no recovery possible - Housing Wire",
+   "selftext": "An ARIVE email to customers said a cleanup error deleted borrower documents uploaded before Nov. 23 and cannot be recovered. ARIVE notified users that borrower documents uploaded before Nov. 23, 2026, were deleted by mistake and cannot be recovered. ARIVE says the incident was not a cyberattack, and it is offering limited document retrieval plus a forthcoming ZIP import tool. AI Summary Mortgage technology platform ARIVE informed customers on Monday that documents uploaded before Nov. 23, 2026, were deleted after a system cleanup process mistakenly affected loan files, according to customers who spoke with HousingWire and numerous posts on LinkedIn and Reddit . The company confirmed the error to HousingWire on Tuesday morning. In the customer notice email, dated Dec. 28 and reviewed by HousingWire, ARIVE said the documents cannot be recovered. ARIVE said the deletion resulted from a configuration error involving a data cleanup process designed to remove temporary files, which was then mistakenly applied to loan documents. Per the letter, affected files include sensitive borrower information, such as tax returns, bank statements, pay stubs and signed disclosures. A spokesperson for ARIVE said that the communication was directed to company admins of impacted organizations, and said that the company’s leadership team will be hosting a call on Tuesday at 12:00 PM PT to address concerns and provide further information. The company said its loan data and records remain intact, as do all documents uploaded since Nov. 23. It also said the incident was not a cyberattack or data breach and that no borrower information was accessed by anyone outside the company. In the letter, ARIVE said it explored recovery options, including working with Amazon Web Services support, but was unable to restore the deleted documents. The company outlined several steps for affected customers. It offered to help retrieve credit reports and disclosures for active loans at no cost, where copies remain available through credit report vendors and DocMagic . Customers were also advised to request copies of missing documents from borrowers, lenders, credit providers and document generators, then manually upload them into ARIVE. ARIVE said it was prioritizing a bulk-import tool that would allow customers to upload ZIP files containing documents for loans in their pipelines. The company expected the tool to be available within two weeks. Dino Katsiametis, CEO of Ethos Lending , is one of the customers impacted by the error. He said that he found out directly from the company about the situation. “We went in, double checked a bunch of our loans to see, thinking there’s no way it could have wiped out everything, and it did,” he said. Katsiametis said that loans currently in the pipeline should go through without issue, but now he has concerns about being audited. “Everything’s just gone,” he said. “So last night, we immediately implemented a new process that says when the deal is over, ",
+   "permalink": "https://www.housingwire.com/articles/arive-cleanup-error-documents/",
+   "external_url": "https://www.housingwire.com/articles/arive-cleanup-error-documents/",
+   "provenance": "Google Alert",
+   "source_label": "[Bias] credit / loan / insurance bias",
+   "subreddit": "",
+   "created": "2026-12-29",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "AI left it blank: The article describes a data deletion error caused by a configuration mistake in a cleanup process. It explicitly states the incident was not a cyberattack and does not mention AI playing any part in ",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "When AI fails",
+   "scores": {
+    "credibility": 70,
+    "consequence": 70,
+    "significance": 60,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 74,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Credible report of data‑loss error causing real borrower harm"
+  },
+  "theme": "When AI fails",
+  "judged": "2026-12-30",
+  "outlets": [
+   "housingwire.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card_tries": 1,
+  "card_tried": "2026-12-30",
+  "card_fail": "AI left it blank: The article describes a data deletion error caused by a configuration mistake in a cleanup process. It explicitly states the incident was not a cyberattack and does not mention AI playing any part in "
+ },
+ {
+  "p": {
+   "title": "Fake faces, real losses: Ukraine busts deepfake video-call scam targeting Poles - TVP World",
+   "selftext": "The group had scripts, a division of roles and fluent Polish The group had scripts, a division of roles and fluent Polish Ukrainian authorities have dismantled a fraud ring accused of using deepfake technology to pose as bank employees during video calls and defraud Polish citizens. Ukraine’s Prosecutor General’s Office said on Tuesday that four people were suspected of involvement in the scheme. Investigators carried out eight searches last week, seizing computers, mobile phones, cash and prepared scripts for conversations with victims. The alleged ringleader was placed in pretrial detention with the possibility of release on bail set at 1 million hryvnias (€20,800). How the scheme worked According to prosecutors, the group used customer databases of Polish banks to contact potential victims, falsely claiming that suspicious transactions or attempts to access their accounts had been detected. The suspects then allegedly persuaded customers to transfer their savings to accounts controlled by the group. “To deceive victims during video calls, they used deepfake technology: digital masks and image manipulation, imitating the appearance of bank employees,” the prosecutor’s office said. “Members of the group were fluent in Polish and had a clear division of roles, ranging from operators to managers of fraudulent offices,” it added. The group allegedly used various payment services and cryptocurrencies to conceal the origins of the stolen money. Prosecutors did not disclose the number of victims, the extent of the financial losses or how the suspects had obtained the bank customer data.",
+   "permalink": "https://tvpworld.com/97278604/ukraine-busts-fraud-ring-using-deepfakes-to-target-polish-bank-customers",
+   "external_url": "https://tvpworld.com/97278604/ukraine-busts-fraud-ring-using-deepfakes-to-target-polish-bank-customers",
+   "provenance": "Google Alert",
+   "source_label": "[Scams] deepfake video-call fraud",
+   "subreddit": "",
+   "created": "2026-12-29",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "Scams & fraud",
+   "scores": {
+    "credibility": 75,
+    "consequence": 80,
+    "significance": 70,
+    "audience": 75,
+    "theme_fit": 90
+   },
+   "overall": 78,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Verified deep‑fake video‑call scam causing financial loss, clear theme fit"
+  },
+  "theme": "Scams & fraud",
+  "judged": "2026-12-30",
+  "outlets": [
+   "tvpworld.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Ukrainian fraud ring used deepfakes to steal from Polish bank customers",
+   "summary": "Ukrainian authorities dismantled a group accused of defrauding Polish citizens. The suspects used deepfake technology to pose as bank employees during video calls. They persuaded victims to transfer savings to accounts controlled by the ring.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "FBI Investigates Hack That Stole Code From Google's Most Powerful AI Model - Decrypt",
+   "selftext": "Google confirmed a hacker stole code from two Gemini models over Christmas but hasn't disclosed whether the attacker also obtained the weights that could allow someone to recreate them independently. The FBI is investigating a Christmas breach at Google that allowed a hacker to walk away with proprietary code from two of its most advanced AI models, including Gemini 4 Carbon, the company's most powerful AI system, according to the Financial Times . Google confirmed Tuesday that the attacker broke into a separate cloud environment used to test its Gemini models on December 24 and 25, exploiting what the company described as “a vulnerability involving an employee credential.” By the time its security team blocked the intruder, the hacker had already copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. You can now act on the news you read: Go long or short Anthropic , Nvidia , Google and more with perpetual futures, all from your Decrypt Money Account. What Google hasn't disclosed is whether the hacker also got hold of the models' weights—the numerical values that encode what an AI system learned during training. Someone with a copy of the software that runs Gemini would still need those weights to reproduce the trained model. Someone with both, and enough computing power, could potentially run their own version of Gemini outside Google's infrastructure, free of the restrictions the company imposes on its customers. A person familiar with the investigation told the FT that recreating either model from the stolen code would be “hard.” A former senior British security official warned that access to the weights could allow whoever obtained them to strip away the models' safeguards. Google parent Alphabet disclosed the breach in a regulatory filing Tuesday under the Securities and Exchange Commission's category for material cybersecurity incidents. The company didn't put a dollar figure on the damage and said its products and operations continued to function normally. Markets via Jupiter. Odds are not certainty.",
+   "permalink": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+   "external_url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] AI platform hacks / breaches",
+   "subreddit": "",
+   "created": "2026-12-29",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 70,
+    "consequence": 70,
+    "significance": 80,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 78,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "kept as real hack showing AI risk"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-30",
+  "outlets": [
+   "decrypt.co"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Hacker stole code from Google's most powerful AI models during Christmas breach",
+   "summary": "A hacker stole proprietary code from Gemini 4 Hydrogen and Gemini 4 Carbon after breaching a Google cloud environment on December 24 and 25. The FBI is investigating the incident, which Google confirmed involved an employee credential vulnerability. It remains unclear whether the attacker also obtained the model weights.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Russia Floods Zaporizhzhia With Fake Saboteur Claims to Scare Residents Into Fleeing",
+   "selftext": "Russia pushed fake sabotage and evacuation claims in Zaporizhzhia via 11 sites and 5 Tsargrad pages in 23 seconds. Posts hit 3 Telegram groups in 33 seconds. Russia launched a coordinated disinformation campaign targeting residents of Zaporizhzhia on December 29, spreading false claims about dozens of Russian sabotage and reconnaissance groups inside the city and urging people to leave, according to Ukraine’s Center for Countering Disinformation (CCD). The identical headline appeared across at least 11 resources at the same time, while five pages of the Russian media outlet “Tsargrad” published the exact same text within 23 seconds. We bring you stories from the ground. Your support keeps our team in the field. The wave also spread through local Telegram chats, where an identical post comparing Zaporizhzhia to Mariupol appeared in three separate groups within 33 seconds. As originally reported by Khrystyna Pitsuryak, Russian propaganda timed the campaign to stir panic while the city faces shelling and traffic restrictions across its bridges. Inside those local chats, anonymous accounts shared AI-generated images meant to show proof that sabotage groups were present in the city. At the same time, different accounts copied word-for-word “eyewitness dialogues” claiming that residents were already boarding buses for evacuation. Alongside the fake evacuation posts, Russian channels circulated body-camera video from a Russian soldier showing fighting on the approaches to the city. They paired the footage with the narrative that “the authorities in Kyiv abandoned Zaporizhzhia.”",
+   "permalink": "https://united24media.com/anti-fake/russia-floods-zaporizhzhia-with-fake-saboteur-claims-to-scare-residents-into-fleeing-25677",
+   "external_url": "https://united24media.com/anti-fake/russia-floods-zaporizhzhia-with-fake-saboteur-claims-to-scare-residents-into-fleeing-25677",
+   "provenance": "Google Alert",
+   "source_label": "[Misinfo] fabricated images of real events",
+   "subreddit": "",
+   "created": "2026-12-29",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Misinformation",
+   "scores": {
+    "credibility": 70,
+    "consequence": 70,
+    "significance": 80,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 78,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "AI‑generated images used in Russian disinformation campaign caused panic; credible reporting."
+  },
+  "theme": "Misinformation",
+  "judged": "2026-12-30",
+  "outlets": [
+   "united24media.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Russian channels used AI images to spread fake sabotage claims in Zaporizhzhia",
+   "summary": "Russian channels spread false claims of sabotage groups in Zaporizhzhia to urge residents to flee. Anonymous accounts in local Telegram chats shared AI-generated images meant to show proof of these groups. The campaign also included copied eyewitness dialogues claiming residents were boarding evacuation buses.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "TikTok Suicide Videos Played 'Significant Part' in Norfolk 14-Year-Old Adriana Retyte's Death",
+   "selftext": "TikTok suicide videos played a significant part in 14-year-old Adriana Retyte A coroner, who is an independent official who investigates deaths that are sudden, unexplained, suspicious, or occur in circumstances requiring an inquest, has warned that harmful online content and social media algorithms could put more children at risk after finding that suicide-related videos viewed on TikTok played a \"significant part\" in the death of 14-year-old Adriana Retyte from Norfolk, England. Adriana, a pupil at the approximately $29,215.08-a-year Langley School in Norfolk, died in hospital two days after taking steps to end her life on May 8 this year. Attempts were made to resuscitate her before she was taken to Addenbrooke's Hospital in Cambridge. An inquest in Norwich in October heard that Adriana had spent an ordinary evening with her family, eating pizza and playing with her younger sister before going upstairs. Her mother and stepfather later found her unresponsive in her bedroom. A police investigation established that she had viewed several videos and images relating to suicide during the week before her death. Norfolk area coroner Johanna Thompson subsequently issued a prevention of future deaths report, warning that other children could face similar risks. \"I consider that Adriana's access to this material played a significant part in her decision to take her life that evening,\" Thompson said. \"There is no way of knowing why Adriana acted as she did that night, but I have formed the view that her decision-making was aided by the negative effects of her having viewed online content,\" he added, according to reports. Thompson raised concerns that children could continue encountering dangerous material through recommendation algorithms despite protections introduced under the Online Safety Act 2023. It was highlighted how social media algorithms can recommend content based on users' previous viewing interests and habits, potentially exposing young people to increasingly harmful material. \"The algorithms are, as highlighted in the evidence, designed to present content aligned with earlier viewing interests and habits,\" the coroner said. She warned that harmful online content could contribute to further deaths unless action was taken. The report was sent to Ofcom, the U.K.'s communications regulator, and the Department for Culture, Media and Sport, calling for measures to prevent children from accessing dangerous material. The findings have also raised questions about the effectiveness of the Online Safety Act. Its new legal duties came into force in July 2025, months before Adriana's death in May 2026. Ofcom has outlined steps it has taken to strengthen protections for children, including investigations into social media companies and scrutiny of the recommendation systems that determine what users see. In March 2026, two months before Adriana's death, the regulator issued formal requests for information to Facebook, Instagram, TikTok, Pinterest, and Y",
+   "permalink": "https://www.itv.com/news/anglia/2026-12-28/videos-online-played-significant-part-in-14-year-old-girls-death-by-suicide",
+   "external_url": "https://www.itv.com/news/anglia/2026-12-28/videos-online-played-significant-part-in-14-year-old-girls-death-by-suicide",
+   "provenance": "Google Alert",
+   "source_label": "[Kids] companion chatbot & teen suicide",
+   "subreddit": "",
+   "created": "2026-12-29",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Children & safety",
+   "scores": {
+    "credibility": 90,
+    "consequence": 90,
+    "significance": 80,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 80,
+   "unproven": true,
+   "harm_documented": true,
+   "sensitive": true,
+   "hold": "Child could be identified",
+   "reason": "Kept; child suicide linked to AI recommendation, sensitive. Better source found: itv.com."
+  },
+  "theme": "Children & safety",
+  "judged": "2026-12-30",
+  "outlets": [
+   "ibtimes.sg",
+   "inkl.com"
+  ],
+  "approved": true,
+  "swapped_from": "https://www.ibtimes.sg/tiktok-suicide-videos-played-significant-part-norfolk-14-year-old-adriana-retytes-death-98203",
+  "event": "https://www.ibtimes.sg/tiktok-suicide-videos-played-significant-part-norfolk-14-year-old-adriana-retytes-death-98203",
+  "twin_of": "",
+  "card": {
+   "title": "Norfolk coroner finds TikTok algorithms contributed to teen Adriana Retyte's death",
+   "summary": "A Norfolk coroner found that suicide videos viewed on TikTok played a significant part in the death of 14-year-old Adriana Retyte. The report states that recommendation algorithms presented content aligned with her previous viewing habits. This exposure aided her decision to end her life in May 2026.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "selftext": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack. The tech company said on Tuesday that a hacker broke into ⁠a testing environment hosting its Gemini models on Christmas Eve and Christmas Day. The hacker ⁠stole copies of code from two of its latest AI ⁠models, Gemini 4 Hydrogen and Gemini 4 ​Carbon. In a ‌ blogpost , ‌the company said the rogue actor ‌exploited a vulnerability “involving an employee credential” – such as a username or password – to obtain the code. The company did not detail the scope of the theft. The breach is the latest in a series of cyber-attacks on companies around the world which have been attributed to the emergence of powerful new AI systems that can pepper an unprecedented number of targets with hacking attempts. Google, which is owned by Alphabet , did not confirm whether the hack was AI-enabled. In a reply to the Guardian, Google said it could not comment beyond its statement due to law enforcement involvement in investigating the incident. In its post, Google ​said the breach came amid “a number of attempts” to access or exfiltrate the code used by ⁠AI models belonging to Google “as well ​as ​other AI companies”. It also referred to attempts to “distill” its models. This is a technique whereby models are copied – a tactic which has also been flagged by the White House, which has accused “foreign entities, principally based in China” of trying to steal AI secrets . The attack on the Gemini models was carried out by accessing “standalone cloud testing environment”, meaning the hackers got into remote servers used to test AI models – the technology that underpins tools such as chatbots and image generators. Google said there was no sign of insider involvement, model tampering or unauthorised access to customer, user or training data. No other Google models were accessed, the company said, including unreleased next-generation models. Other recent hacking victims include the UK’s Department for Work and Pensions, state unemployment insurance systems in the US and the retailer Woolworths in Australia. Last month, the FBI warned that an AI system called Artex was being used by hackers “with minimal technical expertise” to launch attacks against numerous targets at once. One cybersecurity expert recently told the Guardian that Artex was akin to a “mech suit” that could allow aspiring basketball players to “jump, dunk, run and throw a ball with perfect accuracy”. Heidy Khlaaf, chief scientist at the AI Now Institute research body, said it was “difficult” to gauge the level of risk created by the attack because Google had not confirmed the exact details of what was taken. “Copies of code could mean weights, which are the numerical parameters that underpi",
+   "permalink": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "external_url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] models hacking in tests",
+   "subreddit": "",
+   "created": "2026-12-30",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 90,
+    "consequence": 70,
+    "significance": 80,
+    "audience": 75,
+    "theme_fit": 90
+   },
+   "overall": 74,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Keep: documented code theft shows real AI‑related hacking harm. Better source found: theguardian.com."
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-30",
+  "outlets": [
+   "thehackernews.com"
+  ],
+  "approved": true,
+  "swapped_from": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Hackers stole code for two Gemini AI models during Christmas cyberattack",
+   "summary": "Hackers stole copies of code for Gemini 4 Hydrogen and 4 Carbon from a Google testing environment. The breach occurred on Christmas Eve and Day using an employee credential. Google said it could not confirm if the hack was AI enabled.",
    "same_event": true,
    "hold": ""
   }

@@ -1,28 +1,29 @@
 {
- "date": "2026-12-29",
- "judged": 124,
- "available": 251,
- "passed": 17,
- "cards": 12,
- "cards_failed": 7,
- "left_waiting": 127,
+ "date": "2026-12-30",
+ "judged": 120,
+ "available": 333,
+ "passed": 21,
+ "cards": 20,
+ "cards_failed": 5,
+ "left_waiting": 213,
  "limits_hit": [],
- "minutes": 42,
+ "minutes": 44,
  "tokens_by_step": {
-  "triage": 105479,
-  "same event": 58634,
-  "judge": 193588,
-  "read pages": 5519,
-  "cards": 20408
+  "triage": 106399,
+  "same event": 58017,
+  "read pages": 5140,
+  "judge": 180093,
+  "better source": 1654,
+  "cards": 26427
  },
  "tokens_by_model": {
-  "openai/gpt-oss-20b": 110998,
-  "qwen/qwen3.8-27b": 79042,
-  "openai/gpt-oss-120b": 193588
+  "openai/gpt-oss-20b": 113193,
+  "qwen/qwen3.8-27b": 84444,
+  "openai/gpt-oss-120b": 180093
  },
  "requests_by_model": {
-  "openai/gpt-oss-20b": 47,
-  "qwen/qwen3.8-27b": 44,
-  "openai/gpt-oss-120b": 37
+  "openai/gpt-oss-20b": 49,
+  "qwen/qwen3.8-27b": 50,
+  "openai/gpt-oss-120b": 33
  }
 }
