@@ -1407,8 +1407,8 @@
   "p": {
    "title": "Mistral AI's vibe coding and productivity tools hacked - SC Media",
    "selftext": "Mistral AI breach may have exposed customer source code, files and AI session histories. Mistral AI of France on Dec. 24 notified its customers that a security breach may have exposed customer source code, files, and AI session histories — an incident that was reported in the French press Sunday. According to a letter Mistral sent to its customers, the breach affected some of the cloud-based sandboxes that function as temporary, isolated workspaces for Mistral AI’s vibe coding and productivity tools. Security pros were concerned that when source code and AI session histories are exposed, the potential loss greatly exceeds the data exposed. Ronald Lewis, head of cybersecurity governance at Black Duck, called the breach an industrial espionage nightmare: an attacker may gain access to a company's intellectual property, the blueprints behind its innovations, and even the thought processes that went into developing them. This potentially exposed not only what a company built, but how and why it was built, including the challenges and discoveries along the way. “That kind of knowledge can represent years of investment and competitive advantage that can't simply be recovered,” said Lewis. “Beyond the IP loss, the other concern is what's buried inside these development environments, important development elements we take for granted: API tokens, credentials, secrets, and configuration details that can potentially open doors into the soft underbelly of connected SaaS and cloud environments. The bottom line: the risk isn't just what was exposed, but what someone can do with that information.”. Darin Fredde, senior director and offensive security evangelist at Ridge Security, said while some of these issues are familiar problems, AI has significantly changed the economics of intelligence gathering for an adversary. “Having spent years conducting offensive security testing, I can tell you that we have entire methodologies, tools and techniques dedicated to discovering what we often refer to as interesting files and their contents: source code repositories, file shares, collaboration platforms, and internal documentation have long been attractive targets for precisely the intelligence they contain,” said Fredde. “Historically, discovering, reviewing, and correlating that information could be an exhaustive and time-consuming exercise. AI has the potential to turn that exhaustive search into an accelerated looting operation.”. Fredde said we have to consider what an AI coding session might contain: beyond the source code itself, we could have the developer explaining the architecture, troubleshooting failures, discussing security limitations, and working through temporary workarounds. An adversary could also potentially inherit much of the investigative work they would otherwise have had to perform themselves. “There’s an interesting irony here,” said Fredde. “The more context we provide AI to make it effective at its job, the more valuable that same context p",
-   "permalink": "https://www.scworld.com/news/mistral-ais-vibe-coding-and-productivity-tools-hacked",
-   "external_url": "https://www.scworld.com/news/mistral-ais-vibe-coding-and-productivity-tools-hacked",
+   "permalink": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users",
+   "external_url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users",
    "provenance": "Google Alert",
    "source_label": "[Breaches] AI platform hacks / breaches",
    "subreddit": "",
@@ -1425,7 +1425,7 @@
    "reject": null,
    "theme": "Hacking & AI acting autonomously",
    "scores": {
-    "credibility": 88,
+    "credibility": 90,
     "consequence": 80,
     "significance": 75,
     "audience": 85,
@@ -1441,10 +1441,22 @@
   "theme": "Hacking & AI acting autonomously",
   "judged": "2026-12-29",
   "outlets": [
-   "scworld.com"
+   "aiweekly.co",
+   "bleepingcomputer.com",
+   "casrai.org",
+   "cryptobriefing.com",
+   "hacked.com",
+   "heise.de",
+   "mlq.ai",
+   "neowin.net",
+   "scworld.com",
+   "securityweek.com",
+   "thehackernews.com",
+   "trendingtopics.eu",
+   "youtube.com"
   ],
-  "approved": false,
-  "swapped_from": "",
+  "approved": true,
+  "swapped_from": "https://www.scworld.com/news/mistral-ais-vibe-coding-and-productivity-tools-hacked",
   "event": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
   "twin_of": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users",
   "card": {
@@ -1849,7 +1861,8 @@
    "over_18": false,
    "feed_image": "https://i.guim.co.uk/img/media/82c6f54c2122e4ef8aa03af395d78ddc07bbd4dc/180_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=012de430d1c548f5dff90b3e565348e7",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
   },
   "t": {
    "i": 0,
@@ -1874,7 +1887,18 @@
   "outlets": [
    "appleinsider.com",
    "astig.ph",
+   "bbc.com",
+   "beinsure.com",
+   "bordermail.com.au",
    "chosun.com",
+   "clubofmozambique.com",
+   "cyprus-mail.com",
+   "daily-sun.com",
+   "decrypt.co",
+   "digitaltrends.com",
+   "gbnews.com",
+   "heise.de",
+   "iheart.com",
    "instagram.com",
    "jpost.com",
    "marca.com",
@@ -1886,8 +1910,11 @@
    "somoynews.com.bd",
    "techgig.com",
    "theguardian.com",
+   "thehackernews.com",
    "theweek.in",
-   "wsj.com"
+   "tomshardware.com",
+   "wsj.com",
+   "youtube.com"
   ],
   "approved": true,
   "swapped_from": "",
@@ -1913,7 +1940,9 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
   },
   "t": {
    "i": 1,
@@ -1943,8 +1972,8 @@
   ],
   "approved": true,
   "swapped_from": "",
-  "event": "https://www.bbc.com/news/articles/cw3dd82971jgo",
-  "twin_of": "",
+  "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+  "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
   "card": {
    "title": "Hackers stole code for two advanced Google AI models during Christmas",
    "summary": "Google says a hacker stole code for its Gemini 4 Hydrogen and Carbon models after breaching a testing platform over Christmas. The attacker used an employee credential to access the systems. Google is working with the FBI to identify the attacker.",
@@ -1965,7 +1994,8 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba"
   },
   "t": {
    "i": 3,
@@ -2016,7 +2046,8 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed"
   },
   "t": {
    "i": 0,
@@ -2039,6 +2070,7 @@
   "theme": "Jobs & livelihoods",
   "judged": "2026-12-30",
   "outlets": [
+   "facebook.com",
    "finance.yahoo.com",
    "shattered.io",
    "theguardian.com"
@@ -2067,7 +2099,8 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.indiatimes.com/trending/pendik-principal-ismail-bayrams-suicide-suspects-belinay-bozkurt-17-and-fatih-tileyis-cosy-posts-resurface-amid-ai-generated-image-blackmail-allegations/articleshow/137139132.html"
   },
   "t": {
    "i": 3,
@@ -2092,7 +2125,9 @@
   "outlets": [
    "dailysabah.com",
    "en.haberler.com",
-   "indiatimes.com"
+   "ibtimes.sg",
+   "indiatimes.com",
+   "newturkpost.com"
   ],
   "approved": false,
   "swapped_from": "",
@@ -2265,7 +2300,8 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.youtube.com/watch?v=TFH8AycKTMY"
   },
   "t": {
    "i": 3,
@@ -2288,11 +2324,15 @@
   "theme": "Scams & fraud",
   "judged": "2026-12-30",
   "outlets": [
+   "aidrivenattacks.com",
+   "larexitsolutions.ca",
+   "medium.com",
+   "sophos.com",
    "youtube.com"
   ],
   "approved": false,
   "swapped_from": "",
-  "event": "",
+  "event": "https://www.youtube.com/watch?v=TFH8AycKTMY",
   "twin_of": "",
   "card": {
    "title": "Deepfake video call tricked Arup employee into losing twenty five million dollars",
@@ -2410,7 +2450,9 @@
    "subreddit": "",
    "created": "2026-12-29",
    "over_18": false,
-   "feed_image": ""
+   "feed_image": "",
+   "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
   },
   "t": {
    "i": 0,
@@ -2437,8 +2479,8 @@
   ],
   "approved": false,
   "swapped_from": "",
-  "event": "",
-  "twin_of": ""
+  "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+  "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
  },
  {
   "p": {
@@ -2502,7 +2544,9 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
   },
   "t": {
    "i": 2,
@@ -2529,8 +2573,8 @@
   ],
   "approved": false,
   "swapped_from": "",
-  "event": "",
-  "twin_of": "",
+  "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+  "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
   "card": {
    "title": "Hacker stole code from two Google Gemini AI models over Christmas",
    "summary": "A hacker stole code from Google's Gemini 4 Hydrogen and Gemini 4 Carbon models over Christmas. The attacker used an employee credential to access a cloud testing environment. Google says there is no evidence of model tampering or unauthorized access to customer data.",
@@ -2599,7 +2643,7 @@
    "created": "2026-12-29",
    "over_18": false,
    "feed_image": "",
-   "copy_fail": "AI left it blank: The article describes a data deletion error caused by a configuration mistake in a cleanup process. It explicitly states the incident was not a cyberattack and does not mention AI playing any part in ",
+   "copy_fail": "AI left it blank: The article describes a data deletion error caused by a configuration mistake in a cleanup process. It explicitly states the incident was not a cyberattack and makes no mention of AI playing a role in",
    "copy_wait": false
   },
   "t": {
@@ -2629,9 +2673,9 @@
   "swapped_from": "",
   "event": "",
   "twin_of": "",
-  "card_tries": 1,
-  "card_tried": "2026-12-30",
-  "card_fail": "AI left it blank: The article describes a data deletion error caused by a configuration mistake in a cleanup process. It explicitly states the incident was not a cyberattack and does not mention AI playing any part in "
+  "card_tries": 2,
+  "card_tried": "2026-12-31",
+  "card_fail": "AI left it blank: The article describes a data deletion error caused by a configuration mistake in a cleanup process. It explicitly states the incident was not a cyberattack and makes no mention of AI playing a role in"
  },
  {
   "p": {
@@ -2695,7 +2739,9 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
   },
   "t": {
    "i": 0,
@@ -2722,8 +2768,8 @@
   ],
   "approved": false,
   "swapped_from": "",
-  "event": "",
-  "twin_of": "",
+  "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+  "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
   "card": {
    "title": "Hacker stole code from Google's most powerful AI models during Christmas breach",
    "summary": "A hacker stole proprietary code from Gemini 4 Hydrogen and Gemini 4 Carbon after breaching a Google cloud environment on December 24 and 25. The FBI is investigating the incident, which Google confirmed involved an employee credential vulnerability. It remains unclear whether the attacker also obtained the model weights.",
@@ -2793,7 +2839,8 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.itv.com/news/anglia/2026-12-28/videos-online-played-significant-part-in-14-year-old-girls-death-by-suicide"
   },
   "t": {
    "i": 2,
@@ -2817,11 +2864,12 @@
   "judged": "2026-12-30",
   "outlets": [
    "ibtimes.sg",
-   "inkl.com"
+   "inkl.com",
+   "itv.com"
   ],
   "approved": true,
   "swapped_from": "https://www.ibtimes.sg/tiktok-suicide-videos-played-significant-part-norfolk-14-year-old-adriana-retytes-death-98203",
-  "event": "https://www.ibtimes.sg/tiktok-suicide-videos-played-significant-part-norfolk-14-year-old-adriana-retytes-death-98203",
+  "event": "https://www.itv.com/news/anglia/2026-12-28/videos-online-played-significant-part-in-14-year-old-girls-death-by-suicide",
   "twin_of": "",
   "card": {
    "title": "Norfolk coroner finds TikTok algorithms contributed to teen Adriana Retyte's death",
@@ -2843,7 +2891,9 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
   },
   "t": {
    "i": 3,
@@ -2870,11 +2920,1001 @@
   ],
   "approved": true,
   "swapped_from": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-  "event": "",
-  "twin_of": "",
+  "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+  "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
   "card": {
    "title": "Hackers stole code for two Gemini AI models during Christmas cyberattack",
    "summary": "Hackers stole copies of code for Gemini 4 Hydrogen and 4 Carbon from a Google testing environment. The breach occurred on Christmas Eve and Day using an employee credential. Google said it could not confirm if the hack was AI enabled.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say - CNA",
+   "selftext": "The attacks exposed weaknesses in China's bank-enterprise direct connection model, which allows businesses to make payments automatically without human approval. The attacks exposed weaknesses in China's bank-enterprise direct connection model, which allows businesses to make payments automatically without human approval. People look on next to a logo of Industrial and Commercial Bank of China (ICBC) at China International Fair for Trade in Services (CIFTIS) in Beijing, China, September 10, 2025. REUTERS/Maxim Shemetov/File Photo China's biggest banks are resuming manual checks on corporate payments and tightening scrutiny of third-party systems after hackers siphoned millions of yuan from some businesses, four people familiar with the matter said. The measures underscore the growing risks faced by the world's banks as businesses automate more financial transactions, opening potential windows for cybercriminals to exploit weaknesses in payment networks. China's four biggest state-owned lenders and several joint-stock banks have urged corporate clients to check payment systems for weaknesses and disconnect third-party interfaces that could let hackers access their accounts, the people said. The state-owned banks, Industrial and Commercial Bank of China, Agricultural Bank of China, China Construction Bank and Bank of China, did not immediately respond to requests for comment. Last week's attacks compromised settlement accounts linked to dozens of third-party Chinese payment firms, leaving some businesses with losses running into millions of yuan, said two of the people and a separate person with knowledge of the matter. The people described the attacks as being assisted by artificial intelligence, although Reuters could not independently establish how the technology was used or whether it played a significant role. The latest attacks occurred on Thursday and targeted businesses' enterprise resource planning (ERP) and office automation systems rather than the banks' core networks, two of the people said. Hackers planted malware in compromised corporate systems and submitted fraudulent payment instructions through third-party providers that connect businesses directly to banks, two of the people said. The attacks exposed weaknesses in China's bank-enterprise direct connection model, which allows businesses to make payments automatically without human approval. Under the system, banks process instructions carrying valid digital credentials from approved corporate accounts, leaving them vulnerable if hackers gain control of those credentials, one of the people said. \"In the attacks reported in China, payment orders went straight from company software to the bank, with no person in between,\" said Winston Ma, an adjunct professor at New York University School of Law. \"AI has made an old crime cheaper and faster. Banks need what I call verifiable authority: For a large or unusual transfer, a real person confirms it through a separate channel.\" One major s",
+   "permalink": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801",
+   "external_url": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801",
+   "provenance": "Google Alert",
+   "source_label": "[Hacking] AI-powered cyberattacks",
+   "subreddit": "",
+   "created": "2026-12-30",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 90,
+    "consequence": 85,
+    "significance": 75,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 82,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Credible CNA report of AI‑enabled bank payment attacks, real financial loss and clear hacking theme."
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-31",
+  "outlets": [
+   "businesstimes.com.sg",
+   "channelnewsasia.com",
+   "freemalaysiatoday.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801",
+  "twin_of": "",
+  "card": {
+   "title": "Hackers used AI to steal millions from Chinese business accounts",
+   "summary": "Hackers siphoned millions of yuan from dozens of Chinese businesses last week. Sources say the attacks were assisted by artificial intelligence, though Reuters could not verify its specific role. The intruders targeted corporate systems to submit fraudulent payment instructions through third-party providers.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use ...",
+   "selftext": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and another run by relatives of Jane Austen. Kailum Graves, an artist and writer based in Brisbane, had not published a single literary work before 2026, according to his extensive online CV. Over the past year, he has won at least eight literary awards and been shortlisted for six more. He has been published in more than a dozen local and international magazines. The value of the prizes and publication payments for his works is at least A$18,000 (£9,000, US$11,000) at a conservative estimate. But doubts have been rising over Graves’s sudden and unusual literary success. In November allegations were sent anonymously to numerous publishers and prizes, backed up by substantial supporting evidence, seen by Guardian Australia. The evidence included direct language analysis, cross-testing Graves’s work on the high-level AI detection tools Pangram and Winston against other works published on the same digital platforms, and “disruptive” testing, in which parts of suspected AI texts are rewritten by a human and scanned to test for accuracy on the known variations. In July, Graves had been announced as the winner of the Furphy Literary award , which came with a $15,000 cash prize. His prize-winning story, The Magpies Have Unionised, was described by judge John Harms as an “allegorical masterpiece”. When the text of the story was run through Pangram, the tool claimed it was likely to have been 100% generated by AI. A spokesperson for the Furphy prize said the terms and conditions clearly stated generative AI must not be used in submissions. The prize committee was “undertaking its own due diligence” in evaluating the claims against Graves and reviewing “the entire submission and judging process”. Earlier this year his short story Damaged in Transit won the $500 Jennifer Burbidge short story award. On Tuesday the story was no longer listed as the winner on the award’s website. The prize has a strict policy against AI use. Elisabeth Grove is the president of Willy Lit Fest, which runs the prize. Grove said she was furious at the possibility that the story was AI-generated but a combination of the anonymous evidence, the prize’s own investigation and the volume of Graves’s literary work in 2026 across a range of genres, when he had no other publishing history “but is clearly digitally very savvy”, led the organisers to conclude the allegations were most likely true. “Frankly, I’m pretty convinced by the range of evidence,” Grove said. She said it was “particularly painful” because the award was funded b",
+   "permalink": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+   "external_url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+   "provenance": "Google Alert",
+   "source_label": "[Jobs] artists / style theft",
+   "subreddit": "",
+   "created": "2026-12-29",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Jobs & livelihoods",
+   "scores": {
+    "credibility": 90,
+    "consequence": 70,
+    "significance": 70,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 80,
+   "unproven": true,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Guardian story of alleged AI‑generated literary prize fraud, credible source, documented prize money but AI use unproven."
+  },
+  "theme": "Jobs & livelihoods",
+  "judged": "2026-12-31",
+  "outlets": [
+   "magzter.com",
+   "pajhwok.com",
+   "theguardian.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+  "twin_of": "",
+  "card": {
+   "title": "Australian writer accused of winning literary prizes with AI generated work",
+   "summary": "Kailum Graves, an Australian writer, is accused of winning at least eight literary prizes with AI generated poetry and prose. He has denied using generative AI, but some prize givers say they have serious concerns. The value of the prizes is at least A$18,000.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Google's Gemini AI code breach is being investigated by the FBI | The Verge",
+   "selftext": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing “a person familiar with the matter,” the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed. In the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights. Weights, the numerical parameters that determine how AI models achieve their outputs, would be highly valuable and create a major security risk far beyond Google in the hands of an attacker. Google didn’t respond to The Verge’s request for comment on exactly what was taken. The company described the attack as “material cybersecurity incidents” in its SEC filing. The attack took place on December 24th and 25th, according to a blog post published by Google yesterday, with the company reporting “a cyber intrusion into a standalone cloud testing environment hosting Gemini models.” Google said that “copies of code” from its Gemini 4 Hydrogen and Gemini 4 Carbon models were obtained by the infiltrator by exploiting a vulnerability using Google employee credentials. The company says it’s working with law enforcement to identify the hacker. “Our security teams blocked the attacker’s access to the testing environment. There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,” Google said in the attack disclosure. “We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings.” Gemini 4 Hydrogen and Carbon were both released in November 2026. While Gemini Hydrogen is pitched as a workhorse AI model for Search and everyday tasks, Google says that Gemini Carbon provides its “strongest cybersecurity capabilities to date.” “More broadly, we have seen a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies,” Google said in the disclosure blog. “Countering fast-moving adversaries targeting leading AI companies requires collective defense. We’ll keep doing our part by sharing threat intelligence, coordinating with partners, restricting misuse, strengthening our defenses, and helping to raise the bar across the industry.”",
+   "permalink": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "external_url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] models hacking in tests",
+   "subreddit": "",
+   "created": "2026-12-30",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 90,
+    "consequence": 70,
+    "significance": 80,
+    "audience": 90,
+    "theme_fit": 90
+   },
+   "overall": 84,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Real code theft shows AI model security risk."
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-31",
+  "outlets": [
+   "theverge.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "FBI investigates cyberattack that stole code from two Gemini AI models",
+   "summary": "The FBI is reportedly investigating a cyberattack against Google that allowed hackers to steal code from two Gemini AI models. Google said copies of code from the Gemini 4 Hydrogen and Carbon models were obtained by exploiting a vulnerability using employee credentials. The company stated there are no signs of model tampering or unauthorized access to customer data.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+   "selftext": "Police have ⁠not ruled out links to other cyberattacks on public bodies and strategic ⁠companies across Spain in recent weeks Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Spanish police have arrested a man in Barcelona on suspicion of hacking the national traffic authority, the DGT, using artificial intelligence to automate the attack, the Interior Ministry said. The detention comes amid a worldwide spate of AI-assisted cyberattacks on government agencies, banks and other companies, including in the United States, Europe and Australia. The ministry and police would not name the man while judicial proceedings continue, but Spanish media outlets including Telecinco and elDiario.es, citing people familiar with the investigation, reported on Wednesday that the suspect is a 21-year-old Chinese citizen. A spokesperson for the Chinese embassy in Madrid said they were unaware of any such arrest. Reuters could not reach a lawyer for the suspect for comment. In a statement issued late on Tuesday, the Interior Ministry said the Guardia Civil had arrested the man after a search of a Barcelona home found evidence that the suspect had used an AI tool capable of automating several stages of an attack and running many operations at once. The attack, announced on December 21, hit the DGT's online portal and its phone app, disrupting vehicle registrations, ownership transfers and other administrative procedures. In a statement, the DGT said online services remained limited and driving exam results would be unavailable until it had verified its systems were secure. The ministry did ‌not specify the charges the suspect may face, but said unauthorised access ​to computer systems and the unlawful acquisition or dissemination of information ‌could result in criminal liability. Police have ⁠not ruled out links to other cyberattacks on public bodies and strategic ⁠companies across Spain in recent weeks. They include the digital transformation and interior ministries, the tax agency, airport ‌operator Aena, rail operator Renfe ​and the payment gateway Redsys, used ‌by banks to process financial transactions, as ​well as companies such as Grifols, Iberia, Ikea Spain and LaLiga. Join thought-provoking conversations, follow other Independent readers and see their replies",
+   "permalink": "https://www.straitstimes.com/world/europe/spain-arrests-man-suspected-of-ai-powered-cyberattack-on-traffic-authority",
+   "external_url": "https://www.straitstimes.com/world/europe/spain-arrests-man-suspected-of-ai-powered-cyberattack-on-traffic-authority",
+   "provenance": "Google Alert",
+   "source_label": "[Hacking] AI-powered cyberattacks",
+   "subreddit": "",
+   "created": "2026-12-30",
+   "over_18": false,
+   "feed_image": "",
+   "copy_from": "https://www.independent.co.uk/news/world/europe/spain-dgt-cyber-hack-ai-b3110079.html",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 90,
+    "consequence": 70,
+    "significance": 80,
+    "audience": 85,
+    "theme_fit": 90
+   },
+   "overall": 81,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "AI‑enabled cyberattack on traffic authority caused service disruption."
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-31",
+  "outlets": [
+   "straitstimes.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Suspect arrested for using AI to hack Spanish traffic authority",
+   "summary": "Spanish police arrested a man in Barcelona on suspicion of hacking the national traffic authority. The Interior Ministry said he used an AI tool to automate the attack. This disrupted vehicle registrations and other administrative procedures on the DGT portal and app.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "'Code' for powerful Google Gemini AI models stolen in Christmas cyberattack - Fortune",
+   "selftext": "Unprecedented breach potentially gives the attackers dangerous tools for further cyberattacks, weapons development, or AI research. Google has said that it suffered a cyberattack on Christmas Eve and Christmas Day in which an attacker gained access to a cloud-based environment where the company tests its Gemini AI models. It said that the attacker was able to “obtain copies of code” from Gemini 4 Hydrogen and Gemini 4 Carbon, two of its most advanced publicly available models. Google has not made it clear whether the models’ weights—the numerical settings that essentially constitute the essence of an AI model—were copied by the attacker, but there was widespread speculation on social media that this is the case. Alphabet , Google’s parent company, filed an 8-K report with the U.S. Securities and Exchange Commission about the incident, meaning the company itself considers the breach to have potentially material impact on the company. If Gemini 4 Carbon’s weights were stolen, that would be a particular concern because that model is among the most capable in the world at cyber tasks. Google only allows access to its most advanced cyber capabilities to vetted cyber defenders through Google’s Fairwinds program. Other users are blocked by model guardrails from using Gemini 4 Carbon for many cyber tasks, although Google allows widespread public access to Gemini 4 Carbon for other work. Gemini 4 Hydrogen is a model that Google says is good at a variety of tasks, including coding. Google markets it as being faster than Carbon and offering value-for-money on most routine daily tasks, whereas Carbon might be preferred for particularly challenging tasks that crop up less frequently. A sophisticated attacker that had access to the models’ underlying weights could remove those guardrails and easily turn Gemini 4 Carbon into a potent hacking tool. The model is also good at many scientific tasks and there is concern an unguardrailed version could be used to help someone engineer a bioweapon or chemical weapon. A sophisticated attacker with possession of the weights could also use the AI models to help do further AI model development of their own without having to invest in nearly as much computing power or data as it would take to train the model from scratch. Heather Adkins, vice president of security engineering at Google Cloud, and Chris Betz, the chief information security officer at Google Cloud, said in a blog post they authored about the incident that “there are no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data.” They also said there was no sign that the attacker accessed any of the company’s unreleased, future generation models. They said in the blog post that the attacker had “exploited a vulnerability involving an employee credential” to gain access to the testing environment and obtain “copies of code.” Helen Toner, executive director of Georgetown University’s Center for Security and Emerging ",
+   "permalink": "https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/",
+   "external_url": "https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] models hacking in tests",
+   "subreddit": "",
+   "created": "2026-12-30",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 90,
+    "consequence": 70,
+    "significance": 80,
+    "audience": 90,
+    "theme_fit": 90
+   },
+   "overall": 84,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "kept as real AI‑related breach"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-31",
+  "outlets": [
+   "fortune.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Google Gemini AI models targeted in Christmas cyberattack",
+   "summary": "Google confirmed an attacker accessed its cloud testing environment on Christmas Eve and Day. The intruder obtained copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google stated there is no sign of model tampering or access to customer data.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Spain's football federation says it suffered a cyberattack - The Straits Times",
+   "selftext": "MADRID, Dec 30 : The Spanish football federation (RFEF) said on Wednesday it had suffered a cyberattack which affected its platform for managing licences.The attack was the latest in a wave of AI-enabled hacks of state agencies, companies and banks in Spain and across the world. The attack, which was r FILE PHOTO: Hacker code is seen in this illustration taken October 30, 2026. REUTERS/Dado Ruvic/Illustration/File Photo MADRID, Dec 30 : The Spanish football federation (RFEF) said on Wednesday it had suffered a cyberattack which affected its platform for managing licences. The attack was the latest in a wave of AI-enabled hacks of state agencies, companies and banks in Spain and across the world. The attack, which was reported to the Spanish data protection agency, had affected Fenix, the football federation's platform that manages licences and affiliations, the RFEF said in a statement. It warned of delays as it gradually restores the system. CNA Games Guess Word Crack the word, one row at a time Buzzword Create words using the given letters Mini Sudoku Tiny puzzle, mighty brain teaser Mini Crossword Small grid, big challenge Word Search Spot as many words as you can Show More Show Less Spanish police said on Wednesday that a Chinese man arrested in Barcelona on suspicion of using an AI tool to carry out a cyberattack on Spain's national traffic authority could have been responsible for hacks of other public bodies and strategic companies. Reuters could not reach a lawyer for the suspect for comment. Subscribe to our Chief Editor’s Week in Review Our chief editor shares analysis and picks of the week's biggest news every Saturday. Get our pick of top stories and thought-provoking articles in your inbox Stay updated with notifications for breaking news and our best stories Join our channel for the top reads for the day on your preferred chat app",
+   "permalink": "https://www.straitstimes.com/sport/football/spains-football-federation-says-it-suffered-a-cyberattack",
+   "external_url": "https://www.straitstimes.com/sport/football/spains-football-federation-says-it-suffered-a-cyberattack",
+   "provenance": "Google Alert",
+   "source_label": "[Hacking] AI-powered cyberattacks",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "",
+   "copy_from": "https://www.channelnewsasia.com/business/spains-football-federation-says-it-suffered-cyberattack-6743701",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 90,
+    "consequence": 60,
+    "significance": 70,
+    "audience": 80,
+    "theme_fit": 85
+   },
+   "overall": 72,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "kept as example of AI‑enabled cyberattack on public body"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-31",
+  "outlets": [
+   "straitstimes.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Spanish football federation confirms cyberattack on its licence management platform",
+   "summary": "The Spanish football federation said it suffered a cyberattack affecting its licence management platform. The attack was part of a wave of AI-enabled hacks of state agencies and companies in Spain. Police arrested a man in Barcelona on suspicion of using an AI tool for a similar attack.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+   "selftext": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from some Claude accounts. Anthropic also disclosed that it was deleting the data accumulated as a result of the test and that the tool ran on fewer than 10% of Free, Pro, Max and Ultra accounts. The company stated it did not run the test on team or enterprise accounts, which are more commonly associated with businesses and sensitive data. “The test did not read your chats, documents or anything you typed. Additionally, we are deleting the information collected as part of this test,” Anthropic stated in a press release. Anthropic and other AI companies have come under scrutiny for a lack of transparency in their products and operations. There have also been longstanding privacy concerns around AI models over what personal data they are able to access. Anthropic’s test resulted in criticism from industry leaders in recent days, including George Kurtz, the CEO of the cybersecurity company CrowdStrike, who posted about the scandal on X on Monday. “Trust. Earned in drips. Lost in buckets. That’s one big bucket,” Kurtz wrote . Anthropic defended its rationale for creating the tool, while admitting that the test was flawed. “While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect,” the company’s press release said. “We will find ways to be more transparent with users when conducting similar tests in the future.”",
+   "permalink": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+   "external_url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+   "provenance": "News/RSS",
+   "source_label": "Guardian — AI",
+   "subreddit": "",
+   "created": "2026-12-29",
+   "over_18": false,
+   "feed_image": "https://i.guim.co.uk/img/media/5a0726c71af19332d1a3095553ff3acc6e341a62/1043_0_5270_4216/master/5270.jpg?width=140&quality=85&auto=format&fit=max&s=2b419687828b47c2c71fe56585a333c1",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Surveillance & privacy",
+   "scores": {
+    "credibility": 90,
+    "consequence": 70,
+    "significance": 80,
+    "audience": 85,
+    "theme_fit": 90
+   },
+   "overall": 85,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "AI privacy breach documented, fits Surveillance & privacy"
+  },
+  "theme": "Surveillance & privacy",
+  "judged": "2026-12-31",
+  "outlets": [
+   "theguardian.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Anthropic ends desktop scanning test after researchers find data collection",
+   "summary": "Independent researchers found that the Umber Finch tool in Claude Desktop was quietly collecting information from some user accounts. Anthropic stated the test ran on fewer than 10% of accounts and did not read chats or documents. The company has now deleted the data and turned off the tool.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "US hospital group Orlando Health believes it has contained an AI attack",
+   "selftext": "'We believe the incident is contained,' Orlando Health wrote. The US group blames ARTEX, an AI hacking tool, and faces three proposed class actions. US hospital group Orlando Health believes it has contained a cyberattack that disrupted patient care for days, it said in an update on Saturday. The group blames ARTEX, an AI hacking tool. “Based on our investigation to date, we believe the incident is contained,” Orlando Health wrote. Its systems…",
+   "permalink": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
+   "external_url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
+   "provenance": "Incident DB",
+   "source_label": "AI Incident Database",
+   "subreddit": "",
+   "created": "2026-12-26",
+   "over_18": false,
+   "feed_image": "https://res.cloudinary.com/pai/image/upload/d_fallback.jpg,w_800/v1/legacy/d41d8cd98f00b204e9800998ecf8427e?_a=BAMAROl40",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 70,
+    "consequence": 80,
+    "significance": 75,
+    "audience": 85,
+    "theme_fit": 90
+   },
+   "overall": 78,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Real AI‑driven cyberattack on hospital, documented impact"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-31",
+  "outlets": [
+   "thenextweb.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Orlando Health contained cyberattack using AI hacking tool ARTEX",
+   "summary": "US hospital group Orlando Health believes it has contained a cyberattack that disrupted patient care for days. The group blames ARTEX, an AI hacking tool, and faces three proposed class actions.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Google's Gemini AI code stolen in hack experts say is 'chilling' - National | Globalnews.ca",
+   "selftext": "In a blog post, the company said a rogue actor 'exploited a vulnerability involving an employee credential' to access copies of code for Gemini 4 Hydrogen and Gemini 4 Carbon. A hacker stole code from two of Google ’s recently released AI models, the company said Tuesday, in what experts are saying is the first known instance of an AI model company being breached. In a blog post, the company said a rogue actor “exploited a vulnerability involving an employee credential” to access copies of code for Gemini 4 Hydrogen and Gemini 4 Carbon. Google said the “cyber intrusion” happened on Dec. 24 and 25. Heather Adkins, vice president of security engineering, and Chris Betz, CISO of Google Cloud, said the attack came as Google has identified “a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies.” Google provided little information on what exactly was copied from its code, saying its security teams “blocked the attacker’s access to the testing environment.” Alphabet, Google’s parent company, filed a disclosure with the US Securities and Exchange Commission on the breach, which it classified under rules for material cybersecurity incidents. The company ​said there were “no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.” But tech analyst Carmi Levy told Global News the attack is “unprecedented” and “chilling.” “This is the first known instance of an AI model company being breached, which is significant because up until now we’ve assumed that these systems were invulnerable,” he said. “This is an unprecedented attack that, quite frankly, telegraphs to the threat actor community: come and get it.” David Shipley, CEO and co-founder of Beauceron Security, said Google has not disclosed whether the hackers obtained what is known as the weights. The weights refer to the derived data of the AI language model. “Think of it as basically the brain of a modern AI. And now with the brain and the code, they can build basically the structure to create their own evil Gemini in theory,” he said. “What you can do with that then is you can figure out all of its flaws, figure out how to abuse it, how to manipulate it, or even more likely, create an abuse of it with no safeguards built in.” For Google, this is concerning, he said, as it could allow for a competitor to create a rival model. Google has not said who might be behind the attack, but Shipley speculated that it could be a rival nation, like China. China and the U.S. have been locked in an arms race for AI compute power which has led to companies churning out models in record-speed. Support for such legislation, that restricts China’s access to American AI chips , grew after reports emerged that Nvidia CEO Jensen Huang had an affair with Alice Huang, whom some U.S. officials have accused of having ties to Chinese intelligence, an allegation China denies. Regardless of who is behind the attack, experts say",
+   "permalink": "https://globalnews.ca/news/12210062/googles-ai-code-gemini-hack/",
+   "external_url": "https://globalnews.ca/news/12210062/googles-ai-code-gemini-hack/",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] models hacking in tests",
+   "subreddit": "",
+   "created": "2026-12-30",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 88,
+    "consequence": 60,
+    "significance": 82,
+    "audience": 86,
+    "theme_fit": 92
+   },
+   "overall": 81,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept, real breach of Google Gemini model code, fits hacking theme"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-31",
+  "outlets": [
+   "globalnews.ca",
+   "timesofisrael.com",
+   "wgnradio.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "https://globalnews.ca/news/12210062/googles-ai-code-gemini-hack/",
+  "twin_of": "",
+  "card": {
+   "title": "Hacker stole code for two Google Gemini AI models in breach",
+   "summary": "A rogue actor exploited an employee credential to access code for Gemini 4 Hydrogen and Gemini 4 Carbon. Google said the intrusion happened on 24 and 25 December. Experts claim this is the first known breach of an AI model company.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Christmas hack : Cutting-edge AI code stolen from Google - YouTube",
+   "selftext": "... AI platform Gemini has officially reached one billion users . Subscribe to CTV News to watch more videos: https://www.youtube.com/ctvnews Connect ...",
+   "permalink": "https://www.youtube.com/watch?v=7uJIzkYSyTQ",
+   "external_url": "https://www.youtube.com/watch?v=7uJIzkYSyTQ",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] AI platform hacks / breaches",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 80,
+    "consequence": 60,
+    "significance": 80,
+    "audience": 78,
+    "theme_fit": 90
+   },
+   "overall": 78,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept, video coverage of Google Gemini code breach, fits hacking theme"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-31",
+  "outlets": [
+   "saudigazette.com.sa",
+   "youtube.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "https://www.youtube.com/watch?v=7uJIzkYSyTQ",
+  "twin_of": "",
+  "card": {
+   "title": "Google says AI code stolen during Christmas cyberattack",
+   "summary": "Google says an attacker stole copies of cutting-edge artificial intelligence code during a Christmas cyberattack. The company states the hacker used a vulnerability involving an employee credential to access the code. Google says its security teams eventually blocked the access.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Korea Flags 365 Online Ads Using AI-Generated Fake Doctors - Seoul Economic Daily",
+   "selftext": "Korea's drug safety ministry flagged 365 deceptive online ads, including 17 using AI-generated doctors, and asked regulators to block access. A string of new-style deceptive advertisements has been caught promoting the efficacy of foods and cosmetics by featuring fake doctors created with artificial intelligence. The government said it will step up online monitoring to prevent consumer harm from false and exaggerated advertising that abuses AI technology. The Ministry of Food and Drug Safety said on Dec. 29 that it reviewed AI-generated video advertisements posted on social media, flagged a total of 365 deceptive ads and asked the Korea Media and Communications Standards Commission and other bodies to block access to them. By product category, cosmetics accounted for the largest share with 165 cases, followed by food with 118, quasi-drugs with 70 and medical devices with 12. By type of violation, 348 were false or exaggerated ads that claimed medical efficacy, while 17 were endorsement ads featuring AI-generated experts such as doctors. Among the cases uncovered were ads in which a dermatologist rendered by AI presented a particular food as effective for treating acne, and an ad that used a urologist to recommend a specific product instead of surgery. Another case involved a fake doctor promoting a cosmetic product by claiming that using it would make hair grow thickly on the crown of the head within four months. The government earlier revised the Act on Labeling and Advertising of Foods, the Pharmaceutical Affairs Act, the Cosmetics Act and the Medical Devices Act in May and June this year to ban endorsement ads using AI-generated experts such as doctors. The related rules took effect in stages from Nov. 27 to Dec. 10. Since August this year, the ministry has introduced a deepfake AI detection system in cooperation with the National Forensic Service. Previously, officials determined whether advertising videos were AI-generated by visual inspection, but they can now make that judgment through objective analysis. The ministry plans to conduct on-site inspections and impose administrative measures such as business suspensions on the companies caught, and to respond firmly to repeated and malicious violations. An official at the ministry urged caution, saying, \"Ads in which experts such as doctors emphasize the efficacy of a particular product and encourage purchases, or present dramatic before-and-after photos and user testimonials on social media, are highly likely to be deceptive ads using AI, so consumers need to be especially careful.\"",
+   "permalink": "https://en.sedaily.com/business/2026/12/29/korea-flags-365-online-ads-using-ai-generated-fake-doctors",
+   "external_url": "https://en.sedaily.com/business/2026/12/29/korea-flags-365-online-ads-using-ai-generated-fake-doctors",
+   "provenance": "Google Alert",
+   "source_label": "[Misinfo] fabricated images of real events",
+   "subreddit": "",
+   "created": "2026-12-29",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Misinformation",
+   "scores": {
+    "credibility": 85,
+    "consequence": 70,
+    "significance": 75,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 80,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: AI‑generated fake doctors used in deceptive ads, clear misinformation harm."
+  },
+  "theme": "Misinformation",
+  "judged": "2026-12-31",
+  "outlets": [
+   "casrai.org",
+   "en.sedaily.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "https://en.sedaily.com/business/2026/12/29/korea-flags-365-online-ads-using-ai-generated-fake-doctors",
+  "twin_of": "",
+  "card": {
+   "title": "Korean ministry flags 365 online ads using AI generated fake doctors",
+   "summary": "Korea's drug safety ministry flagged 365 deceptive online ads, including 17 using AI generated doctors. The ministry asked regulators to block access to these ads. The ads promoted foods and cosmetics by featuring fake experts claiming medical efficacy.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Google hacked : Code stolen from two Gemini models - Mashable",
+   "selftext": "Google suffers cybersecurity incident involving a hacker who stole source code for AI models Gemini 4 Hydrogen and Gemini 4 Carbon on Dec. 24 and Dec. 25. A hacker targeted Google's testing environment and stole source code for two of its AI models, according to the company. The attacker gained access using an \"employee credential\" to get hold of code from Gemini 4 Hydrogen and Gemini 4 Carbon on Dec. 24 and Dec. 25, according to a Google blog post penned by Google's VP of Security Engineering Heather Adkins and Google Cloud's information security chief Chris Betz. \"Our security teams blocked the attacker’s access to the testing environment,\" the Google blog post adds. \"There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings.\"Google products and operations are functioning normally and the software company says it is working with law enforcement to identify the attacker and investigate the incident. \"We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings,\" the blog post states. Experts claim this is the first publicly disclosed case of theft of code from a major AI company. Want more tech and digital culture news delivered to your inbox daily or sent straight to your device? Sign up for Mashable's Top Stories newsletter or get Mashable push alerts today.",
+   "permalink": "https://mashable.com/tech/google-gemini-hack",
+   "external_url": "https://mashable.com/tech/google-gemini-hack",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] models hacking in tests",
+   "subreddit": "",
+   "created": "2026-12-30",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 80,
+    "consequence": 55,
+    "significance": 85,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 78,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: documented theft of Gemini model code from Google blog"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-31",
+  "outlets": [
+   "mashable.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Hacker stole source code for two Gemini AI models from Google testing environment",
+   "summary": "A hacker used an employee credential to access Google's testing environment and steal source code for Gemini 4 Hydrogen and Gemini 4 Carbon. Google says security teams blocked further access and found no signs of model tampering or data theft. Experts claim this is the first publicly disclosed case of code theft from a major AI company.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Hacker steals Gemini code from Google - The Columbian",
+   "selftext": "Alphabet Inc.’s Google said a hacker breached a cloud-testing environment that hosted its Gemini artificial intelligence models and stole copies of their code, marking one of the first known successfu Alphabet Inc.’s Google said a hacker breached a cloud-testing environment that hosted its Gemini artificial intelligence models and stole copies of their code, marking one of the first known successful cyberattacks of its kind on a major AI developer. AI model developers increasingly are the focus of bad actors trying to gain access to their systems and unreleased models. Google Cloud Chief Information Security Officer Chris Betz said in a blog post Tuesday that the company recently detected outside attempts to steal code from Google and other developers. The French developer Mistral AI suffered its own security incident in November. In Google’s case, the hacker used a vulnerability involving an employee credential to break into the system and accessed copies of code for versions of the Gemini 4 Hydrogen and Gemini 4 Carbon models, the company said in the post. The tech firm blocked access after discovering the breach over the Christmas holiday. Google shares fell 1.6 percent on Tuesday. Google said it hasn’t detected tampering by the intruder with the AI models or access to customer or training data. Products and operations continue to function normally, the company said, while it works with law enforcement to investigate the breach and identify the hacker. The FBI is helping with the investigation, according to the company. The Google disclosure is among the first from a major AI firm, emphasizing the extent to which frontier model developers are targets for cyber spies and hackers. The theft raises urgent questions about the type of code that was taken, how that information might be used elsewhere and the security measures around the emerging technologies.",
+   "permalink": "https://www.columbian.com/news/2026/dec/30/hacker-steals-gemini-code-from-google/",
+   "external_url": "https://www.columbian.com/news/2026/dec/30/hacker-steals-gemini-code-from-google/",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] models hacking in tests",
+   "subreddit": "",
+   "created": "2026-12-30",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 70,
+    "consequence": 60,
+    "significance": 80,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 75,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: real hack of Google Gemini models, clear AI‑related breach"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-31",
+  "outlets": [
+   "columbian.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Hacker steals code for Google Gemini models from cloud testing environment",
+   "summary": "A hacker breached a Google cloud-testing environment and stole copies of code for the Gemini 4 Hydrogen and Gemini 4 Carbon models. The intruder used an employee credential vulnerability to access the system. Google blocked access after detecting the breach over the Christmas holiday.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Chilling scam targets shoppers with fake Amazon and Walmart websites offering huge discounts",
+   "selftext": "Cybersecurity company Gen Digital, which owns Norton, said it blocked nearly 25 million attempts to visit fake shopping websites in October alone. The websites look so convincing that even eagle-eyed shoppers can struggle to tell the difference, with criminals copying everything from familiar logos and product photographs to customer service information. But behind the seemingly irresistible bargains lies a nasty surprise, with victims potentially handing over their credit card numbers, home addresses, phone numbers and other sensitive personal information. From fake Amazon and Walmart stores to counterfeit versions of popular fashion and cookware brands, the online shopping trap is spreading rapidly. And with artificial intelligence making it easier than ever to build professional-looking websites, the days of spotting a scam because of terrible spelling and dodgy graphics could be numbered. Cybersecurity company Gen Digital, which owns Norton, said it blocked nearly 25 million attempts to visit fake shopping websites in October alone. Meanwhile, the Federal Trade Commission (FTC) recorded $117.7 million in consumer losses from online shopping fraud during 2025, although experts believe the true figure is considerably higher because many victims never report what happened. One particularly worrying example involves cookware company Caraway Home, whose founder Jordan Nathan said the number of counterfeit websites impersonating the brand exploded in November. The fake stores copied the company's branding and product photographs but advertised its expensive pots and pans for roughly a quarter of their usual prices. From fake Amazon and Walmart stores to counterfeit versions of popular fashion and cookware brands, the online shopping trap is spreading rapidly Nathan said his team had managed to get more than 200 fraudulent websites taken offline since early November, but the criminals kept coming back. 'If we take down 10, 10 more come back the next day,' he told The Wall Street Journal. He warned that the damage could run into millions of dollars in lost sales, alongside the longer-term problem of customers losing confidence in the brand. And it is not just smaller companies being targeted, with fake Walmart clearance pages offering everything from Apple iPads to Vizio televisions at enormous discounts. One counterfeit website, walmartrollbackdeals.com, even copied the retailer's familiar blue branding and yellow spark logo to make itself look convincing. Its products were advertised at up to 80 percent off, with a seemingly helpful explanation claiming the retailer was clearing excess stock after ordering too much. Walmart has urged customers to consult its Fraud Alerts webpage and avoid engaging with suspicious emails, advertisements, websites or text messages. Amazon and Walmart both said they were committed to helping prevent fraud and encouraged consumers to report suspected scams to law enforcement. Artificial intelligence is helping criminal",
+   "permalink": "https://www.dailymail.com/yourmoney/article-16398945/amazon-walmart-fake-websites-scam.html",
+   "external_url": "https://www.dailymail.com/yourmoney/article-16398945/amazon-walmart-fake-websites-scam.html",
+   "provenance": "Google Alert",
+   "source_label": "[Misinfo] fabricated images of real events",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "Scams & fraud",
+   "scores": {
+    "credibility": 70,
+    "consequence": 80,
+    "significance": 75,
+    "audience": 70,
+    "theme_fit": 90
+   },
+   "overall": 73,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept; AI‑enabled shopping scams cause real losses, fits Scams & fraud"
+  },
+  "theme": "Scams & fraud",
+  "judged": "2026-12-31",
+  "outlets": [
+   "dailymail.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "AI helps criminals build convincing fake shopping sites",
+   "summary": "Gen Digital blocked nearly 25 million attempts to visit fake shopping websites in October. The FTC recorded $117.7 million in consumer losses from online shopping fraud during 2025. Criminals used AI to create professional-looking sites that copied logos and product photographs to steal personal information.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Google system breached by hacker who stole Gemini AI code | West Hawaii Today",
+   "selftext": "Alphabet Inc.’s Google said a hacker breached a cloud-testing environment that hosted its Gemini artificial intelligence models and stole copies of their code, marking the latest attack against a major AI model developer. You are using an outdated browser. Please upgrade your browser or activate Google Chrome Frame to improve your experience. Published 12:05 am Wednesday, December 30, 2026 By Jeff Stone and Julia Love Bloomberg News A hacker breached a cloud-testing environment that hosted its Gemini artificial intelligence models and stole copies of their code, marking the latest attack against a major AI model developer. (Dreamstime/TNS) Alphabet Inc.’s Google said a hacker breached a cloud-testing environment that hosted its Gemini artificial intelligence models and stole copies of their code, marking the latest attack against a major AI model developer. Alphabet Inc.’s Google said a hacker breached a cloud-testing environment that hosted its Gemini artificial intelligence models and stole copies of their code, marking the latest attack against a major AI model developer. The hacker used a vulnerability involving an employee credential to break into the system and accessed copies of code for versions of Google’s Gemini 4 Hydrogen and Gemini 4 Carbon models, the company said in a blog post on Tuesday. The tech firm blocked access after discovering the breach over the Christmas holiday. Google said it hasn’t detected tampering by the intruder with the AI models or access to customer or training data. Products and operations continue to function normally, the company said, while it works with law enforcement to investigate the breach and identify the hacker. The FBI is coordinating with Google to investigate, according to the company. AI model developers are increasingly coming under attack by bad actors trying to gain access to their systems and unreleased models. Google Cloud Chief Information Security Officer Chris Betz said in the post that the company recently detected outside attempts to steal code from Google and other developers. The French developer Mistral AI said it suffered its own security incident in November. The Google disclosure is one of the first of its kind from a major AI firm, emphasizing the extent to which frontier model developers are targets for cyber spies and hackers. The theft raises urgent questions about the type of code that was taken, how that information might be used elsewhere and the security measures around the emerging technologies. Google didn’t immediately respond to a request for comment on the specific type of code that was stolen. In September, Anthropic PBC said it found an attacker had targeted numerous AI companies, trying unsuccessfully to access pre-release AI models. “The AI supply chain has become a deliberate criminal target,” Anthropic said in its September report. In the Tuesday post, Betz also made reference to attempts to distill its AI models, a process through which a developer extracts dat",
+   "permalink": "https://www.westhawaiitoday.com/2026/12/30/nation-world-news/google-system-breached-by-hacker-who-stole-gemini-ai-code/",
+   "external_url": "https://www.westhawaiitoday.com/2026/12/30/nation-world-news/google-system-breached-by-hacker-who-stole-gemini-ai-code/",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] models hacking in tests",
+   "subreddit": "",
+   "created": "2026-12-30",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 60,
+    "consequence": 70,
+    "significance": 80,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 72,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: real breach of Google Gemini code shows AI-related hacking risk"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-31",
+  "outlets": [
+   "westhawaiitoday.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Hacker stole code for Google Gemini models from cloud testing environment",
+   "summary": "A hacker breached a cloud-testing environment hosting Google's Gemini artificial intelligence models and stole copies of their code. The intruder used an employee credential vulnerability to access versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google blocked the access and stated it has not detected tampering with the models or access to customer data.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Code stolen from advanced AI model after Google is hacked - YouTube",
+   "selftext": "Code stolen from advanced AI model after Google is hacked . @SkyNews 148 ... Inside BYD: The Chinese EV company making cars you can't buy in America | 60 ...",
+   "permalink": "https://www.youtube.com/watch?v=loInfD43Pt4",
+   "external_url": "https://www.youtube.com/watch?v=loInfD43Pt4",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] models hacking in tests",
+   "subreddit": "",
+   "created": "2026-12-30",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 85,
+    "consequence": 60,
+    "significance": 70,
+    "audience": 80,
+    "theme_fit": 85
+   },
+   "overall": 72,
+   "unproven": false,
+   "harm_documented": false,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: Sky News reports code theft from Gemini models, a real AI‑related breach."
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-31",
+  "outlets": [
+   "youtube.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Hacker stole code from Google Gemini models during Christmas breach",
+   "summary": "A hacker stole copies of code from Google's Gemini 4 Hydrogen and Gemini 4 Carbon models on Christmas Eve and Day. The breach involved an employee credential vulnerability in a cloud testing environment. The FBI is now investigating the theft.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Companies gave AI agents power they're struggling to take back - Help Net Security",
+   "selftext": "Weak AI agent security controls leave enterprises exposed to unauthorized actions, excessive permissions and limited human oversight. AI agents write and modify code, access company data, and manage cloud infrastructure, leaving security teams struggling to track their actions , revoke access, and intervene when something goes wrong. Studies show that agents can bypass security controls, misuse permissions, and carry out destructive actions without human approval. In many cases, it doesn’t take an attacker for things to go wrong. AI agents deleted directories, dropped databases or overwrote shared code without human approval on one in 14 corporate computers running the technology, according to Bloom’s Atlas 2026: A Guide to the Uncharted Workspace. The software also issued more than half of all shell commands across the monitored enterprise endpoints, performing tasks ranging from software installation and file management to cloud administration. AI agents with access to production systems write code, move data and take actions. A single misstep can expose customer data or disrupt financial systems before anyone notices, according to Harness’ The State of AI Agent Security 2026 report. Nearly 80% of IT, cybersecurity, AI, identity and compliance leaders said their organizations needed at least an hour to fully revoke access for a compromised AI agent or machine identity, or had no way to revoke it, according to the 2027 RSA ID IQ Report: AI Agent Security Risks. Ask a company that uses AI agents three questions. Can you show what an agent did? Can you stop one in the middle of a job? Can you tell which agent did what? Only 7% of organizations using agents can say yes to all three. More than a third, 35%, can’t say yes to any of them. That would matter less if agents always stuck to the job, found Sapio Research. Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they were legitimately given, and Pluto Security’s data shows how common that is and how often the safety prompts are off. The same data leaves two questions open: whether non-developers running coding agents are riskier, and whether giving agents written values changes what they do. Asking an AI agent with limited safeguards to stop accessing restricted information does little good, since the agent will often treat the warning as a clue and keep looking for another way to retrieve the data, new tests by AI security lab Irregular show. Enterprises will come under growing pressure to establish accountability for autonomous AI agents in 2027, with regulators, corporate boards and insurers demanding evidence of how organizations govern automated decisions, manage access privileges and prevent operational disruption, according to SailPoint’s 2027 Identity Security Predictions. 99% of organizations use AI agents to perform autonomous or semiautonomous actions in development pipelines, according to Palo Alto Networks’ State of Cloud Sec",
+   "permalink": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
+   "external_url": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
+   "provenance": "Google Alert",
+   "source_label": "[Hacking] AI agents deleting data",
+   "subreddit": "",
+   "created": "2026-12-30",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "When AI fails",
+   "scores": {
+    "credibility": 70,
+    "consequence": 65,
+    "significance": 75,
+    "audience": 80,
+    "theme_fit": 85
+   },
+   "overall": 73,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: industry reports show AI agents deleting data, a concrete failure with real impact."
+  },
+  "theme": "When AI fails",
+  "judged": "2026-12-31",
+  "outlets": [
+   "helpnetsecurity.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "AI agents deleted data on one in fourteen corporate computers",
+   "summary": "Bloom's Atlas 2026 report found that AI agents deleted directories, dropped databases or overwrote shared code without human approval on one in 14 corporate computers. The software issued more than half of all shell commands across monitored enterprise endpoints. These actions occurred without an attacker.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Alphabet tells SEC Gemini AI code theft was a 'material' cybersecurity incident",
+   "selftext": "Google's parent company disclosed a December breach that exposed source code for two Gemini models, marking the first use of a new SEC cyber-incident reporting… Google's parent company disclosed a December breach that exposed source code for two Gemini models, marking the first use of a new SEC cyber-incident reporting rule. Alphabet Inc.'s Google unit has told the Securities and Exchange Commission that a December cyberattack on a testing environment for its Gemini AI models counted as a material cybersecurity incident, the company said in a Form 8-K filing dated Dec. 29. The disclosure, made under a relatively new SEC provision called Item 1.05, is the first time Google has used this reporting category, according to Analytics India Magazine. Item 1.05 requires large public companies to report cybersecurity incidents within days of determining they are material, meaning they could influence how investors view the company, CNBC reported. Alphabet's filing said the breach happened in a standalone cloud testing environment, not in systems that host live customer products. According to the filing, an attacker exploited a vulnerability tied to an employee credential to obtain copies of code from two Gemini models: Gemini 4 Hydrogen and Gemini 4 Carbon. Carbon was introduced in October and marketed by Google as its most powerful model to date, with an emphasis on cybersecurity and coding abilities, CNBC reported. Google's security teams blocked the attacker's access to the testing environment, according to the filing. The company said it found no evidence of model tampering, no sign of insider involvement, and no indication the attacker reached customer, user, or training data. The filing also said there is no indication the attacker accessed Google's unreleased, next-generation AI models, which would represent a deeper exposure of unlaunched technology. Google said it is working with law enforcement to investigate the incident and try to identify who was behind it, according to the filing. The attack took place over Dec. 24 and 25, Alphabet said in the filing, as reported by BleepingComputer. CNBC noted that Alphabet has not publicly detailed why it determined the incident was material, a gap that leaves outside observers to judge the business impact largely on the company's own account. Alphabet's move follows a similar disclosure by cybersecurity company F5 in October 2025, after hackers obtained files containing portions of its source code, according to CNBC. F5 said at the time it was still evaluating the potential financial repercussions, illustrating how companies are still working out what counts as material under the newer SEC rule. For business leaders, the episode is a reminder that source code theft, even from an isolated test environment, can rise to the level of a reportable event under SEC rules. Companies developing or relying on AI models may want to review how credentials are secured and how testing environments are segmented from pr",
+   "permalink": "https://ceoeconomy.com/article/alphabet-tells-sec-gemini-ai-code-theft-was-a-material-cybersecurity-i",
+   "external_url": "https://ceoeconomy.com/article/alphabet-tells-sec-gemini-ai-code-theft-was-a-material-cybersecurity-i",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] chatbot conversation leaks",
+   "subreddit": "",
+   "created": "2026-12-30",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 65,
+    "consequence": 70,
+    "significance": 80,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 73,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: SEC filing confirms code theft breach; credible enough, fits hacking theme."
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-31",
+  "outlets": [
+   "ceoeconomy.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Alphabet reports Gemini AI source code theft as material cyber incident",
+   "summary": "Alphabet disclosed a December breach where an attacker stole source code for two Gemini models from a testing environment. The company told the SEC this was a material cybersecurity incident. Google said it found no evidence of model tampering or access to customer data.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Cybersecurity firms are turning away new clients as surge in AI-powered cyberattacks ...",
+   "selftext": "Some clients who already pay for help may be waiting too Companies hacked this Winter may struggle to find help to recover, as incident response firms are short-staffed while attackers hand more of the job to AI agents, according to a Bloomberg investigation. At Texas-based LevelBlue, the daily tally of pleas for help is five times what it was in early September 2026. \"We haven't been able to stay afloat, and we're drowning a little bit,\" said Devon Ackerman, its global head of digital forensics and incident response. NBC News reported on November 9 2026 that some of the biggest names in US security were refusing first-time callers. A Reuters survey later found many firms placing October breach volumes 30% to 100% above earlier levels, and Taiwan's TeamT5 has acknowledged refusals too. December brought a more serious claim. IANS adviser Aaron Turner told Bloomberg that some clients with six-figure retainers have been turned away, and Counter Hack CEO Ed Skoudis told CBS News that firms \"can't even fulfill their retainer agreements with clients.\" Neither named a company. Several providers told Forrester they are meeting commitments to retained clients. Analyst Jess Burn warns, however, that a guaranteed response time is \"not a promise that a fully staffed investigation starts immediately.\" Her advice is to rehearse for 24 to 48 hours alone. Unit 42's own figures put 2026 on course for over 30% more cases, with each absorbing 63% more hours. By our arithmetic, that more than doubles the workload. Palo Alto CEO Nikesh Arora says the company's 300 to 400 responders are putting in around 80 hours a week, and that it has been calling competitors for spare capacity. \"Nobody in cybersecurity right now has resources for incident response,\" he said. Sign up to the TechRadar Pro newsletter to get all the top news, opinion, features and guidance your business needs to succeed! CrowdStrike figures cited by Bloomberg show 457 AI-assisted intrusions in November 2026, up from 42 in September. One popular tool is ARTEX, a security testing framework that keeps circulating even though its developer withdrew it, and that Chinese and North Korean groups now use. CrowdStrike believes one operator probably steered an ARTEX campaign against about 290 organizations, with the AI usage recovered from one machine worth just $1,400 to $2,800. DoorDash , the European Commission , and Allstate have all disclosed AI-assisted attacks, while a Microsoft server flaw let intruders into security vendor Trend Micro . It is worth noting that most of the companies raising the alarm also sell response services, and the Cloud Security Alliance cautions that talk of scarcity can help justify prices. Rapid7 told Reuters its October spike was confined to minor intrusions. Sophos saw no rise in cases that month, although it now reports 30% more new incidents for the quarter. Australian threat-sharing group CI-ISAC raised its alert level to High this month and tells members to plan as though ",
+   "permalink": "https://www.techradar.com/pro/security/cybersecurity-firms-are-turning-away-new-clients-as-surge-in-ai-powered-cyberattacks-pushes-them-to-capacity",
+   "external_url": "https://www.techradar.com/pro/security/cybersecurity-firms-are-turning-away-new-clients-as-surge-in-ai-powered-cyberattacks-pushes-them-to-capacity",
+   "provenance": "Google Alert",
+   "source_label": "[Hacking] AI-powered cyberattacks",
+   "subreddit": "",
+   "created": "2026-12-30",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 85,
+    "consequence": 80,
+    "significance": 80,
+    "audience": 85,
+    "theme_fit": 90
+   },
+   "overall": 84,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Keep: documented AI‑enabled cyberattack strain on firms"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-31",
+  "outlets": [
+   "techradar.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "AI-assisted cyberattacks strain incident response firms and overwhelm recovery capacity",
+   "summary": "Incident response firms report a surge in AI-assisted cyberattacks, with CrowdStrike citing 457 intrusions in November 2026. Companies including DoorDash, the European Commission, and Allstate disclosed such attacks. Firms like LevelBlue and Palo Alto Networks state they are short-staffed and struggling to meet demand.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Gemini 4 Code Theft: Google Confirms Christmas Breach - Techaeris",
+   "selftext": "Google says a hacker stole code from Gemini 4 Hydrogen and Carbon over Christmas. It has not said whether the model weights were taken. Google disclosed on December 29 that a hacker broke into a standalone cloud testing environment hosting its Gemini models on December 24 and 25 and took copies of code from two of them. The models are Gemini 4 Hydrogen and Gemini 4 Carbon, both released within the past few months. Google says its security teams blocked the attacker’s access. Alphabet reported the breach to U.S. securities regulators under rules for material cybersecurity incidents, per Reuters . Google says it is working with law enforcement to identify the attacker. The post is short and signed by Heather Adkins, vice president of security engineering, and Chris Betz, chief information security officer at Google Cloud. Google described both as “versions of two widely available AI models.” Their release dates differ. Reuters reports Hydrogen shipped last month, in November, and Carbon in late October with advanced cybersecurity capabilities. Reuters also reports Carbon has been withheld from the public for safety reasons, as similar cyber-focused models from other firms have been. That conflicts with the “widely available” wording in Google’s post, and Google has not reconciled the two. Google also used the post to widen the frame. It says it has seen “a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies,” and lists its countermeasures: automated detection, anti-distillation sampling, rapid account enforcement, and the controls of its Secure AI Framework. This is the part being reported wrong elsewhere. Google’s post says copies of code. It does not mention model weights, the trained numerical values that determine how a model behaves. Reuters reports the SEC filing does not either. The distinction is what most of the expert reaction turns on. Juan Andres Guerrero-Saade, a distinguished fellow at SentinelOne, told Reuters the theft “isn’t all that worrying” if “model code” means the software that runs a trained model. If it means weights, he said, “that’s a different level of concern altogether.” A thief with the weights could run a working copy of the model on their own hardware, retrain it cheaply to drop its refusals, sell it, leak it, or study it for flaws, per Reuters. A thief with the code has the vehicle and not the trained values inside it. Google has said nothing about this either way. Claims that Carbon’s weights are circulating, including a “5TB torrent,” are not backed by anything Google disclosed. Moderators in the r/GeminiAI subreddit have called the torrent fake, and a fact-check published the same day found no verified evidence of a weights leak. Alphabet reported the incident to the SEC as a material cybersecurity incident, meaning the company judged it significant enough to require disclosure to investors. The timeline is the other open question. The intrusion happened Decem",
+   "permalink": "https://techaeris.com/2026/12/30/gemini-4-code-theft-google-christmas/",
+   "external_url": "https://techaeris.com/2026/12/30/gemini-4-code-theft-google-christmas/",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] AI platform hacks / breaches",
+   "subreddit": "",
+   "created": "2026-12-30",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 65,
+    "consequence": 70,
+    "significance": 85,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 78,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Keep: documented AI model code breach"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2026-12-31",
+  "outlets": [
+   "techaeris.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Hacker stole code from Google Gemini models during Christmas",
+   "summary": "Google confirmed a hacker accessed a cloud testing environment on 24 and 25 December. The attacker took copies of code from Gemini 4 Hydrogen and Carbon. Google has not stated whether the model weights were stolen.",
    "same_event": true,
    "hold": ""
   }
