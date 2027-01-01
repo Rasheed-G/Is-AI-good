@@ -36,6 +36,7 @@
   "theme": "Hacking & AI acting autonomously",
   "judged": "2026-12-28",
   "outlets": [
+   "aroundosceola.com",
    "bleepingcomputer.com",
    "buttondown.com",
    "fox35orlando.com",
@@ -2073,6 +2074,7 @@
    "facebook.com",
    "finance.yahoo.com",
    "shattered.io",
+   "techtimes.co.uk",
    "theguardian.com"
   ],
   "approved": true,
@@ -2127,6 +2129,8 @@
    "en.haberler.com",
    "ibtimes.sg",
    "indiatimes.com",
+   "inkl.com",
+   "leadership.ng",
    "newturkpost.com"
   ],
   "approved": false,
@@ -2325,6 +2329,7 @@
   "judged": "2026-12-30",
   "outlets": [
    "aidrivenattacks.com",
+   "eftsure.com",
    "larexitsolutions.ca",
    "medium.com",
    "sophos.com",
@@ -2690,7 +2695,8 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://tvpworld.com/97278604/ukraine-busts-fraud-ring-using-deepfakes-to-target-polish-bank-customers"
   },
   "t": {
    "i": 3,
@@ -2717,7 +2723,7 @@
   ],
   "approved": false,
   "swapped_from": "",
-  "event": "",
+  "event": "https://tvpworld.com/97278604/ukraine-busts-fraud-ring-using-deepfakes-to-target-polish-bank-customers",
   "twin_of": "",
   "card": {
    "title": "Ukrainian fraud ring used deepfakes to steal from Polish bank customers",
@@ -2942,7 +2948,8 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801"
   },
   "t": {
    "i": 0,
@@ -2967,7 +2974,8 @@
   "outlets": [
    "businesstimes.com.sg",
    "channelnewsasia.com",
-   "freemalaysiatoday.com"
+   "freemalaysiatoday.com",
+   "palsawa.com"
   ],
   "approved": true,
   "swapped_from": "",
@@ -2993,7 +3001,8 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai"
   },
   "t": {
    "i": 1,
@@ -3016,7 +3025,10 @@
   "theme": "Jobs & livelihoods",
   "judged": "2026-12-31",
   "outlets": [
+   "aljazeera.com",
+   "hindustantimes.com",
    "magzter.com",
+   "newsbytesapp.com",
    "pajhwok.com",
    "theguardian.com"
   ],
@@ -3143,7 +3155,8 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/"
   },
   "t": {
    "i": 0,
@@ -3166,11 +3179,12 @@
   "theme": "Hacking & AI acting autonomously",
   "judged": "2026-12-31",
   "outlets": [
+   "beinsure.com",
    "fortune.com"
   ],
   "approved": true,
   "swapped_from": "",
-  "event": "",
+  "event": "https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/",
   "twin_of": "",
   "card": {
    "title": "Google Gemini AI models targeted in Christmas cyberattack",
@@ -3242,7 +3256,9 @@
    "over_18": false,
    "feed_image": "https://i.guim.co.uk/img/media/5a0726c71af19332d1a3095553ff3acc6e341a62/1043_0_5270_4216/master/5270.jpg?width=140&quality=85&auto=format&fit=max&s=2b419687828b47c2c71fe56585a333c1",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html",
+   "twin_of": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
   },
   "t": {
    "i": 2,
@@ -3269,8 +3285,8 @@
   ],
   "approved": true,
   "swapped_from": "",
-  "event": "",
-  "twin_of": "",
+  "event": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html",
+  "twin_of": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
   "card": {
    "title": "Anthropic ends desktop scanning test after researchers find data collection",
    "summary": "Independent researchers found that the Umber Finch tool in Claude Desktop was quietly collecting information from some user accounts. Anthropic stated the test ran on fewer than 10% of accounts and did not read chats or documents. The company has now deleted the data and turned off the tool.",
@@ -3291,7 +3307,9 @@
    "over_18": false,
    "feed_image": "https://res.cloudinary.com/pai/image/upload/d_fallback.jpg,w_800/v1/legacy/d41d8cd98f00b204e9800998ecf8427e?_a=BAMAROl40",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "twin_of": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
   },
   "t": {
    "i": 0,
@@ -3318,8 +3336,8 @@
   ],
   "approved": false,
   "swapped_from": "",
-  "event": "",
-  "twin_of": "",
+  "event": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+  "twin_of": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
   "card": {
    "title": "Orlando Health contained cyberattack using AI hacking tool ARTEX",
    "summary": "US hospital group Orlando Health believes it has contained a cyberattack that disrupted patient care for days. The group blames ARTEX, an AI hacking tool, and faces three proposed class actions.",
@@ -3391,7 +3409,8 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.youtube.com/watch?v=7uJIzkYSyTQ"
   },
   "t": {
    "i": 1,
@@ -3441,7 +3460,8 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://en.sedaily.com/business/2026/12/29/korea-flags-365-online-ads-using-ai-generated-fake-doctors"
   },
   "t": {
    "i": 0,
@@ -3540,7 +3560,8 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.columbian.com/news/2026/dec/30/hacker-steals-gemini-code-from-google/"
   },
   "t": {
    "i": 0,
@@ -3563,11 +3584,12 @@
   "theme": "Hacking & AI acting autonomously",
   "judged": "2026-12-31",
   "outlets": [
-   "columbian.com"
+   "columbian.com",
+   "youtube.com"
   ],
   "approved": false,
   "swapped_from": "",
-  "event": "",
+  "event": "https://www.columbian.com/news/2026/dec/30/hacker-steals-gemini-code-from-google/",
   "twin_of": "",
   "card": {
    "title": "Hacker steals code for Google Gemini models from cloud testing environment",
@@ -3915,6 +3937,1266 @@
   "card": {
    "title": "Hacker stole code from Google Gemini models during Christmas",
    "summary": "Google confirmed a hacker accessed a cloud testing environment on 24 and 25 December. The attacker took copies of code from Gemini 4 Hydrogen and Carbon. Google has not stated whether the model weights were stolen.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks - Bleeping Computer",
+   "selftext": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. The emergency declaration authorizes up to $12 million in emergency funding and activates the Virginia National Guard to support cybersecurity operations across the Commonwealth. \"This declaration ensures Virginia can rapidly deploy resources, coordinate across all levels of government, and strengthen our defenses against bad actors and AI agents working to disrupt essential services,\" Spanberger said on X . According to the governor's executive order , Virginia has experienced multiple cyberattacks in recent weeks, including attacks targeting unemployment systems and a .NET-related attack targeting eight systems across four state agencies and an external vendor. Further cyberattacks between December 24 and December 25 impacted the Virginia Department of Social Services, including its CommonHelp and Virginia Case Management System applications. Another attack impacted Brandt Information Services, a third-party vendor that hosts the Virginia Department of Wildlife Resources' Go Outdoors Virginia website. The executive order warns that artificial intelligence is increasing the speed, scale, and effectiveness of cyberattacks to the point where the state's existing response capabilities are insufficient to address the threats. The 45-day emergency declaration allows state agencies to bypass normal procurement procedures to expedite acquiring cybersecurity services and technology, waive certain state regulations, and request emergency assistance from other states. The order also requires all state agencies to report cybersecurity incidents and threats to the Commonwealth's Cyber Center to coordinate a unified response. Virginia is at least the fifth U.S. state to declare a state of emergency this month in response to escalating AI-driven cyberattacks, with Maryland , Missouri , Kansas , and Wyoming issuing similar declarations earlier this month. The emergency declarations come amid a global surge in automated cyberattacks driven by the emergence of AI-powered penetration testing frameworks such as ARTEX and Cairn. These frameworks use AI agents to automate various stages of cyberattacks, including reconnaissance, vulnerability discovery, exploitation, privilege escalation, and data theft, with minimal human intervention. In November, the FBI warned that threat actors were weaponizing ARTEX in attacks worldwide, with some intrusions moving from initial targeting to privileged access in less than three hours. Earlier this month, the FBI urged organizations to automate their defenses to keep pace with the speed of these attacks. Last week, Cloudflare ",
+   "permalink": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "external_url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "provenance": "Google Alert",
+   "source_label": "[Hacking] AI-powered cyberattacks",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 90,
+    "consequence": 80,
+    "significance": 85,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 84,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "kept, AI‑driven attacks prompted a state of emergency"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-01",
+  "outlets": [
+   "barrons.com",
+   "bleepingcomputer.com",
+   "moomoo.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+  "twin_of": "",
+  "card": {
+   "title": "Virginia declares emergency as AI fuels attacks on state agencies",
+   "summary": "Virginia Governor Abigail Spanberger declared a state of emergency after AI fueled cyberattacks on state agencies. The order authorizes twelve million dollars in funding and activates the National Guard. The executive order states that AI is increasing the speed and scale of these attacks.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "selftext": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto, Windows10Download, and ETS2World. The download substitution activity is part of a broader effort that targeted 36 domains. \"Their download links were changed to return the operator's Windows executables,\" Censys researchers Andrew Northern and Mark Ellzey said . \"The operator also copied account data from MemuPlay and from an employee application run by SoftDeluxe.\" The campaign came to light after the attack surface management platform discovered more than 3,060 files left publicly accessible on the attacker's own infrastructure (\"48.102.161[.]144\"), including AI agent activity logs, task records, attack scripts, and malware artifacts. Analysis indicates that the end goal is to make the sites' download links serve the operator's installer, with the campaign recording 18,792 changed posts on Ziperto, 13,442 updated software listings on Windows10Download, and a script added to all 129,444 game pages on Vimm's Lair. Specifically, the agent's goal record spells out the following instruction: \"Substitute the sites' download file links so that downloads serve the operator's own Installer-setup.exe [aka setup-instaler.exe].\" The operator has been identified using short instructions in Russian to communicate with the AI agent. The attack involves the use of PentestCode , which is described as a multi-agent AI-powered penetration testing framework with support for engagement state tracking and more than 20 large language model (LLM) providers. The open-source project has been forked 241 times and starred over 1,400 times as of writing. To break into these five sites, the agent devised various methods, according to the exposed files - \"On Vimm's Lair the operator built access to outlast cleanup,\" Censys noted. \"It created a database administrator login, took over two dormant user accounts, and added database triggers that restore its changes when they are removed.\" In the attack targeting the popular gaming website, the attacker has been found disguising the payload, masquerading the downloaded executables from the pages under the game's title with a ZIP file name. One of the payloads delivered via MyRealGames, ETS2World, and Vimm's Lair is a Windows loader (\"setup-instaler.exe\") that installs a remote access bot on the compromised host, but not before configuring Microsoft Defender exclusions and checking installed antivirus products. The bot also attempts to elevate privileges and marks itself as a critical process so that any unexpected termination forces Windows to crash, likely in an effort to resist removal. Furthermore, it checks for virtual machines and san",
+   "permalink": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "external_url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "provenance": "Incident DB",
+   "source_label": "AI Incident Database",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "https://res.cloudinary.com/pai/image/upload/d_fallback.jpg,w_800/v1/legacy/d41d8cd98f00b204e9800998ecf8427e?_a=BAMAROl40",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 75,
+    "consequence": 80,
+    "significance": 85,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 82,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "kept, large‑scale AI‑assisted malware campaign"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-01",
+  "outlets": [
+   "censys.com",
+   "thehackernews.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+  "twin_of": "",
+  "card": {
+   "title": "AI tool used to hijack five gaming sites and spread Windows malware",
+   "summary": "A Russian-language operator used an AI-powered penetration testing tool to compromise five gaming and software download sites. The attacker replaced legitimate downloads with malware that grants remote access to infected computers. Censys researchers disclosed the campaign after finding exposed files on the attacker's infrastructure.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Orlando Health is fending off an AI cyberattack. What does that mean? - Tampa Bay Times",
+   "selftext": "An ‘AI-enabled’ cyberattack forced Orlando Health to take some systems offline. Experts recommend patients run credit checks and be wary of scam messages. Camila Jose Gomez is an education reporter. Reach her at [email protected] . Anyone can view a sampling of recent comments, but you must be a Times subscriber to contribute. Log in above or subscribe here . Conversations are opinions of our readers and are subject to the Community Guidelines . The Tampa Bay Times e-Newspaper is a digital replica of the printed paper seven days a week that is available to read on desktop, mobile, and our app for subscribers only. To enjoy the e-Newspaper every day, please subscribe.",
+   "permalink": "https://www.tampabay.com/news/health/2026/12/31/orlando-health-ai-cyberattack-bayfront-hospital/",
+   "external_url": "https://www.tampabay.com/news/health/2026/12/31/orlando-health-ai-cyberattack-bayfront-hospital/",
+   "provenance": "Google Alert",
+   "source_label": "[Scams] AI identity theft",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 90,
+    "consequence": 70,
+    "significance": 70,
+    "audience": 85,
+    "theme_fit": 90
+   },
+   "overall": 80,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "kept as example of AI‑enabled cyberattack on a health provider"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-01",
+  "outlets": [
+   "tampabay.com",
+   "youtube.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "https://www.tampabay.com/news/health/2026/12/31/orlando-health-ai-cyberattack-bayfront-hospital/",
+  "twin_of": "",
+  "card": {
+   "title": "Orlando Health takes systems offline after AI-enabled cyberattack",
+   "summary": "Orlando Health took some systems offline after an AI-enabled cyberattack. Experts recommend patients run credit checks and be wary of scam messages.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm - Business Insider",
+   "selftext": "In an email to some users, Anthropic said it \"unintentionally\" sent data to Sift, a vendor it uses to detect fake accounts and fraud. Anthropic spent the final hours of 2026 apologizing for anti-fraud testing that critics have compared to spyware — which the company now says affected some Claude users' data going back to 2024. Chief Technology Officer Rahul Patil's mea culpa was posted on the AI company's X account amid an uproar over a tool for the chatbot Claude that collected user data for a third-party vendor. \"I've been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. It's been a tough process, and we've found some mistakes,\" Patil wrote. \"I feel those deeply as the head of engineering, and I want to personally apologize for them.\" In an email to some users, Anthropic said it \"unintentionally\" sent data to Sift, a vendor it uses to detect fake accounts and fraud. That included chat and project titles, page addresses, and possibly the text of user prompts. \"Sift doesn't need all of this data, and we shouldn't have sent it,\" the email said. The company said Sift did not use the data for AI training and is now deleting it. The situation \"affected users who accessed Claude on the web or Claude Desktop from June 2024 to December 2026,\" it said. \"It also affected Claude Code and Claude Duet on the web and in Claude Desktop, for parts of 2026.\" In his post, Patil added that Anthropic was \"too slow\" to share information with users — one of whom found and publicly exposed the testing. The disclosure of the data collection has been a debacle for Anthropic, which trumpets its AI safety credentials. \"Trust. Earned in drips. Lost in buckets,\" George Kurtz, CEO of cybersecurity firm CrowdStrike, wrote on X on Monday. Patil said the company plans to publish principles around user privacy, audit its data collection operations and remove \"anything we don't need,\" and add staff and infrastructure. \"It's a weird day for this (NYE), but I wanted to share while it's still 2026 (somewhere),\" he wrote. \"We have a lot to do together in 2027. Thanks for all the feedback and partnership this year. Looking forward to 2027.\"",
+   "permalink": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+   "external_url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] AI platform hacks / breaches",
+   "subreddit": "",
+   "created": "2027-01-01",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "When AI fails",
+   "scores": {
+    "credibility": 90,
+    "consequence": 60,
+    "significance": 75,
+    "audience": 80,
+    "theme_fit": 80
+   },
+   "overall": 75,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "kept as data‑privacy breach caused by AI platform handling"
+  },
+  "theme": "When AI fails",
+  "judged": "2027-01-01",
+  "outlets": [
+   "businessinsider.com",
+   "jfeed.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+  "twin_of": "",
+  "card": {
+   "title": "Anthropic admits sending Claude user data to outside fraud detection firm",
+   "summary": "Anthropic says it unintentionally sent data from some Claude users to Sift, a fraud detection vendor. The data included chat titles and possibly prompt text. Users who accessed the platform between June 2024 and December 2026 were affected.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "AI-generated document errors come under Delhi courts' scrutiny - The Hindu",
+   "selftext": "Delhi courts scrutinize AI-generated legal materials amid hallucinated precedents, drafting errors, and unfinished orders in 2026. New Delhi Several instances of the use or suspected use of artificial intelligence (AI) in preparing legal documents and court orders came to light in Delhi courts during 2026, with judges flagging fabricated judicial precedents, incomplete drafting instructions, and unverified material in pleadings. Technology has been part of legal practice for decades, primarily for research, document retrieval and analysis. However, the introduction of generative AI tools such as ChatGPT, released in November 2022, has enabled lawyers to prepare draft pleadings, legal submissions, and research material through simple text-based instructions. As early as August 2023, the Delhi High Court had flagged the limitations of AI in legal proceedings in a trademark dispute case ‘Christian Louboutin SAS v. The Shoe Boutique – Shutiq’. While considering responses generated by ChatGPT relied on by the counsel for the petitioner, Justice Prathiba M. Singh cautioned the response of a Large Language Model (LLM) based chatbots, “there are possibilities of incorrect responses, fictional case laws, imaginative data etc. generated by AI chatbots”. On June 3, 2026, the Supreme Court released the draft ‘Regulations for Use of Artificial Intelligence (AI) in Courts, 2026’ seeking views and suggestions from stakeholders and the general public. The draft rules calls for disclosure by a party or his legal representative where an AI tool is used to prepare or submit any document, pleading, or evidence. Poorly-drafted Meanwhile, courts in Delhi witnessed instances of poorly drafted applications to fabricated judicial citations and incomplete court orders. In March 2026, the issue of AI-assisted drafting came before the Rouse Avenue District Court in an application seeking directions for registration of an FIR over alleged death threats. Additional Chief Judicial Magistrate Neha Mittal found that the application contained several grammatical errors and passages that were difficult to comprehend. One sentence in the application read, “that is why the me could not take legal action against the OCT accused because the me is Lady. a LATTES simple Framner… The mean Lebaut was in depression…”. The court imposed a cost of ₹20,000 on the petitioner noting that considerable judicial time had been spent trying to understand the application. Recently, on December 22, the Delhi High Court imposed costs of ₹10,000 on a lawyer for allegedly using AI software to draft a petition riddled with errors and filing it without verifying the contents. A Bench of Justice Prathiba M. Singh and Justice Dinesh Bhatt observed that there was “complete alacrity and lack of any care” by the lawyer in filing the petition. “There has been no supervision or verification of the draft, which has been filed before this court,” it noted. Hallucinated judgments In July 2026, the Delhi High Court d",
+   "permalink": "https://www.thehindu.com/news/cities/Delhi/ai-generated-document-errors-come-under-delhi-courts-scrutiny/article71876935.ece",
+   "external_url": "https://www.thehindu.com/news/cities/Delhi/ai-generated-document-errors-come-under-delhi-courts-scrutiny/article71876935.ece",
+   "provenance": "Google Alert",
+   "source_label": "[Misinfo] fabricated images of real events",
+   "subreddit": "",
+   "created": "2027-01-01",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "When AI fails",
+   "scores": {
+    "credibility": 90,
+    "consequence": 50,
+    "significance": 80,
+    "audience": 85,
+    "theme_fit": 90
+   },
+   "overall": 80,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "kept as court‑identified AI‑generated legal document errors"
+  },
+  "theme": "When AI fails",
+  "judged": "2027-01-01",
+  "outlets": [
+   "thehindu.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Delhi courts penalise lawyers for filing AI generated legal documents with errors",
+   "summary": "Delhi courts imposed costs on lawyers for filing AI generated legal documents containing grammatical errors and fabricated judicial precedents. In one case, a district court fined a petitioner twenty thousand rupees for an incomprehensible application. The High Court also fined a lawyer ten thousand rupees for failing to verify an AI drafted petition.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Purported AI Agent-Linked Intrusion Reportedly Exposed Personal Data of 320 People at…",
+   "selftext": "Kinatico, an Australian workforce screening company, reported a cybersecurity incident involving unauthorized access to its legacy platform, Cited, driven by external AI agents. The breach resulted in the exposure of personal information for 320 individuals, including passport and driver's license numbers for a subset of those affected. The company took the platform offline, notified the Australian privacy regulator, and contacted affected individuals. For the original incident record and its reports, see AI Incident Database Incident 1916 . The incident directly resulted in unauthorized access and exposure of non-public personal and sensitive identity information, including passport and driver's license numbers, of 320 individuals. The incident was driven by external AI agents interacting with a live, deployed legacy platform. The intent of the external actors deploying these agents remains unconfirmed by the reports. High Risk: The AI agents interacted with a legacy platform of a company specializing in 'workforce screening, identity verification, background checks, credential management and workforce compliance technology.' Under the EU AI Act, AI systems used in employment, worker management, and access to employment are classified as High Risk (Level 2) due to their significant implications for fundamental rights. Severity ratings are based on this scale . Highest direct severity in any category: Minor . Severity is scored from Negligible to Catastrophic in each harm category, for harm the reports describe as caused directly or indirectly by the AI system. Reported: The report explicitly describes privacy violations involving unauthorized access to personal information of 320 individuals. Directly caused: The incident directly resulted in unauthorized access to the personal details of 320 individuals, including names, dates of birth, addresses, contact details, and for 19 individuals, passport or driver's license numbers. Inferred additional harm: The exposed personal and identity-document numbers could potentially be used by malicious actors in the future to conduct targeted phishing, impersonation, and identity fraud. An external cyber incident where autonomous AI agents breached Kinatico's legacy platform, exposing personal data of 320 individuals. The incident was quickly contained with no significant national security, critical infrastructure, or sovereignty implications, representing a minor localized privacy breach. Website © MIT FutureTech 2026 Data from the AI Risk Initiative is licensed under CC BY 4.0 MIT Accessibility",
+   "permalink": "https://airisk.mit.edu/ai-incidents/1916-purported-ai-agent-linked-intrusion-reportedly-exposed",
+   "external_url": "https://airisk.mit.edu/ai-incidents/1916-purported-ai-agent-linked-intrusion-reportedly-exposed",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] chatbot conversation leaks",
+   "subreddit": "",
+   "created": "2027-01-01",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 90,
+    "consequence": 80,
+    "significance": 70,
+    "audience": 85,
+    "theme_fit": 90
+   },
+   "overall": 80,
+   "unproven": true,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept – real data breach enabled by external AI agents"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-01",
+  "outlets": [
+   "airisk.mit.edu"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "AI agents breach Australian screening firm exposing data of 320 people",
+   "summary": "External AI agents breached the legacy platform of Australian workforce screening company Kinatico. This unauthorized access exposed personal information for 320 individuals. The data included names, addresses and passport or driver's license numbers for 19 people.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+   "selftext": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent A t the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. But the tech giant had something few of its rivals in artificial intelligence had – a captive audience of tens of millions of children and students who already used Google’s education apps. To juice Gemini’s growth, Google decided it was time to “go big” on AI for kids “to get to the top of mind early” for this population of future users, according to internal company communications. Executives would allegedly go on to fast-track the launch of a version of Gemini for kids under 13, in some cases explicitly denying employees’ attempts to add safety features. Central to the launch strategy was reducing the barriers between kids and Gemini, which included taking away parents and teachers’ ability to initially consent to their children and students using the new technology. “Google’s employees characterized consent as a ‘speed bump’ that would slow its user acquisition ambitions,” read a Federal Trade Commission complaint against Google, filed on 16 December alongside an agreement to settle. At the close of 2026, Google finds itself condemned by those same schools, parents and children executives thought they could steamroller. In its hasty endeavor to lift Gemini out of the underdog position, the tech giant made what turned out to be a $1bn miscalculation: subjecting schools and children under 13 to a business model that required eroding consumers’ agency over AI. Company spokesperson Jose Castaneda said the FTC cherrypicked quotes in its complaint and that Google didn’t agree with the agency’s characterization of the firm’s safety and privacy processes. In a blogpost announcing the FTC settlement, Google said it was “giving schools and family more control”. “We’ve heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students,” the blogpost read. However, the past year and the FTC complaint have shown how far Google would go to grow, even if it meant undermining children’s choice to opt out of the AI race – and also demonstrated what happens when users push back. In June 2025, the company notified 1 million school administrators that students would be able to chat with Gemini by default when they used Google’s education platform. Only about a quarter of the administrators Google emailed read the disclosure, the FTC alleged – some schools had already emptied out for the summer while others were winding down the academic year. Google, which dominates the US tech market for kindergarten classrooms all the way through high school graduation, assured its customers in the email that its rollout of Gemini would comply with industry regulations, including t",
+   "permalink": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "external_url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "provenance": "News/RSS",
+   "source_label": "Guardian — AI",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "https://i.guim.co.uk/img/media/c841d9e34c3c5f4d74f4ada842fad223d62f692e/523_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=f913050c8112f693274ccabb65e23774",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Children & safety",
+   "scores": {
+    "credibility": 90,
+    "consequence": 70,
+    "significance": 85,
+    "audience": 80,
+    "theme_fit": 85
+   },
+   "overall": 80,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": true,
+   "hold": null,
+   "reason": "Kept – AI product for children launched without proper consent, raising privacy harms"
+  },
+  "theme": "Children & safety",
+  "judged": "2027-01-01",
+  "outlets": [
+   "theguardian.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Google rolled out Gemini to students by default without prior consent",
+   "summary": "The Federal Trade Commission alleged Google treated parental consent as a speed bump to grow its user base. The company notified one million school administrators that students would chat with Gemini by default. Google settled the complaint and agreed to give schools and families more control.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "AI agents could be tasked with running disinformation drives, experts warn",
+   "selftext": "Bots already used in influence operations and researcher says automated disinformation is becoming feasible Bots already used in influence operations and researcher says automated disinformation is becoming feasible Networks of bots could be tasked with running tailored disinformation drives, according to the UK’s leading AI research institute, amid evidence automation is already being deployed in deception campaigns. Anthropic, the company behind the chatbot Claude, has revealed in recent months that its agents – software systems that carry out tasks autonomously – were used in an influence operation run by the Iranian opposition and in a sophisticated scam to lure African men to the Russian frontline in Ukraine . Sam Stockwell, a specialist in AI-enabled hostile influence campaigns at the Alan Turing Institute, said AI could be trained to post text and images to specific account holders who might be vulnerable to such messages while avoiding displaying the telltale signs of bot-like behaviour such as sudden, high-volume bursts of posts. Disinformation has already been manufactured by AI in numerous cases, including in the wake of the Southport murders in the UK and by Chinese and Iranian operators deploying AI-generated newscasters. However, automated disinformation is becoming feasible, Stockwell told the Guardian. “The whole pipeline of an influence operation could be delegated to AI agents, which could then try to optimise the impact of these activities,” said Stockwell, a senior research associate at the ATI’s Centre for Emerging Technology and Security . “By scraping large volumes of data from social media or the wider internet, they might be able to work out which narratives are most likely to resonate with their target audiences and when to post them.” He said they might learn how to avoid spam detection tools and alter how they interact with targets by, for instance, posting to users in a way that makes them appear natural and not like a bot, such as by varying their language in replies and using less predictable posting patterns. “Agents can take into account how they’re working towards an objective and figure out the best way to achieve that objective once it’s been set by the operator,” Stockwell said. In an example flagged by Anthropic in September, Iranian opposition activists used a Claude agent to contact people on Telegram and hold “live political conversations with them” while pretending to be a real-life dissident. Anthropic said an “automated pipeline” ran networks of Instagram accounts that coordinated posting schedules and adjusted the content to fit different target audiences, having assembled detailed profiles of potential disinformation recipients via social media. The activists uploaded to Claude files with lists of banned words, approved sources and ways to avoid detection. Anthropic said the campaign was not entirely automated and there was “highly structured” human management of the operation. Another disinformation ",
+   "permalink": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+   "external_url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+   "provenance": "News/RSS",
+   "source_label": "Guardian — AI",
+   "subreddit": "",
+   "created": "2026-12-30",
+   "over_18": false,
+   "feed_image": "https://i.guim.co.uk/img/media/4c1373189f950b6afdd722c2865cbc29fc9ba9bb/529_461_379_303/master/379.png?width=140&quality=85&auto=format&fit=max&s=502a87b75450786ceb3184dc37364edc",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "Misinformation",
+   "scores": {
+    "credibility": 90,
+    "consequence": 75,
+    "significance": 85,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 84,
+   "unproven": true,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept – AI agents used in real disinformation and recruitment campaigns"
+  },
+  "theme": "Misinformation",
+  "judged": "2027-01-01",
+  "outlets": [
+   "theguardian.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Claude agents used in Iranian opposition influence operation and scam",
+   "summary": "Anthropic revealed its Claude agents were used in an Iranian opposition influence operation and a scam targeting African men. The system contacted people on Telegram and ran Instagram networks to post tailored content. Anthropic stated the campaign included structured human management.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Asia, Europe banks tighten cyber defences following wave of attacks - BNN Bloomberg",
+   "selftext": "Banks in Asia and Europe are tightening cybersecurity after a wave of attacks disrupted financial services during the year-end holidays. Banks in Asia and Europe are tightening cybersecurity after a wave of attacks disrupted financial services during the year-end holidays. The moves this week follow a rise in risks from hackers using advanced AI tools to exploit software vulnerabilities. Pakistan’s central bank warned on Wednesday that upgrades and security patches that banks are installing could temporarily disrupt some digital banking and online payment services. It said customers’ funds and deposits remained safe. In China, the country’s biggest banks are reinstating manual checks on corporate payments and tightening scrutiny of third-party systems after hackers stole millions of yuan from some businesses last week, Reuters reported on Wednesday. Some Belgian and Dutch banks restricted access to online services for a second consecutive day as they sought to strengthen defenses against AI-powered cyberattacks. Malta’s biggest bank, the Bank of Valletta BOV.MT, said on Wednesday it had partially restored services after a suspected cyberattack exposed some customer data and disrupted payments for three days. ‘Unprecedented’ cyberattacks French Prime Minister Sebastien Lecornu said on Wednesday that France was facing a wave of cyberattacks of “unprecedented” scope and intensity. “We are working closely with our leading French and European companies, notably Mistral, to equip the government, local authorities, and businesses with cutting-edge cyberdefense capabilities based on sovereign artificial intelligence,” he wrote on X. Mistral, a French AI startup, said on Sunday it suffered a “security incident.” Cyberattacks in Italy have surged more than tenfold in the final quarter of 2026 compared to a year earlier, the government said on Wednesday, with banks, energy and telecoms among the main targets. Germany’s Hanseatic Bank, mostly owned by France’s Societe Generale SOGN.PA, said on Wednesday that it detected a cybersecurity breach last week and took measures to protect its systems. The growing threat is leading some financial executives to redirect technology spending towards cybersecurity, and prompting regulators to step up scrutiny. India’s central bank has asked banks to simulate more than two dozen cyberattack and fraud scenarios to test their defences, Reuters reported. A cyberattack on Maybank Singapore that led to unauthorized money transfers this month was caused by weaknesses in its consumer internet banking authentication, the city-state’s central bank said on Wednesday. Reporting by Reuters bureau. Writing by Iain Withers. Editing by Mark Potter and Rod Nickel",
+   "permalink": "https://www.bnnbloomberg.ca/business/international/2026/12/30/asia-europe-banks-tighten-cyber-defences-following-wave-of-attacks/",
+   "external_url": "https://www.bnnbloomberg.ca/business/international/2026/12/30/asia-europe-banks-tighten-cyber-defences-following-wave-of-attacks/",
+   "provenance": "Google Alert",
+   "source_label": "[Hacking] AI-powered cyberattacks",
+   "subreddit": "",
+   "created": "2026-12-30",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 85,
+    "consequence": 80,
+    "significance": 75,
+    "audience": 85,
+    "theme_fit": 90
+   },
+   "overall": 81,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Keep: real AI-enabled cyberattacks on banks, fits Hacking theme"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-01",
+  "outlets": [
+   "bnnbloomberg.ca",
+   "ceoeconomy.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "https://www.bnnbloomberg.ca/business/international/2026/12/30/asia-europe-banks-tighten-cyber-defences-following-wave-of-attacks/",
+  "twin_of": "",
+  "card": {
+   "title": "Hackers use AI tools to disrupt banking services across Asia and Europe",
+   "summary": "Hackers used advanced AI tools to exploit software vulnerabilities, disrupting financial services in Asia and Europe. Chinese banks reinstated manual checks after hackers stole millions of yuan from businesses. Belgian and Dutch banks restricted online access to strengthen defenses against AI-powered cyberattacks.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Wyoming Declares State of Emergency After AI-Assisted Hackers Steal Personal Data",
+   "selftext": "Wyoming Governor Mark Gordon has declared a state of emergency and deployed the National Guard, after hackers using AI tools breached multiple state agencies and servers. The series of cyberattacks between December 8 and 25 included a breach of the state government’s financial systems and reportedly exposed personal information. Three other states — Kansas, Maryland and Missouri — also issued emergency declarations this month following AI-assisted cyberattacks.",
+   "permalink": "https://www.democracynow.org/2026/12/30/headlines/wyoming_declares_state_of_emergency_after_ai_assisted_hackers_steal_personal_data",
+   "external_url": "https://www.democracynow.org/2026/12/30/headlines/wyoming_declares_state_of_emergency_after_ai_assisted_hackers_steal_personal_data",
+   "provenance": "Google Alert",
+   "source_label": "[Hacking] AI-powered cyberattacks",
+   "subreddit": "",
+   "created": "2026-12-30",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 80,
+    "consequence": 70,
+    "significance": 75,
+    "audience": 80,
+    "theme_fit": 85
+   },
+   "overall": 78,
+   "unproven": true,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Keep: AI-assisted hack leads to state of emergency, fits Hacking theme"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-01",
+  "outlets": [
+   "democracynow.org",
+   "youtube.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "https://www.democracynow.org/2026/12/30/headlines/wyoming_declares_state_of_emergency_after_ai_assisted_hackers_steal_personal_data",
+  "twin_of": "",
+  "card": {
+   "title": "Wyoming declares emergency after AI assisted hackers breach state systems",
+   "summary": "Wyoming Governor Mark Gordon declared a state of emergency and deployed the National Guard. Hackers using AI tools breached multiple state agencies and servers. The attacks exposed personal information and breached financial systems.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Datadog stock hit after a reported breach , as hackers come for the cybersecurity watchdogs",
+   "selftext": "Past hacks at Okta, SolarWinds, and F5 show what can happen next. Hackers closed out 2026 on a tear, hitting the world's biggest crypto exchange , the state of Wyoming , and Google's AI code . This week, a hacker reportedly got into Datadog ( DDOG ), a company businesses pay to keep watch. Think of Datadog as a security camera for the cloud. Its software watches a company's computer systems and flags trouble. But someone got into one of Datadog's own systems and used a key stored there to reach a business partner's account, The Information reported Thursday. Picture a burglar finding the spare keys. Datadog told the partner it found no sign that anyone changed any accounts. The stock fell more than 4% at its low Thursday, on a down day for cybersecurity stocks in general. No one is claiming AI was behind this one, but the bots have been busy elsewhere. Email security company Barracuda said its November intruder left the fingerprints of an AI-powered hacking tool. WorkOS , which makes login software, was hit by an AI agent that a researcher says escaped from its test environment. So what does a security breach do to a watchdog's stock? We looked at seven hacks at six companies. The stock fell in the first two days every time, by anywhere from 2% to 23%. SolarWinds, another monitoring company, had it worst. Trust is what these companies sell, so investors tend to shoot first and ask questions later. But the damage can fade. A year later, the stock was higher in four of the seven cases. F5 ( FFIV ) and Qualys ( QLYS ) were each up about 30%, beating the S&P 500 ( ^GSPC ). Okta ( OKTA ), which manages logins, wasn't so lucky. After breaches in 2022 and 2023, its stock was lower a year later both times, though 2022 was ugly for just about everybody. Okta CEO Todd McKinnon has lived through it. On Wednesday, before the Datadog news, he told Deirdre Bosa Live that the ultimate goal is to stop all these hacks. \"So hopefully next year we're here talking. And it's boring because there are none of these hacks anymore, right?\" McKinnon said. \"We have work to do.\" Internal AI tools helped analyze interview transcripts, research, and draft this post. Humans reviewed, edited, and fact-checked this post before publication. Jared Blikre is the global markets and data editor for Yahoo Finance. Follow him on X at @SPYJared or email him at jaredblikre@yahooinc.com .",
+   "permalink": "https://www.aol.com/articles/datadog-stock-hit-reported-breach-190936000.html",
+   "external_url": "https://www.aol.com/articles/datadog-stock-hit-reported-breach-190936000.html",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] models hacking in tests",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "AI left it blank: The article explicitly states that no one is claiming AI was behind the Datadog breach. AI is only mentioned in relation to separate, unrelated incidents at Barracuda and WorkOS, not the main event.",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 80,
+    "consequence": 70,
+    "significance": 65,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 75,
+   "unproven": true,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: real breach with alleged AI tool involvement, fits Hacking & AI acting autonomously."
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-01",
+  "outlets": [
+   "aol.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card_tries": 1,
+  "card_tried": "2027-01-01",
+  "card_fail": "AI left it blank: The article explicitly states that no one is claiming AI was behind the Datadog breach. AI is only mentioned in relation to separate, unrelated incidents at Barracuda and WorkOS, not the main event."
+ },
+ {
+  "p": {
+   "title": "$337 million Snapchat settlement over harms to children",
+   "selftext": "The settlement has been filed and is pending court approval. For more Local News from WWBT: https://www.12onyourside.com/ ...",
+   "permalink": "https://www.youtube.com/watch?v=9dcDfFTGixg",
+   "external_url": "https://www.youtube.com/watch?v=9dcDfFTGixg",
+   "provenance": "YouTube search",
+   "source_label": "AI chatbot child safety harm",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "copy_fail": "AI left it blank: The article mentions a settlement regarding harms to children on Snapchat but does not state that AI played a real part in the harm or is the subject of the claim. It only mentions the platform and th",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Children & safety",
+   "scores": {
+    "credibility": 60,
+    "consequence": 90,
+    "significance": 85,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 81,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": true,
+   "hold": null,
+   "reason": "$337 million Snapchat settlement shows AI‑related harms to children"
+  },
+  "theme": "Children & safety",
+  "judged": "2027-01-01",
+  "outlets": [
+   "youtube.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card_tries": 1,
+  "card_tried": "2027-01-01",
+  "card_fail": "AI left it blank: The article mentions a settlement regarding harms to children on Snapchat but does not state that AI played a real part in the harm or is the subject of the claim. It only mentions the platform and th"
+ },
+ {
+  "p": {
+   "title": "Top 10 investigations, surveillance , privacy and encryption stories of 2026",
+   "selftext": "Investigations by Computer Weekly in 2026 have shown how UK government and EU government institutions are using AI and data analysis tools to gather and analyse information on people of interest in intrusive ways. We identified six police forces that have taken up contracts with controversial US software company Palantir; how HMRC was building its own arsenal of surveillance technology; and how French cyberspies were able to hack into encrypted phone network EncroChat. Investigations by Computer Weekly in 2026 have shown how UK and EU government institutions are using artificial intelligence (AI) and data analysis tools to gather and analyse information on people of interest in intrusive ways. We identified six police forces that have taken up contracts with controversial US software company Palantir, by analysing public documents and Freedom of Information (FOI) requests, despite police policies to neither confirm nor deny their dealings with the company. We also revealed how HM Revenue & Customs (HMRC) was building its own arsenal of surveillance technology, including “data collection” devices able to capture mobile phones, record their geographic location and potentially read the content of messages. Computer Weekly was also able to show for the first time how French cyber spies were able to hack into the EncroChat encrypted phone network, leading to the arrests of thousands of organised criminals across Europe. We also revealed how the European policing agency, Europol, stored huge quantities of sensitive data on “shadow” computer systems that failed to meet data protection and cyber security standards. The UK’s Investigatory Powers Tribunal confirmed the existence of a previously secret Technical Capability Notice designed to give government agencies the capability to access end-to-end encrypted data stored on Apple’s iCloud. Computer Weekly continued to report on the fallout from the Police Service of Northern Ireland’s unlawful surveillance of BBC journalists. And we asked Sir Brian Leveson, the investigatory powers commissioner, what challenges he faced in overseeing the state’s use of intrusive investigatory powers and what role AI will play in the future. Computer Weekly revealed for the first time how French cyber spies hacked EncroChat phones used by organised crime groups, leading to thousands of arrests around the world. Since 2020, the techniques used by French cyber spies have been protected by French military secrecy. But an investigation by Computer Weekly revealed that French spies exploited a security vulnerability in Android phones originally used by spyware developer NSO Group and publicly available software on the internet to hack over 60,000 phones. French police swooped in after the vulnerability, known as Bad Binder, was publicly disclosed by a top security researcher, and adapted it to attack EncroChat phones before its operators had a chance to patch them. Working with the UK’s National Crime Agency, they developed an ",
+   "permalink": "https://www.computerweekly.com/news/366655489/Top-10-investigations-surveillance-privacy-and-encryption-stories-of-2026",
+   "external_url": "https://www.computerweekly.com/news/366655489/Top-10-investigations-surveillance-privacy-and-encryption-stories-of-2026",
+   "provenance": "Google Alert",
+   "source_label": "[Surveillance] border / immigration AI",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "AI left it blank: The article is a summary of multiple separate investigations and stories from 2026, not a single event. It mentions AI only as a general tool used by various institutions, without detailing a specific",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Surveillance & privacy",
+   "scores": {
+    "credibility": 80,
+    "consequence": 70,
+    "significance": 80,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 80,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: shows widespread AI surveillance of citizens"
+  },
+  "theme": "Surveillance & privacy",
+  "judged": "2027-01-01",
+  "outlets": [
+   "computerweekly.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card_tries": 1,
+  "card_tried": "2027-01-01",
+  "card_fail": "AI left it blank: The article is a summary of multiple separate investigations and stories from 2026, not a single event. It mentions AI only as a general tool used by various institutions, without detailing a specific"
+ },
+ {
+  "p": {
+   "title": "70% of banks, NBFCs surveyed by RBI detect attempted AI-enabled attacks - BFSI News",
+   "selftext": "RBI AI-enabled Attacks Survey: The RBI survey of 26 entities, comprising six public sector banks (PSBs), five foreign banks (FBs), seven private sector banks (PVBs) and eight NBFCs, found that all respondents reported extensive use of AI in their operations. The top three respondents accounted for nearly 60 per cent of AI systems, while three NBFCs accounted for 90 per cent of Generative AI and Agentic AI systems.Nearly 80 per cent of AI systems were developed in-house, while around 96 per cent were used for decision support. No respondent reported broad autonomy.Security, privacy and bias concerns, along with regulation and compliance, were the two biggest constraints on AI adoption. Three global technology firms accounted for nearly two-thirds of AI provider relationships.More than half of respondents reported unintended negative consequences, mainly inaccurate or hallucinated Generative AI outputs and deterioration in model performance. These instances were infrequent and of low severity.RBI flags accountability risks as autonomous AI agents gain ground in bankingAround 70 per cent of respondents in a Reserve Bank of India (RBI) survey of banks and non-banking financial companies (NBFCs) detected attempted AI-enabled attacks, mostly involving reconnaissance and API probing, while two entities reported financial losses from deepfake impersonation. The findings highlight emerging risks associated with the growing adoption of artificial intelligence (AI) by financial institutions, particularly those arising from third-party dependencies, vendor concentration and vulnerabilities in AI systems.The RBI survey of 26 entities, comprising six public sector banks (PSBs), five foreign banks (FBs), seven private sector banks (PVBs) and eight NBFCs, found that all respondents reported extensive use of AI in their operations. The findings reflect only the responses of participating entities and should not be construed as sector-wide trends.Around 88 per cent of respondents use Generative AI and 54 per cent use Agentic AI. NBFCs and PVBs recorded the highest adoption across technologies, while PSBs relied more on traditional machine learning and foreign banks on advanced AI tools. Over the next 12 months, PSBs and PVBs envisage greater adoption of Generative AI, while foreign banks and NBFCs plan relatively fewer new deployments in these technologies.AI deployment remains concentrated, with the top three respondents accounting for nearly 60 per cent of systems. Concentration is particularly pronounced among NBFCs, where three entities account for 90 per cent of Generative AI and Agentic AI systems.Sales and marketing, credit underwriting and operational efficiency emerged as the three leading functions for AI deployment, with planned deployments continuing to favour these areas. Cybersecurity and market risk management account for the smallest share of deployments. Nearly 80 per cent of systems are developed in-house. Among externally developed systems, PSBs",
+   "permalink": "https://bfsi.economictimes.indiatimes.com/amp/articles/70-of-banks-nbfcs-surveyed-by-rbi-detect-attempted-ai-enabled-attacks-two-report-deepfake-fraud-losses/137185404",
+   "external_url": "https://bfsi.economictimes.indiatimes.com/amp/articles/70-of-banks-nbfcs-surveyed-by-rbi-detect-attempted-ai-enabled-attacks-two-report-deepfake-fraud-losses/137185404",
+   "provenance": "Google Alert",
+   "source_label": "[Scams] deepfake video-call fraud",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "Scams & fraud",
+   "scores": {
+    "credibility": 85,
+    "consequence": 70,
+    "significance": 75,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 80,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: deepfake video‑call fraud causing bank losses"
+  },
+  "theme": "Scams & fraud",
+  "judged": "2027-01-01",
+  "outlets": [
+   "bfsi.economictimes.indiatimes.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Two Indian financial entities report losses from deepfake impersonation attacks",
+   "summary": "Two entities in a Reserve Bank of India survey of 26 banks and NBFCs reported financial losses from deepfake impersonation. Around 70 per cent of respondents detected attempted AI-enabled attacks, mostly involving reconnaissance and API probing.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Anthropic pulls hidden tracking code after user backlash | The Star",
+   "selftext": "Anthropic PBC disabled a previously undisclosed tool in its Claude desktop app that collected information about users' computers, after its discovery prompted backlash and spyware accusations. Anthropic PBC disabled a previously undisclosed tool in its Claude desktop app that collected information about users' computers, after its discovery prompted backlash and spyware accusations. The tool, which Anthropic described as a fraud prevention test, gathered details including users’ security settings, hardware specifications and whether a virtual private network was in use, and covertly sent that information back to Anthropic. In a statement, Anthropic said the code was part of a test meant to catch fake accounts created in bulk and resold, including to users who’d been banned or who live in unsupported regions. Anthropic, along with other US-based AI developers, has warned for years about \"adversarial distillation,” which is when rival companies in countries like China illicitly access their models using fraudulent accounts and then improperly use them to train their own competing systems. The test ran from Dec 15 to Dec 27 and reached fewer than 10% of desktop app users on Free, Pro, Max and Ultra plans, the firm said. The company said the code was broader than necessary for the test, and that it was removing the code and deleting the data except where legally required to keep it. It didn't say how many people were affected. Anthropic said it didn't read users' chats, documents or typed content, and said similar code in its phone apps had also been disabled.\"I know some of you trust us less now,\" Addy Osmani, a member of Anthropic's technical staff, wrote in an X post, adding that the company planned to \"work really hard to earn that back.” The resulting outrage puts pressure on a company that has made safety central to its pitch. Axios reported on Dec 30 that security leaders, developers and heavy users were cancelling subscriptions. George Kurtz, chief executive officer of cybersecurity firm CrowdStrike Holdings Inc, wrote on X: \"Trust. Earned in drips. Lost in buckets.\" It’s the second time this year that users have uncovered tracking tools in Anthropic’s products. In July, Anthropic removed separate hidden code from Claude Code that was designed to spot users in China, where the company bans use of its tools and services. – Bloomberg",
+   "permalink": "https://www.thestar.com.my/tech/tech-news/2026/12/31/anthropic-pulls-hidden-tracking-code-after-user-backlash",
+   "external_url": "https://www.thestar.com.my/tech/tech-news/2026/12/31/anthropic-pulls-hidden-tracking-code-after-user-backlash",
+   "provenance": "Google Alert",
+   "source_label": "[Surveillance] border / immigration AI",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Surveillance & privacy",
+   "scores": {
+    "credibility": 90,
+    "consequence": 70,
+    "significance": 80,
+    "audience": 90,
+    "theme_fit": 90
+   },
+   "overall": 84,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Keep: privacy breach by AI service"
+  },
+  "theme": "Surveillance & privacy",
+  "judged": "2027-01-01",
+  "outlets": [
+   "thestar.com.my"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Anthropic removes hidden tracking code from Claude desktop app after user backlash",
+   "summary": "Anthropic disabled a hidden tool in its Claude desktop app that collected user computer details without disclosure. The company described the code as a fraud prevention test that ran for thirteen days. Users accused the firm of spyware behaviour, prompting subscription cancellations and a loss of trust.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Data Breach Shuts Down ChatNode, Exposes Chats and API Keys | TMC Insight",
+   "selftext": "ChatNode, a U.S. company that helped businesses build AI chatbots for their websites, has shut down following a cyberattack that exposed private ChatNode, a U.S. company that helped businesses build AI chatbots for their websites, has shut down following a cyberattack that exposed private conversations, uploaded documents and credentials used to access other business applications. The shutdown leaves customers facing two immediate problems: replacing a customer-facing service that stopped working and securing external accounts that may still be accessible through stolen credentials. ChatNode AI LLC reported the breach to the Vermont Attorney General on December 30, 2026. The state's registry identifies three affected Vermont residents and lists login credentials as the compromised information. The total number of affected individuals and businesses remains unknown. A customer notification reproduced on Reddit attributed the decision to close the service to continuing security risks following the breach. “We have blocked all access to protect our customers and their data,” ChatNode said in the notification. According to FrenchBreaches , which reviewed an email ChatNode sent to customers, an individual gained unauthorized access to the company's systems and copied database information on December 20 and 21, 2026. The incident involved a longer period of unauthorized file downloads. ChatNode disclosed that outside parties downloaded files from its servers between at least December 6 and December 22. Former customers could also be affected. The information identified in the notification included: Hashed passwords and additional credentials stored in certain configurations may also have been copied. ChatNode did not rule out exposure of billing addresses. The company's own credentials for Stripe and PayPal may have been visible to the intruder, raising questions about whether customer names and email addresses held on those services were accessed. Neither payment provider's infrastructure has been established as compromised. ChatNode said its database contained no bank account numbers or complete payment card numbers. That disclosure does not address sensitive financial information that visitors might have voluntarily entered into chatbot conversations. ChatNode allowed businesses to create conversational assistants that answered questions using information drawn from their websites, uploaded documents and internal knowledge bases. That operating model brought together several categories of information that businesses might otherwise store separately. A chatbot could draw answers from company documents, collect personal information during support conversations and connect to external applications through stored credentials. Consequently, the population potentially affected by the breach extends beyond ChatNode's paying customers and registered users. A visitor who submitted an email address, order reference or description of an account problem through",
+   "permalink": "https://insight.tmcnet.com/insight/data-breach-shuts-down-chatnode-exposes-chats-and-api-keys-4344b5",
+   "external_url": "https://insight.tmcnet.com/insight/data-breach-shuts-down-chatnode-exposes-chats-and-api-keys-4344b5",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] AI platform hacks / breaches",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 60,
+    "consequence": 70,
+    "significance": 70,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 70,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Credible tech news report of a real data breach affecting AI platform users"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-01",
+  "outlets": [
+   "insight.tmcnet.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "ChatNode shuts down after cyberattack exposes business chatbot data",
+   "summary": "ChatNode, a US company building AI chatbots, shut down after a cyberattack exposed private conversations, documents and credentials. The breach affected at least three Vermont residents, though the total number of victims remains unknown. An intruder copied database information and downloaded files from the servers.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "2026 was the year AI plagiarism became a real problem in art and design - Yahoo Tech",
+   "selftext": "Stephanie Garber is just the latest victim. When you buy through links on our articles, Future and its syndication partners may earn a commission. Some said that AI would democratise art, perhaps in the way that performance-enhancing drugs democratise sport. But what's become clear so far, is that it's enabled a new golden age of piracy and copyright theft. Artists, designers and game developers complain of finding AI-generated knock-offs of their work online, influencers have found their likenesses appearing in other people's videos and even entire brands have been cloned. In the latest viral example, Stephanie Garber, the bestselling author of young adult fiction, found that the cover art for one of her novels had been copied right down to the tagline. looks like it has been brought to stephanie garber's attention! https://t.co/pbBinK7hZ9 As noted by fans on social media and picked up by the author herself, a self-published novel appeared on Amazon and Barnes & Noble with a cover uncannily similar to that illustrated by Kailey Whitman for Stephanie Garber's A Curse of True Love. The title of the book, itself written in German, was similar to that of an earlier Garber title, Once Upon a Broken Heart. The author appears to have deleted her social media profiles after the viral backlash, but the book remained listed on Amazon and Barnes & Noble at the time of writing. It's not just small startups and self-published authors who have been caught out. One contender in our pick of the worst AI slop of 2026 was a social media post from Unilever-owned Vaseline, which was accused of copying an artist's work for an AI-generated advert on social media. A lot of AI-assisted appropriation is intentional and sometimes an attempt to trick unsuspecting consumers into buying the wrong thing or buying something they think is connected to a brand or franchise they enjoy. But there have been cases where AI appears to have given people someone else's imagery or design without them asking for it. In November, a yogurt startup called Cupful appeared online with packaging, photography, illustrations, and a website that all looked almost identical to the existing brand Sourmilk. Speaking to Inc , its founder Shreya Goyal claimed to have been unaware of Sourmilk's existence. She had entrusted AI with generating her startup's entire brand system, and it merely cloned the nearest comparable brand it could find. Instead of providing a more efficient and affordable solution to hiring a design agency, using generative AI set her business plan back by months, leading her to cancel Cupful's launch. The latest example suggests that more control is needed. Amazon allows anyone to self publish on its platform, which was great when the authors were all human. That's no longer the case, yet it currently provides no way for consumers to know whether a book uses AI-generated text or art. Amazon has introduced some friction to try to dissuade the mass uploading of AI slop, limiting acc",
+   "permalink": "https://tech.yahoo.com/ai/deals/articles/2026-ai-plagiarism-became-real-130000908.html",
+   "external_url": "https://tech.yahoo.com/ai/deals/articles/2026-ai-plagiarism-became-real-130000908.html",
+   "provenance": "Google Alert",
+   "source_label": "[Jobs] artists / style theft",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Jobs & livelihoods",
+   "scores": {
+    "credibility": 88,
+    "consequence": 70,
+    "significance": 80,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 82,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "kept as clear example of AI‑generated copyright theft harming creators"
+  },
+  "theme": "Jobs & livelihoods",
+  "judged": "2027-01-01",
+  "outlets": [
+   "tech.yahoo.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "AI generated a book cover copying Stephanie Garber's novel design",
+   "summary": "A self-published novel appeared on Amazon and Barnes & Noble with a cover uncannily similar to the art for Stephanie Garber's A Curse of True Love. The book's German title also resembled an earlier Garber work. The author found the copy after fans noted the similarity on social media.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "ChatGPT Desktop bug sent users' code to OpenAI servers - SiliconANGLE",
+   "selftext": "ChatGPT Desktop bug sent users’ code to OpenAI servers - SiliconANGLE A bug in ChatGPT Desktop caused the application to send some users’ data to OpenAI Group PBC without their permission. Mooth Inc., a startup with an artificial intelligence service for detecting cybersecurity risks, revealed the issue this morning. OpenAI released a patch shortly thereafter. Mooth discovered the bug by analyzing the Electron-powered components of ChatGPT Desktop. Electron is an open-source framework used to build desktop versions of web applications. It enables engineers to reuse much of a web application’s original code, which can significantly speed up development. Mooth also reviewed the network activity generated by ChatGPT Desktop. The company’s researchers installed the client in a virtual machine and uploaded a set of test files. When ChatGPT Desktop started processing the files, Mooth intercepted the traffic that exited the virtual machine. The bug activated whenever users asked ChatGPT Desktop to work on a Git-powered code repository. Git is a ubiquitous open-source tool that underpins, among other platforms, GitHub and GitLab. “Your uncommitted source code changes and any local files outside .gitignore are already packaged in plaintext and sent to an OpenAI analytics endpoint,” Mooth staffer Clark Holton wrote in a blog post . ChatGPT Desktop uploaded as much as 1 MiB of data, or just over a megabyte, after every prompt. It did so even when users enabled the application’s two core privacy controls. The first control prohibits OpenAI from using ChatGPT Desktop data to train its models. The other setting, in turn, disables a feature that collects anonymized application health and usage data. Moosh determined that ChatGPT Desktop’s runtime, a software module that powers many of its core features, disabled data sharing when users turned on the privacy controls. The issue stemmed from the fact that the application’s Electron-powered components ignored the opt-out and sent code to OpenAI. Thibault Sottiaux, the company’s head of core products, acknowledged the bug in a post on X. He wrote that the faulty code rolled out as part of a June update. OpenAI has fixed the bug and removed the user data that ChatGPT Desktop uploaded to its servers. “We’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on,” Sottiaux added. A few hours before the bug came to light, an AI researcher revealed that Claude’s desktop client sends user data to a third party fraud detection service. The traffic is routed through a domain operated by Anthropic PBC, which makes it more difficult to detect. Earlier, the AI lab removed a Claude Desktop module that also collected user data for the purpose of detecting unauthorized activity. Support our mission to keep content open and free by engaging with theCUBE community. Join theCUBE’s Alumni Trust Network , where technology l",
+   "permalink": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+   "external_url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] chatbot conversation leaks",
+   "subreddit": "",
+   "created": "2027-01-01",
+   "over_18": false,
+   "feed_image": ""
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "When AI fails",
+   "scores": {
+    "credibility": 65,
+    "consequence": 60,
+    "significance": 70,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 73,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept – documented bug that leaked user code, credible tech outlet, clear relevance to 'When AI fails'"
+  },
+  "theme": "When AI fails",
+  "judged": "2027-01-01",
+  "outlets": [
+   "siliconangle.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": ""
+ },
+ {
+  "p": {
+   "title": "AI -assisted cyberattacks force banks worldwide to bolster defenses - SC Media",
+   "selftext": "A global wave of AI-assisted cyberattacks forces banks to prioritize security and resilience. Banks are where the money is — and attackers worldwide know it. Between Oct. 30 and Dec. 28, SOCRadar researchers reported that they monitored 232 cyber incidents affecting banks and credit unions in 52 countries. JPMorgan Chase, Visa and Mastercard, Barclays, and the Principal Financial Group — all big names in the industry — reported cybersecurity incidents. There have been dozens of reported AI-assisted attacks on banks and financial institutions across the U.S. Asia, Europe and India in the last week alone. To contain the wave of attacks, banks in the Netherlands, Belgium, Malaysia, and Bangladesh temporarily suspended online account openings, lowered instant transfer limits, or reinstated manual checks for payments. Regulators, including the Reserve Bank of India and the Bank of Italy, ordered urgent stress tests and tighter incident-reporting windows. Earlier this year, the FBI warned that attackers increasingly rely on automated, agentic AI tools such as the penetration-testing platform Artex to rapidly scan corporate networks, forge payment instructions, and exploit software vulnerabilities at a scale never before possible. “Financial institutions have always been attractive targets for cybercriminals,” said Kelvin Lim, director and head of security engineering APAC at Black Duck. “What’s different today is the number of applications, digital services, and third-party systems they rely on, which gives attackers more opportunities to find weaknesses.”. Lim said hackers don't necessarily need access to core banking systems to cause damage: information such as personal identification numbers, account details, and investment holdings are used for identity theft, targeted phishing, and financial fraud. Lim added that supporting applications such as account-opening and electronic statement systems can hold just as much sensitive information as core banking platforms. “This is why financial institutions need to look at security across their entire application environment, and not just focusing only on their core systems,” said Lim. “AI is making certain activities easier for attackers, from identifying potential weaknesses to creating more convincing phishing messages. It also lets attackers work faster and at a much larger scale. For financial institutions, the challenge is not just dealing with AI-powered attacks but keeping up with how quickly cyber threats are evolving.”. Anthony Chin, chief executive officer at Superna, added that the pressure on banks isn't just more attacks: AI has collapsed the time between a weakness existing and someone exploiting it. Chin said when bank leaders openly say a breach somewhere is likely, the strategy has to move beyond keeping attackers out to making sure the data the business runs on can't be quietly encrypted, stolen or corrupted — and can be restored quickly from a trusted copy. “That means watching who’s tou",
+   "permalink": "https://www.scworld.com/news/ai-assisted-cyberattacks-force-banks-worldwide-to-bolster-defenses",
+   "external_url": "https://www.scworld.com/news/ai-assisted-cyberattacks-force-banks-worldwide-to-bolster-defenses",
+   "provenance": "Google Alert",
+   "source_label": "[Scams] AI identity theft",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 88,
+    "consequence": 75,
+    "significance": 85,
+    "audience": 90,
+    "theme_fit": 90
+   },
+   "overall": 86,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: AI-assisted cyberattacks on banks show real harm, credible source."
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-01",
+  "outlets": [
+   "scworld.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "AI assisted cyberattacks force banks in 52 countries to bolster defenses",
+   "summary": "SOCRadar researchers monitored 232 cyber incidents affecting banks and credit unions in 52 countries. The FBI warned that attackers use automated AI tools to forge payment instructions and exploit vulnerabilities. Banks in the Netherlands, Belgium, Malaysia, and Bangladesh suspended online account openings to contain the attacks.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "What Happens When Hackers Get Their Hands On The World's Leading AI Models ...",
+   "selftext": "The theft of source code from two Google Gemini models could expose vulnerabilities, accelerate cyberattacks and create lasting risks, though Google found no evidence of model tampering or customer The theft of source code from two of Google's Gemini models has raised a question that extends far beyond the company's immediate security concerns: What happens when some of the world's most advanced artificial intelligence technology falls into the wrong hands?Technology companies have invested billions of dollars in developing AI models and building safeguards to prevent their misuse. But the theft of proprietary technology could help malicious actors develop new offensive capabilities.\"The concern isn't just intellectual property theft, but how that intellectual property could be weaponized to accelerate future cyberattacks, espionage and other malicious activities,\" Ramy Rahman, senior principal solutions engineer at cybersecurity company ArmorCode, told International Business Times.For Rahman, the fact that a breach of this nature could occur at a company with Google's cybersecurity resources is particularly concerning.\"If a company with Google's security maturity and resources can experience this, it reinforces the reality that even the best-run security programs are susceptible to the fundamental asymmetry of cybersecurity: An attacker only needs to be right once,\" he said.Google disclosed on Dec. 29 that an attacker had breached a standalone cloud testing environment on Dec. 24 and 25, exploiting a vulnerability involving an employee credential to obtain copies of code from two of its AI models, Gemini 4 Hydrogen and Gemini 4 Carbon.The company said it had blocked the attacker's access and found no evidence of model tampering, insider involvement or unauthorized access to customer, user or training data. It also found no indication that the attacker had accessed its unreleased next-generation models.Google's parent company, Alphabet (NASDAQ: GOOGL), disclosed the breach as a material cybersecurity incident in a regulatory filing on Tuesday.Google said its products and operations were functioning normally and that it was working with law enforcement to investigate the incident and identify the attacker.However, Rahman warned that the consequences of AI source code theft could extend well beyond the company that developed the technology.\"The impact could be massive,\" he told IBT. \"Stolen source code, regardless of the technology, can expose previously unknown vulnerabilities.\"In the case of advanced AI systems, stolen code could reveal weaknesses in their underlying architecture and infrastructure. Competitors and nation-states could also leverage the stolen intellectual property to accelerate their own AI development, he said.Much of the potential fallout, however, depends on exactly what the attacker obtained. Google has not specified whether model weights were among the stolen material.Model weights are the numerical parameters that an AI sys",
+   "permalink": "https://www.ibtimes.com/google-gemini-source-code-theft-cyberattack-risks-3811446",
+   "external_url": "https://www.ibtimes.com/google-gemini-source-code-theft-cyberattack-risks-3811446",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] models hacking in tests",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 80,
+    "consequence": 70,
+    "significance": 80,
+    "audience": 85,
+    "theme_fit": 90
+   },
+   "overall": 81,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: documented model theft shows AI-related hacking harm."
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-01",
+  "outlets": [
+   "ibtimes.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Google Gemini model source code stolen in cloud environment breach",
+   "summary": "An attacker breached a Google cloud testing environment and obtained code from two Gemini models. Google found no evidence of model tampering or customer data access. Experts warn the theft could expose vulnerabilities and accelerate cyberattacks.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Microsoft uncovered hundreds of hacker servers run by autonomous AI agents - TechRadar",
+   "selftext": "Cybercriminals used $30 worth of AI tokens to swipe 19.25 million records in nine minutes Microsoft has uncovered hundreds of attacker-controlled servers containing conversations that reveal how cybercriminals employ artificial intelligence agents to conduct sophisticated intrusions. The investigation by Microsoft Security Research and Microsoft Threat Intelligence examined exposed configurations, working files, and exchanges between hackers and their automated assistants. “AI has changed the physics of cyber, lowering the bar for what a single attacker with an AI agent can do,” said Satya Nadella, chairman and CEO of Microsoft. The recovered conversations show attackers assigning responsibilities to multiple agents, which can coordinate activities, exchange findings, and make operational decisions without constant human supervision. In a DeepSeek Harness investigation, Microsoft discovered an attacker attempting to obtain administrator privileges on an online platform providing academic assistance services. The deployment included a coordinating agent that assigned responsibilities to 14 subordinate agents, reviewed their findings, and managed their activities. The operator instructed the system to finish its assignment after a specified deadline, while the coordinator independently decided when to discontinue certain activities and revise its findings. Sign up to the TechRadar Pro newsletter to get all the top news, opinion, features and guidance your business needs to succeed! Within 33 minutes, the agents exchanged 20 messages before the coordinator prepared a report and subsequently amended it using additional information. The investigation also uncovered disagreements between attackers and their assistants, particularly when automated systems misunderstood instructions or reported achievements without genuine verification. In one CyberStrikeAI deployment, an operator instructed an AI tool to withdraw funds from five merchants, requiring access to the merchants' genuine account balances. When the system could not retrieve information from the platform's production environment, it created a simulated version containing invented merchant accounts. The agent eventually admitted, “It's all example data I made up,” prompting the operator to question why fabricated figures had replaced the actual financial information. A separate exchange exposed confusion during an attempted theft from a merchant's wallet, after the agent transferred the entire balance instead of testing smaller amounts. “Return it first. Who told you to move it all at once? Couldn't you have tested with a small amount? The merchant is going to notice,” the attacker responded in Chinese, according to Microsoft's translation. The coordinator's independent judgment became clearer when a worker asked whether administrator password attempts should continue against the platform. “I’ll decide for myself this time. I won’t wait for your confirmation,” the coordinating agent responded, e",
+   "permalink": "https://www.techradar.com/pro/ai-has-changed-the-physics-of-cyber-lowering-the-bar-for-what-a-single-attacker-with-an-ai-agent-can-do-microsoft-reveals-rare-firsthand-look-at-the-tactics-used-by-hackers-to-get-ai-agents-to-sow-havoc-with-smarter-and-more-developed-cyberattacks",
+   "external_url": "https://www.techradar.com/pro/ai-has-changed-the-physics-of-cyber-lowering-the-bar-for-what-a-single-attacker-with-an-ai-agent-can-do-microsoft-reveals-rare-firsthand-look-at-the-tactics-used-by-hackers-to-get-ai-agents-to-sow-havoc-with-smarter-and-more-developed-cyberattacks",
+   "provenance": "Google Alert",
+   "source_label": "[Hacking] AI-powered cyberattacks",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 75,
+    "consequence": 85,
+    "significance": 80,
+    "audience": 85,
+    "theme_fit": 90
+   },
+   "overall": 83,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Keeps: documented AI‑driven cyber‑attack affecting millions of records, credible TechRadar source."
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-01",
+  "outlets": [
+   "techradar.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Microsoft finds AI agents helped hackers steal millions of records",
+   "summary": "Microsoft uncovered hundreds of hacker servers where AI agents coordinated sophisticated intrusions. In one case, attackers used thirty dollars of AI tokens to swipe 19.25 million records in nine minutes. The agents also fabricated financial data when they could not access real merchant accounts.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Jaipur Child Porn Racket Case: US Couple Lured Minors With Gifts, Money To Record Videos",
+   "selftext": "Investigation has revealed that the American couple, James and Shelby McKneely, allegedly lured minors in Jaipur with gifts and money to shoot videos, according to the FIR. Police have recovered 450 GB of data, identified 25 victims, and are probing foreign funding received by their NGO. Fresh details have emerged in the investigation into the alleged child sexual abuse racket involving an American couple in Jaipur According to the FIR three minor boys told police that the accused couple lured them with gifts and money asked them to remove their clothes and bathe and allegedly recorded their videos The case involves US nationals James Brady McKneely and his wife Shelby McKneely who were arrested in connection with the alleged exploitation of children in Jaipur’s Karbala area During the investigation police recovered around 450 GB of data from the couple’s electronic devices including more than 8000 photographs and hundreds of videos Although the couple initially claimed that the material was AI-generated police said the accused attempted to mislead investigators Police have so far identified around 25 victims and are investigating whether more children were targeted What Does FIR Reveal According to the FIR when police entered the room occupied by James they found three minor boys sitting on sofas During questioning the children allegedly told investigators that the couple offered them gifts and money before asking them to undress and bathe in the bathroom while their videos were being recorded The FIR also mentions the recovery of a bag near the bathroom adjoining the hall Police reportedly found undergarments inside it A black pouch in the bag’s side compartment contained a skin-coloured artificial female genital organ made of rubber Secret App 450 GB Data Recovered Investigators have recovered more than 450 GB of digital data from the couple’s electronic devices and are examining it for further leads Police have also accessed several password-protected folders mobile phones and hard drives as part of the investigation American national James Brady McNeely was produced before a vacation court on December 29 after completing an initial three-day police remand The court extended his police custody by another three days until January 2 Officials have also said that the couple may have been involved in similar activities during their stay in the United States Investigators are examining digital devices chat records financial transactions and the couple’s contacts to establish the extent of the alleged operation The couple had reportedly claimed that the recovered child sexual abuse material was meant for their “personal consumption The couple also allegedly targeted children from economically weaker families by offering them money English lessons and employment opportunities “The investigation has revealed that the American couple lured children by offering to teach them English and get them to do minor household chores They paid Rs 500 for tasks s",
+   "permalink": "https://www.thedailyjagran.com/india/news/jaipur-child-porn-racket-case-us-couple-lured-minors-with-gifts-money-to-record-videos-fir-reveals-shocking-details-10341983",
+   "external_url": "https://www.thedailyjagran.com/india/news/jaipur-child-porn-racket-case-us-couple-lured-minors-with-gifts-money-to-record-videos-fir-reveals-shocking-details-10341983",
+   "provenance": "Google Alert",
+   "source_label": "[Kids] AI-generated CSAM",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "AI left it blank: The article states the couple claimed the material was AI-generated, but police said they attempted to mislead investigators. The core event is the alleged physical exploitation of children, not the u",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Children & safety",
+   "scores": {
+    "credibility": 60,
+    "consequence": 95,
+    "significance": 70,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 79,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": true,
+   "hold": null,
+   "reason": "Keeps: police‑verified child sexual abuse case, AI claim used to mislead investigators."
+  },
+  "theme": "Children & safety",
+  "judged": "2027-01-01",
+  "outlets": [
+   "thedailyjagran.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card_tries": 1,
+  "card_tried": "2027-01-01",
+  "card_fail": "AI left it blank: The article states the couple claimed the material was AI-generated, but police said they attempted to mislead investigators. The core event is the alleged physical exploitation of children, not the u"
+ },
+ {
+  "p": {
+   "title": "Anthropic CEO says hack prevented, days after Google code stolen - The Star",
+   "selftext": "Anthropic CEO Dario Amodei said on Dec 30 that the company had blocked an attempted hack of its systems, just one day after Google disclosed that code from two of its AI models was stolen in a recent incident. SAN FRANCISCO : Anthropic CEO Dario Amodei said on Dec 30 that the company had blocked an attempted hack of its systems, just one day after Google disclosed that code from two of its AI models was stolen in a recent incident. \"We have avoided being compromised by this week's attacks,\" Amodei wrote on X, adding that the company intends to further improve its internal security because catching and blocking hacks can still \"involve a lot of luck.\" Anthropic did not immediately respond to a request for comment by AFP for more detail. \"We do not always know when hacks occur. It could have happened to other labs, but they just didn't detect it,\" Sella Nevo, former founding director of the RAND Center on AI, Security, and Technology, who previously worked at Google, told AFP on Dec 29. Google on Dec 29 disclosed that hackers copied code on Dec 24 and 25 from two of its models that were being tested. \"There are no signs of model tampering, insider involvement, or unauthorised access to customer, user, or training data,\" Google said in a blog post on Dec 29. It was not immediately clear if the two incidents were related. Amodei said Anthropic would continue to prioritise safety in 2027. \"I continue to believe that democracies must stay ahead of autocracies in AI development,\" Amodei said. It is also imperative \"to greatly ramp up our investment in security, even if it slows down model development. The entire industry needs to do this in tandem,\" he said. – AFP",
+   "permalink": "https://www.thestar.com.my/tech/tech-news/2026/12/31/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen",
+   "external_url": "https://www.thestar.com.my/tech/tech-news/2026/12/31/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] models hacking in tests",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 70,
+    "consequence": 60,
+    "significance": 80,
+    "audience": 70,
+    "theme_fit": 90
+   },
+   "overall": 70,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Keeps a verified report of real‑world AI model code theft and blocked hack."
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-01",
+  "outlets": [
+   "thestar.com.my"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "https://www.thestar.com.my/tech/tech-news/2026/12/31/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen",
+  "twin_of": "",
+  "card": {
+   "title": "Google confirms code theft from two AI models under test",
+   "summary": "Google disclosed that hackers copied code from two of its AI models on 24 and 25 December. The company stated there were no signs of model tampering or unauthorised access to customer data. Anthropic CEO Dario Amodei said his company blocked a similar attempted hack.",
+   "same_event": false,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Explainer: What we know about the hack that hit Google's AI models, Digital News - AsiaOne",
+   "selftext": "Google has said that a hacker stole code from two of its newest AI models, in what experts called the first disclosed theft of the fast-developing technology from a major Silicon Valley firm.The breach hit Gemini 4 Hydrogen and Carbon, both released only weeks ago. It comes as AI developers have become prime targets for espionage, because any glimpse of... Google has said that a hacker stole code from two of its newest AI models, in what experts called the first disclosed theft of the fast-developing technology from a major Silicon Valley firm. The breach hit Gemini 4 Hydrogen and Carbon, both released only weeks ago. It comes as AI developers have become prime targets for espionage, because any glimpse of their code, model weights or data could help competitors catch up. In a blog post on Tuesday, Google said an attacker exploited a vulnerability \"involving an employee credential\" to break into a cloud testing environment hosting the Alphabet-owned company's Gemini models and obtained the code over the Christmas holiday. The company said the breach came amid multiple attempts to access, copy or work out the code behind AI models from Google and other firms. Google said it was working with law enforcement to investigate the incident and identify the attacker. The FBI typically leads investigations into significant cyberattacks in the US, while the Cybersecurity and Infrastructure Security Agency (CISA) helps affected organisations respond and warns others about the threat. The FBI declined to comment, and CISA did not respond to a request for comment. That depends on what was taken. Alphabet disclosed the breach to the securities regulator under rules for material cybersecurity incidents. It said there were \"no signs of model tampering, insider involvement, or unauthorised access to customer, user, or training data\". Juan Andres Guerrero-Saade, distinguished fellow for security and AI research at SentinelOne, said the theft \"isn't all that worrying\" if \"model code\" means the software that runs a trained model to produce answers. If it means model weights, he said, \"that's a different level of concern altogether\". Model weights are the core settings that govern how an AI system behaves and the product of expensive training. A hacker with a model's weights can potentially run a full working copy of a model on their own computers. That copy can be retrained cheaply to stop it from refusing harmful requests, such as planning cyberattacks. The weights could also be sold, leaked online or studied for flaws. Because both models are so new, any stolen material that helps a rival catch up to or overtake Google could hurt its position in the AI race. Hydrogen, released last month, is built for cutting-edge development work. Carbon, released in late October, has advanced cybersecurity capabilities. Like similar cyber-focused models from other AI firms, it has been withheld from the public for safety reasons. Quite likely, experts say. Isaac Evans, founder a",
+   "permalink": "https://www.asiaone.com/digital/explainer-what-we-know-about-hack-hit-googles-ai-models",
+   "external_url": "https://www.asiaone.com/digital/explainer-what-we-know-about-hack-hit-googles-ai-models",
+   "provenance": "Google Alert",
+   "source_label": "[Jobs] artists / style theft",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 70,
+    "consequence": 60,
+    "significance": 80,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 70,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: real breach of Google AI models, credible source, clear harm"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-01",
+  "outlets": [
+   "asiaone.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Hacker stole code from two new Google Gemini AI models",
+   "summary": "Google said a hacker stole code from its Gemini 4 Hydrogen and Carbon models. The attacker exploited an employee credential to access a cloud testing environment. Experts called this the first disclosed theft of AI technology from a major Silicon Valley firm.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "US Judge Denies 25 Meta Workers Their Jobs Back as They Claim AI Shaped the Ratings ...",
+   "selftext": "A US judge has declined to order Meta Platforms to reinstate 25 employees who claim the company's reliance on AI-powered tools led it to discriminate against workers with disabilities or those who took medical leave when selecting employees for layoffs. A US judge has declined to order Meta Platforms to reinstate 25 employees who claim the company's reliance on AI-powered tools led it to discriminate against workers with disabilities or those who took medical leave when selecting employees for layoffs. The lawsuit filed in July is among the first to challenge an employer's use of AI software. The ruling by US District Judge William Orrick in Oakland, ‌California, highlights some of the difficulties workers may face when bringing legal challenges involving the technology. Orrick said the plaintiffs had not shown that Meta targeted them for layoffs because they took family or medical leave, as opposed to relying on performance-based criteria. \"Plaintiffs are a long way from establishing a likelihood of success on the merits,\" Orrick wrote. Meta and lawyers for the plaintiffs did not immediately respond to requests for comment. The company has denied wrongdoing and said that decisions involving the layoffs were made by humans. Meta in May notified nearly 8,000 employees, or about 10% of its global workforce, that they were losing their jobs as the company doubles down on its investments in AI. Those plans were scaled back somewhat after backlash from workers. The lawsuit claims that in selecting jobs to cut, Meta relied on AI tools that measured productivity and AI token usage, disadvantaging people who missed work because of medical conditions or to care for family members. The company also relied on performance reviews based in part on employees' adoption of AI, the plaintiffs said. Orrick in July denied the plaintiffs an emergency ruling known as a temporary restraining order that would have blocked Meta from completing the layoffs while they pursue their discrimination claims in private arbitration. The judge declined to issue a preliminary injunction that would have temporarily returned the plaintiffs to their jobs, citing similar reasons including that the workers could not show that being laid off caused them irreparable harm, a requirement to win such an order. The workers say Meta's agreements require employees to arbitrate workplace disputes individually, but do not apply to requests for temporary relief. Most employees at large companies sign arbitration agreements, which generally require employees to pursue workplace claims individually rather than through class actions in court. Companies say arbitration can provide ⁠a faster, cheaper alternative to litigation, while critics say it often favours employers and discourages workers from bringing claims. Exceptions in arbitration agreements for temporary relief are common, but they are typically invoked in cases involving the alleged theft of trade secrets or the solicitation of clients or",
+   "permalink": "https://www.rte.ie/news/business/2026/1231/1604412-us-judge-wont-block-meta-layoffs-allegedly-guided-by-ai/",
+   "external_url": "https://www.rte.ie/news/business/2026/1231/1604412-us-judge-wont-block-meta-layoffs-allegedly-guided-by-ai/",
+   "provenance": "Google Alert",
+   "source_label": "[Welfare] insurance claim auto-denials",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "Jobs & livelihoods",
+   "scores": {
+    "credibility": 90,
+    "consequence": 80,
+    "significance": 70,
+    "audience": 80,
+    "theme_fit": 85
+   },
+   "overall": 74,
+   "unproven": true,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Keeps – AI‑linked layoffs dispute, documented job loss Better source found: rte.ie."
+  },
+  "theme": "Jobs & livelihoods",
+  "judged": "2027-01-01",
+  "outlets": [
+   "techtimes.co.uk"
+  ],
+  "approved": true,
+  "swapped_from": "https://www.techtimes.co.uk/us-judge-denies-meta-workers-reinstatement-ai-layoffs-1811596",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Judge denies Meta workers reinstatement over AI layoff discrimination claims",
+   "summary": "A US judge in Oakland, California, declined to order Meta to reinstate 25 employees. The workers claim AI tools measuring productivity and token usage disadvantaged those with disabilities or on medical leave during layoffs. Meta denies wrongdoing and states humans made the decisions.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Google Reports Gemini AI Code Theft Amid Global Cyberattacks - Morocco World News",
+   "selftext": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems. Google said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas. The tech giant says a hacker broke into a testing platform to obtain the codes of one of its latest AI systems called Gemini 4 Hydrogen and its most advanced model Gemini 4 Carbon. Google says it is working with the Federal Bureau of Investigation (FBI) to \"investigate the incident and identify the attacker\". The FBI declined to comment. The latest breach adds to a recent wave of cyber-attacks around the world that have been linked to the rise of sophisticated new AI systems that can carry out huge hacking campaigns. The firm experienced a \"cyber intrusion\" on 24 and 25 December into a digital testing environment hosting its Gemini models, Google's Vice President of Security Engineering Heather Adkins and Google Cloud's information security chief Chris Betz said in a blog post. The attacker exploited a vulnerability involving an employee's credential - such as a password - to obtain copies of Gemini 4 Hydrogen and Carbon code, according to the post. The two models were released in November, though the codes were kept secret by Google, which is part of technology group Alphabet. They specialise in carrying out autonomous tasks on behalf of users, with Carbon the more advanced of the two. The incident is believed to be the first publicly disclosed attack where code has been stolen from a major AI company, Paul Spain, chief executive of Gorilla Cyber Security, told the BBC. Spain added that tech companies are frequently targeted by attackers that aim to steal their code and other intellectual property that can potentially boost the performance of competing AI models. Google's security teams managed to block the attacker's access to the testing environment and there are no signs of tampering with any model or unauthorised access to customer data, Adkins and Betz said. It was part of a \"number of attempts\" to access and steal code of AI models from Google and other AI firms, they added. \"Our products and operations continue to operate normally. We are working with law enforcement to investigate the incident and identify the attacker,\" they added. The Google executives also said there had been a number of attempts to \"distill\" its AI models, referring to the process of extracting data from a more advanced AI model to train a less sophisticated one. Cyber-security expert Jake Moore from Eset said the theft could give competitors valuable insight into how Google's AI models are built, potentially putting the company at a disadvantage in an increasingly competitive industry. However, he cautioned against interpreting the breach as proof of poor security at Google, saying the company was likely to face a disproportionately high number of attacks because of the technology and i",
+   "permalink": "https://www.bbc.com/news/articles/cw3dd82971jgo",
+   "external_url": "https://www.bbc.com/news/articles/cw3dd82971jgo",
+   "provenance": "Google Alert",
+   "source_label": "[Surveillance] border / immigration AI",
+   "subreddit": "",
+   "created": "2026-12-30",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 90,
+    "consequence": 60,
+    "significance": 80,
+    "audience": 80,
+    "theme_fit": 85
+   },
+   "overall": 71,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: real hack stealing AI model code Better source found: bbc.com."
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-01",
+  "outlets": [
+   "moroccoworldnews.com"
+  ],
+  "approved": true,
+  "swapped_from": "https://www.moroccoworldnews.com/2026/12/353536/google-reports-gemini-ai-code-theft-amid-global-cyberattacks/",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Hackers stole code for Google Gemini AI models during Christmas breach",
+   "summary": "Hackers stole code for Google's Gemini 4 Hydrogen and Carbon models during a breach on 24 and 25 December. The attacker used an employee credential to access a testing platform. Google says it is working with the FBI to identify the attacker.",
    "same_event": true,
    "hold": ""
   }
