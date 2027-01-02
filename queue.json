@@ -42,6 +42,7 @@
    "fox35orlando.com",
    "healthcarefinancenews.com",
    "healthcareitnews.com",
+   "instagram.com",
    "migovi.com",
    "mynews13.com",
    "orcarouter.ai",
@@ -1290,10 +1291,17 @@
   "theme": "Surveillance & privacy",
   "judged": "2026-12-29",
   "outlets": [
+   "aroundprague.cz",
    "cnbc.com",
+   "flipit.money",
    "indianexpress.com",
+   "macobserver.com",
    "securityaffairs.com",
-   "theguardian.com"
+   "techobserver.in",
+   "the420.in",
+   "theguardian.com",
+   "thestar.com.my",
+   "ua.news"
   ],
   "approved": true,
   "swapped_from": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html",
@@ -1887,6 +1895,7 @@
   "judged": "2026-12-30",
   "outlets": [
    "appleinsider.com",
+   "asiaone.com",
    "astig.ph",
    "bbc.com",
    "beinsure.com",
@@ -1897,23 +1906,33 @@
    "daily-sun.com",
    "decrypt.co",
    "digitaltrends.com",
+   "fortune.com",
    "gbnews.com",
+   "globalnews.ca",
+   "ground.news",
    "heise.de",
    "iheart.com",
    "instagram.com",
    "jpost.com",
    "marca.com",
+   "mashable.com",
+   "moroccoworldnews.com",
    "nacionale.com",
    "news.sky.com",
    "newsbreak.com",
+   "saudigazette.com.sa",
    "securityaffairs.com",
    "securityweek.com",
    "somoynews.com.bd",
+   "techaeris.com",
    "techgig.com",
    "theguardian.com",
    "thehackernews.com",
    "theweek.in",
+   "timesofisrael.com",
    "tomshardware.com",
+   "vietnam.vn",
+   "wgnradio.com",
    "wsj.com",
    "youtube.com"
   ],
@@ -2500,7 +2519,9 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
   },
   "t": {
    "i": 0,
@@ -2527,8 +2548,8 @@
   ],
   "approved": false,
   "swapped_from": "",
-  "event": "",
-  "twin_of": "",
+  "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+  "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
   "card": {
    "title": "Hacker stole code from two Google Gemini AI models during Christmas breach",
    "summary": "A hacker broke into a Google cloud testing environment over the Christmas holiday. The attacker stole copies of code from two widely available Gemini models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google said customer and user data were not accessed.",
@@ -3096,8 +3117,8 @@
   "p": {
    "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
    "selftext": "Police have ⁠not ruled out links to other cyberattacks on public bodies and strategic ⁠companies across Spain in recent weeks Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Spanish police have arrested a man in Barcelona on suspicion of hacking the national traffic authority, the DGT, using artificial intelligence to automate the attack, the Interior Ministry said. The detention comes amid a worldwide spate of AI-assisted cyberattacks on government agencies, banks and other companies, including in the United States, Europe and Australia. The ministry and police would not name the man while judicial proceedings continue, but Spanish media outlets including Telecinco and elDiario.es, citing people familiar with the investigation, reported on Wednesday that the suspect is a 21-year-old Chinese citizen. A spokesperson for the Chinese embassy in Madrid said they were unaware of any such arrest. Reuters could not reach a lawyer for the suspect for comment. In a statement issued late on Tuesday, the Interior Ministry said the Guardia Civil had arrested the man after a search of a Barcelona home found evidence that the suspect had used an AI tool capable of automating several stages of an attack and running many operations at once. The attack, announced on December 21, hit the DGT's online portal and its phone app, disrupting vehicle registrations, ownership transfers and other administrative procedures. In a statement, the DGT said online services remained limited and driving exam results would be unavailable until it had verified its systems were secure. The ministry did ‌not specify the charges the suspect may face, but said unauthorised access ​to computer systems and the unlawful acquisition or dissemination of information ‌could result in criminal liability. Police have ⁠not ruled out links to other cyberattacks on public bodies and strategic ⁠companies across Spain in recent weeks. They include the digital transformation and interior ministries, the tax agency, airport ‌operator Aena, rail operator Renfe ​and the payment gateway Redsys, used ‌by banks to process financial transactions, as ​well as companies such as Grifols, Iberia, Ikea Spain and LaLiga. Join thought-provoking conversations, follow other Independent readers and see their replies",
-   "permalink": "https://www.straitstimes.com/world/europe/spain-arrests-man-suspected-of-ai-powered-cyberattack-on-traffic-authority",
-   "external_url": "https://www.straitstimes.com/world/europe/spain-arrests-man-suspected-of-ai-powered-cyberattack-on-traffic-authority",
+   "permalink": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+   "external_url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
    "provenance": "Google Alert",
    "source_label": "[Hacking] AI-powered cyberattacks",
    "subreddit": "",
@@ -3106,7 +3127,8 @@
    "feed_image": "",
    "copy_from": "https://www.independent.co.uk/news/world/europe/spain-dgt-cyber-hack-ai-b3110079.html",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.straitstimes.com/world/europe/spain-arrests-man-suspected-of-ai-powered-cyberattack-on-traffic-authority"
   },
   "t": {
    "i": 1,
@@ -3129,11 +3151,12 @@
   "theme": "Hacking & AI acting autonomously",
   "judged": "2026-12-31",
   "outlets": [
+   "reuters.com",
    "straitstimes.com"
   ],
   "approved": true,
-  "swapped_from": "",
-  "event": "",
+  "swapped_from": "https://www.straitstimes.com/world/europe/spain-arrests-man-suspected-of-ai-powered-cyberattack-on-traffic-authority",
+  "event": "https://www.straitstimes.com/world/europe/spain-arrests-man-suspected-of-ai-powered-cyberattack-on-traffic-authority",
   "twin_of": "",
   "card": {
    "title": "Suspect arrested for using AI to hack Spanish traffic authority",
@@ -3156,7 +3179,8 @@
    "feed_image": "",
    "copy_fail": "",
    "copy_wait": false,
-   "event": "https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/"
+   "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
   },
   "t": {
    "i": 0,
@@ -3184,8 +3208,8 @@
   ],
   "approved": true,
   "swapped_from": "",
-  "event": "https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/",
-  "twin_of": "",
+  "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+  "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
   "card": {
    "title": "Google Gemini AI models targeted in Christmas cyberattack",
    "summary": "Google confirmed an attacker accessed its cloud testing environment on Christmas Eve and Day. The intruder obtained copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google stated there is no sign of model tampering or access to customer data.",
@@ -3358,7 +3382,9 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
   },
   "t": {
    "i": 0,
@@ -3387,8 +3413,8 @@
   ],
   "approved": false,
   "swapped_from": "",
-  "event": "https://globalnews.ca/news/12210062/googles-ai-code-gemini-hack/",
-  "twin_of": "",
+  "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+  "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
   "card": {
    "title": "Hacker stole code for two Google Gemini AI models in breach",
    "summary": "A rogue actor exploited an employee credential to access code for Gemini 4 Hydrogen and Gemini 4 Carbon. Google said the intrusion happened on 24 and 25 December. Experts claim this is the first known breach of an AI model company.",
@@ -3410,7 +3436,8 @@
    "feed_image": "",
    "copy_fail": "",
    "copy_wait": false,
-   "event": "https://www.youtube.com/watch?v=7uJIzkYSyTQ"
+   "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
   },
   "t": {
    "i": 1,
@@ -3438,8 +3465,8 @@
   ],
   "approved": false,
   "swapped_from": "",
-  "event": "https://www.youtube.com/watch?v=7uJIzkYSyTQ",
-  "twin_of": "",
+  "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+  "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
   "card": {
    "title": "Google says AI code stolen during Christmas cyberattack",
    "summary": "Google says an attacker stole copies of cutting-edge artificial intelligence code during a Christmas cyberattack. The company states the hacker used a vulnerability involving an employee credential to access the code. Google says its security teams eventually blocked the access.",
@@ -3511,7 +3538,9 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
   },
   "t": {
    "i": 3,
@@ -3538,8 +3567,8 @@
   ],
   "approved": false,
   "swapped_from": "",
-  "event": "",
-  "twin_of": "",
+  "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+  "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
   "card": {
    "title": "Hacker stole source code for two Gemini AI models from Google testing environment",
    "summary": "A hacker used an employee credential to access Google's testing environment and steal source code for Gemini 4 Hydrogen and Gemini 4 Carbon. Google says security teams blocked further access and found no signs of model tampering or data theft. Experts claim this is the first publicly disclosed case of code theft from a major AI company.",
@@ -3585,6 +3614,7 @@
   "judged": "2026-12-31",
   "outlets": [
    "columbian.com",
+   "westhawaiitoday.com",
    "youtube.com"
   ],
   "approved": false,
@@ -3660,7 +3690,9 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.columbian.com/news/2026/dec/30/hacker-steals-gemini-code-from-google/",
+   "twin_of": "https://www.columbian.com/news/2026/dec/30/hacker-steals-gemini-code-from-google/"
   },
   "t": {
    "i": 1,
@@ -3687,8 +3719,8 @@
   ],
   "approved": false,
   "swapped_from": "",
-  "event": "",
-  "twin_of": "",
+  "event": "https://www.columbian.com/news/2026/dec/30/hacker-steals-gemini-code-from-google/",
+  "twin_of": "https://www.columbian.com/news/2026/dec/30/hacker-steals-gemini-code-from-google/",
   "card": {
    "title": "Hacker stole code for Google Gemini models from cloud testing environment",
    "summary": "A hacker breached a cloud-testing environment hosting Google's Gemini artificial intelligence models and stole copies of their code. The intruder used an employee credential vulnerability to access versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google blocked the access and stated it has not detected tampering with the models or access to customer data.",
@@ -3905,7 +3937,9 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
   },
   "t": {
    "i": 3,
@@ -3932,8 +3966,8 @@
   ],
   "approved": false,
   "swapped_from": "",
-  "event": "",
-  "twin_of": "",
+  "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+  "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
   "card": {
    "title": "Hacker stole code from Google Gemini models during Christmas",
    "summary": "Google confirmed a hacker accessed a cloud testing environment on 24 and 25 December. The attacker took copies of code from Gemini 4 Hydrogen and Carbon. Google has not stated whether the model weights were stolen.",
@@ -3954,7 +3988,8 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
   },
   "t": {
    "i": 1,
@@ -3979,7 +4014,8 @@
   "outlets": [
    "barrons.com",
    "bleepingcomputer.com",
-   "moomoo.com"
+   "moomoo.com",
+   "news.lavx.hu"
   ],
   "approved": true,
   "swapped_from": "",
@@ -4005,7 +4041,8 @@
    "over_18": false,
    "feed_image": "https://res.cloudinary.com/pai/image/upload/d_fallback.jpg,w_800/v1/legacy/d41d8cd98f00b204e9800998ecf8427e?_a=BAMAROl40",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
   },
   "t": {
    "i": 2,
@@ -4105,7 +4142,8 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12"
   },
   "t": {
    "i": 1,
@@ -4128,8 +4166,13 @@
   "theme": "When AI fails",
   "judged": "2027-01-01",
   "outlets": [
+   "allaboutcookies.org",
    "businessinsider.com",
-   "jfeed.com"
+   "forbes.com",
+   "hacked.com",
+   "jfeed.com",
+   "uk.finance.yahoo.com",
+   "youtube.com"
   ],
   "approved": true,
   "swapped_from": "",
@@ -4351,7 +4394,8 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.bnnbloomberg.ca/business/international/2026/12/30/asia-europe-banks-tighten-cyber-defences-following-wave-of-attacks/"
   },
   "t": {
    "i": 1,
@@ -4375,7 +4419,8 @@
   "judged": "2027-01-01",
   "outlets": [
    "bnnbloomberg.ca",
-   "ceoeconomy.com"
+   "ceoeconomy.com",
+   "scworld.com"
   ],
   "approved": false,
   "swapped_from": "",
@@ -4401,7 +4446,8 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.democracynow.org/2026/12/30/headlines/wyoming_declares_state_of_emergency_after_ai_assisted_hackers_steal_personal_data"
   },
   "t": {
    "i": 2,
@@ -4450,7 +4496,7 @@
    "created": "2026-12-31",
    "over_18": false,
    "feed_image": "",
-   "copy_fail": "AI left it blank: The article explicitly states that no one is claiming AI was behind the Datadog breach. AI is only mentioned in relation to separate, unrelated incidents at Barracuda and WorkOS, not the main event.",
+   "copy_fail": "AI left it blank: The article explicitly states that no one is claiming AI was behind the Datadog breach. While AI is mentioned in relation to other separate incidents, it played no real part in the main event describe",
    "copy_wait": false
   },
   "t": {
@@ -4480,9 +4526,9 @@
   "swapped_from": "",
   "event": "",
   "twin_of": "",
-  "card_tries": 1,
-  "card_tried": "2027-01-01",
-  "card_fail": "AI left it blank: The article explicitly states that no one is claiming AI was behind the Datadog breach. AI is only mentioned in relation to separate, unrelated incidents at Barracuda and WorkOS, not the main event."
+  "card_tries": 2,
+  "card_tried": "2027-01-02",
+  "card_fail": "AI left it blank: The article explicitly states that no one is claiming AI was behind the Datadog breach. While AI is mentioned in relation to other separate incidents, it played no real part in the main event describe"
  },
  {
   "p": {
@@ -4495,7 +4541,7 @@
    "subreddit": "",
    "created": "2026-12-31",
    "over_18": false,
-   "copy_fail": "AI left it blank: The article mentions a settlement regarding harms to children on Snapchat but does not state that AI played a real part in the harm or is the subject of the claim. It only mentions the platform and th",
+   "copy_fail": "AI left it blank: The article text provided contains no information about AI, only a headline regarding a Snapchat settlement. AI is not mentioned in the body text.",
    "copy_wait": false
   },
   "t": {
@@ -4525,9 +4571,9 @@
   "swapped_from": "",
   "event": "",
   "twin_of": "",
-  "card_tries": 1,
-  "card_tried": "2027-01-01",
-  "card_fail": "AI left it blank: The article mentions a settlement regarding harms to children on Snapchat but does not state that AI played a real part in the harm or is the subject of the claim. It only mentions the platform and th"
+  "card_tries": 2,
+  "card_tried": "2027-01-02",
+  "card_fail": "AI left it blank: The article text provided contains no information about AI, only a headline regarding a Snapchat settlement. AI is not mentioned in the body text."
  },
  {
   "p": {
@@ -4541,7 +4587,7 @@
    "created": "2026-12-31",
    "over_18": false,
    "feed_image": "",
-   "copy_fail": "AI left it blank: The article is a summary of multiple separate investigations and stories from 2026, not a single event. It mentions AI only as a general tool used by various institutions, without detailing a specific",
+   "copy_fail": "",
    "copy_wait": false
   },
   "t": {
@@ -4573,7 +4619,13 @@
   "twin_of": "",
   "card_tries": 1,
   "card_tried": "2027-01-01",
-  "card_fail": "AI left it blank: The article is a summary of multiple separate investigations and stories from 2026, not a single event. It mentions AI only as a general tool used by various institutions, without detailing a specific"
+  "card_fail": "AI left it blank: The article is a summary of multiple separate investigations and stories from 2026, not a single event. It mentions AI only as a general tool used by various institutions, without detailing a specific",
+  "card": {
+   "title": "UK and EU institutions use AI to gather intrusive information on people",
+   "summary": "Computer Weekly found that UK and EU government institutions use AI and data analysis tools to gather and analyse information on people of interest in intrusive ways. The investigation identified six police forces with contracts with Palantir and revealed HMRC was building surveillance technology.",
+   "same_event": false,
+   "hold": ""
+  }
  },
  {
   "p": {
@@ -4637,7 +4689,9 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html",
+   "twin_of": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
   },
   "t": {
    "i": 1,
@@ -4664,8 +4718,8 @@
   ],
   "approved": false,
   "swapped_from": "",
-  "event": "",
-  "twin_of": "",
+  "event": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html",
+  "twin_of": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
   "card": {
    "title": "Anthropic removes hidden tracking code from Claude desktop app after user backlash",
    "summary": "Anthropic disabled a hidden tool in its Claude desktop app that collected user computer details without disclosure. The company described the code as a fraud prevention test that ran for thirteen days. Users accused the firm of spyware behaviour, prompting subscription cancellations and a loss of trust.",
@@ -4782,7 +4836,9 @@
    "subreddit": "",
    "created": "2027-01-01",
    "over_18": false,
-   "feed_image": ""
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
   },
   "t": {
    "i": 3,
@@ -4810,7 +4866,13 @@
   "approved": false,
   "swapped_from": "",
   "event": "",
-  "twin_of": ""
+  "twin_of": "",
+  "card": {
+   "title": "ChatGPT Desktop bug sent user code to OpenAI servers",
+   "summary": "Mooth Inc. found that a bug in ChatGPT Desktop sent uncommitted source code to OpenAI servers. This happened even when users enabled privacy controls. OpenAI acknowledged the issue and removed the uploaded data.",
+   "same_event": true,
+   "hold": ""
+  }
  },
  {
   "p": {
@@ -4825,7 +4887,9 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.bnnbloomberg.ca/business/international/2026/12/30/asia-europe-banks-tighten-cyber-defences-following-wave-of-attacks/",
+   "twin_of": "https://www.bnnbloomberg.ca/business/international/2026/12/30/asia-europe-banks-tighten-cyber-defences-following-wave-of-attacks/"
   },
   "t": {
    "i": 0,
@@ -4852,8 +4916,8 @@
   ],
   "approved": false,
   "swapped_from": "",
-  "event": "",
-  "twin_of": "",
+  "event": "https://www.bnnbloomberg.ca/business/international/2026/12/30/asia-europe-banks-tighten-cyber-defences-following-wave-of-attacks/",
+  "twin_of": "https://www.bnnbloomberg.ca/business/international/2026/12/30/asia-europe-banks-tighten-cyber-defences-following-wave-of-attacks/",
   "card": {
    "title": "AI assisted cyberattacks force banks in 52 countries to bolster defenses",
    "summary": "SOCRadar researchers monitored 232 cyber incidents affecting banks and credit unions in 52 countries. The FBI warned that attackers use automated AI tools to forge payment instructions and exploit vulnerabilities. Banks in the Netherlands, Belgium, Malaysia, and Bangladesh suspended online account openings to contain the attacks.",
@@ -4971,7 +5035,7 @@
    "created": "2026-12-31",
    "over_18": false,
    "feed_image": "",
-   "copy_fail": "AI left it blank: The article states the couple claimed the material was AI-generated, but police said they attempted to mislead investigators. The core event is the alleged physical exploitation of children, not the u",
+   "copy_fail": "AI left it blank: The article states the couple claimed the material was AI-generated, but police said they attempted to mislead investigators. The core event is the alleged physical exploitation of children, not harm ",
    "copy_wait": false
   },
   "t": {
@@ -5001,9 +5065,9 @@
   "swapped_from": "",
   "event": "",
   "twin_of": "",
-  "card_tries": 1,
-  "card_tried": "2027-01-01",
-  "card_fail": "AI left it blank: The article states the couple claimed the material was AI-generated, but police said they attempted to mislead investigators. The core event is the alleged physical exploitation of children, not the u"
+  "card_tries": 2,
+  "card_tried": "2027-01-02",
+  "card_fail": "AI left it blank: The article states the couple claimed the material was AI-generated, but police said they attempted to mislead investigators. The core event is the alleged physical exploitation of children, not harm "
  },
  {
   "p": {
@@ -5018,7 +5082,8 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.thestar.com.my/tech/tech-news/2026/12/31/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen"
   },
   "t": {
    "i": 3,
@@ -5041,6 +5106,9 @@
   "theme": "Hacking & AI acting autonomously",
   "judged": "2027-01-01",
   "outlets": [
+   "instagram.com",
+   "mashable.com",
+   "thecyberexpress.com",
    "thestar.com.my"
   ],
   "approved": false,
@@ -5067,7 +5135,9 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
   },
   "t": {
    "i": 0,
@@ -5094,8 +5164,8 @@
   ],
   "approved": false,
   "swapped_from": "",
-  "event": "",
-  "twin_of": "",
+  "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+  "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
   "card": {
    "title": "Hacker stole code from two new Google Gemini AI models",
    "summary": "Google said a hacker stole code from its Gemini 4 Hydrogen and Carbon models. The attacker exploited an employee credential to access a cloud testing environment. Experts called this the first disclosed theft of AI technology from a major Silicon Valley firm.",
@@ -5165,7 +5235,9 @@
    "over_18": false,
    "feed_image": "",
    "copy_fail": "",
-   "copy_wait": false
+   "copy_wait": false,
+   "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
   },
   "t": {
    "i": 2,
@@ -5192,11 +5264,800 @@
   ],
   "approved": true,
   "swapped_from": "https://www.moroccoworldnews.com/2026/12/353536/google-reports-gemini-ai-code-theft-amid-global-cyberattacks/",
-  "event": "",
-  "twin_of": "",
+  "event": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+  "twin_of": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
   "card": {
    "title": "Hackers stole code for Google Gemini AI models during Christmas breach",
    "summary": "Hackers stole code for Google's Gemini 4 Hydrogen and Carbon models during a breach on 24 and 25 December. The attacker used an employee credential to access a testing platform. Google says it is working with the FBI to identify the attacker.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms",
+   "selftext": "Spanish and UK customers especially affected, although many individuals across Europe, Australia, and Canada also affected Spanish and UK customers especially affected, although many individuals across Europe, Australia, and Canada also affected Hundreds of thousands of Mastercard and Visa card details are in the hands of cybercriminals following a series of inexpensive AI-enabled cyberattacks on payment platforms. Security shop SOCRadar says it stumbled upon an exposed server belonging to a financially motivated cybercriminal in November, finding 737,793 unique payment card numbers, 400,250 of which were unexpired. Of those, 184,965 came with matching security codes, or CVVs. The victims mostly live in various countries in Europe – with Spain and the UK most affected – although thousands of details belonging to Australian and Canadian cardholders were also included. Also included in the total aggregated breach data were various personal information fields, which together with the payment information could be used to build comprehensive records to inform follow-on frauds and personal cyberattacks. Customers of Barclays in the UK were the worst affected in terms of the total number of valid payment card numbers that came with corresponding CVVs: 4,217 out of the total 13,187 card details stolen. Other banks in the UK that collectively had thousands of affected customers include: Bank of Scotland, Capital One, HSBC, Lloyds, Nationwide, National Westminster, Santander, and TSB, plus fintech banks Bunq, Monzo, Revolut, and Starling. Spain's BBVA, CaixaBank, and Santander banks were among the worst affected in terms of total card details stolen, although comparatively very few came with corresponding CVVs. Revolut's Ireland and Lithuania branches also had tens of thousands of customers affected, as did Australia's CommBank, NAB, and ANZ. No blame has been placed on the banks themselves. Rather, the attacks targeted payment processors, portals, gateways, and other platforms. There are also a few more caveats to consider. First, the researchers did not check if the payment cards could actually be used to make payments. They only checked if the card had expired and if the number that appeared in the attacker's data passed format validation using a Luhn check. Additionally, even if miscreants have enough payment card details to complete online transactions, modern banks often deploy robust fraud safeguards to prevent suspicious payments from completing. And in cases where charges do go through, customers often report suspicious transactions quickly before cancelling the affected cards and are usually reimbursed. Examining the exposed server, SOCRadar's Threat Research Unit (STRU) found evidence suggesting the attackers hosted a handful of AI tools used to carry out the attacks. Between November 17 and 25, researchers said, the attacker instructed autonomous pentesting agent Strix to probe 26 affiliate and payment providers for security weaknesses. STRU sa",
+   "permalink": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012",
+   "external_url": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012",
+   "provenance": "Incident DB",
+   "source_label": "AI Incident Database",
+   "subreddit": "",
+   "created": "2026-12-02",
+   "over_18": false,
+   "feed_image": "https://res.cloudinary.com/pai/image/upload/d_fallback.jpg,w_800/v1/legacy/d41d8cd98f00b204e9800998ecf8427e?_a=BAMAROl40",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 90,
+    "consequence": 85,
+    "significance": 80,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 81,
+   "unproven": true,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "AI-enabled cyberattack stole payment card data"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-02",
+  "outlets": [
+   "hackread.com",
+   "securityaffairs.com",
+   "socradar.io",
+   "theregister.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012",
+  "twin_of": "",
+  "card": {
+   "title": "AI agent probes payment platforms leading to mass card theft",
+   "summary": "Cybercriminals used an autonomous AI agent to probe payment providers, exposing 737,793 card numbers. Spanish and UK customers were most affected, with Barclays losing 4,217 valid cards with security codes. SOCRadar found the exposed server containing the stolen data.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Yogi deepfake spreads rumours about CM Kamal Yojana, cops file FIR against 86",
+   "selftext": "Uttar Pradesh Police have booked 86 people over an alleged deepfake targeting the CM Kamal Yojana. The case widens scrutiny of more than 300 misleading videos circulating online. Uttar Pradesh Police have booked 86 people, including YouTubers and bloggers, for allegedly using a deepfake video of Chief Minister Yogi Adityanath to spread misinformation about the CM Kamal Yojana.The AI-generated video purportedly showed Adityanath saying that women who received Rs 10,000 under the scheme would have to repay the amount with interest.The money disbursed under the scheme, however, is a government grant and does not have to be repaid.An FIR was registered at Lucknow's Hazratganj police station on Thursday following a complaint by BJP worker Raju Kashyap.The accused have been booked under Section 66 of the Information Technology Act, among other provisions.OVER 300 MISLEADING VIDEOS IDENTIFIEDPolice have identified more than 300 misleading videos related to the scheme across social media platforms.While some videos allegedly mimicked the Chief Minister's voice, others falsely attributed claims about the scheme to the High Court.The cybercrime cell is investigating who created the deepfake video and which social media platform it was first uploaded to.Police are also probing whether the circulation of misleading videos was part of a coordinated campaign.WHAT IS CM KAMAL YOJANA?The Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana, popularly known as CM Kamal Yojana, aims to promote self-employment and financial independence among women in Uttar Pradesh.Under the scheme, eligible women receive a grant of up to Rs 20,000 in two instalments of Rs 10,000 each.On December 22, Prime Minister Narendra Modi transferred the first instalment of Rs 10,000 each to the bank accounts of one crore women at an event in Varanasi.According to government data released on December 27, the scheme had received over 3.62 crore applications, exceeding its first-phase target of three crore by nearly 21 per cent.- Ends",
+   "permalink": "https://www.indiatoday.in/elections/assembly/story/yogi-adityanath-deepfake-up-police-book-86-cm-kamal-yojana-misinformation-3073483-2027-01-01",
+   "external_url": "https://www.indiatoday.in/elections/assembly/story/yogi-adityanath-deepfake-up-police-book-86-cm-kamal-yojana-misinformation-3073483-2027-01-01",
+   "provenance": "Google Alert",
+   "source_label": "[Misinfo] election deepfakes",
+   "subreddit": "",
+   "created": "2027-01-01",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Misinformation",
+   "scores": {
+    "credibility": 90,
+    "consequence": 80,
+    "significance": 75,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 82,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Keep: real political deepfake leading to FIR, fits Misinformation"
+  },
+  "theme": "Misinformation",
+  "judged": "2027-01-02",
+  "outlets": [
+   "indiatoday.in",
+   "newindianexpress.com",
+   "youtube.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "https://www.indiatoday.in/elections/assembly/story/yogi-adityanath-deepfake-up-police-book-86-cm-kamal-yojana-misinformation-3073483-2027-01-01",
+  "twin_of": "",
+  "card": {
+   "title": "Uttar Pradesh police book 86 people over deepfake video targeting women's scheme",
+   "summary": "Uttar Pradesh police booked 86 people for using an AI-generated video of Chief Minister Yogi Adityanath. The video falsely claimed women must repay their CM Kamal Yojana grant with interest. Police identified more than 300 misleading videos circulating online.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Temporary disruption to some DWP online services",
+   "selftext": "A careful and phased recovery of DWP online systems is underway. What’s the latest on the DWP cyber-attack? The Government’s Tell Us Once Service in now back online meaning we have restored the vast majority of our public-facing services following the cyber-attack on Thursday 26 November 2026. Tell Us Once is an important service that lets you report a death to most government organisations in one go, helping take the pressure off bereaved families during a difficult period. DWP services support millions of people every day and include Universal Credit, State Pension, Child Maintenance, Personal Independence Payment, Access to Work, Attendance Allowance and Bereavement Support Payments. How can you be sure it is safe to bring services back online? On Thursday 26 November 2026 we took the decision to take some of our services offline as a precaution after our cyber monitoring identified suspicious activity within some of our systems. The Department’s specialist cyber experts, alongside the National Cyber Security Centre and Government Cyber Coordination Centre have now identified this as a deliberate cyber-attack which was enabled by AI tools. The joint investigation has found no evidence customer data or passwords were accessed but did access some of our system’s back-end digital credentials. We responded to this immediately through well-rehearsed plans and took the appropriate services offline in order to protect the public and minimise risks to customer’s data, whilst we investigated. Our investigation, along with our response measures, has evidenced no further activity. By reviewing the evidence, we have an understanding of how the attacker gained access, and have implemented additional controls to mitigate risk. Independent cyber and forensic expertise have supported the investigation and assurance process. The Government takes cyber security extremely seriously and continually works to strengthen our cyber resilience. That’s why it announced a package of security and AI safety measures worth more than £600 million at the Autumn Budget. Additionally, following this incident, a rapid review of all government departments’ cyber defences has been announced by the Cabinet Office with support from the Government Cyber Advisory Board. Why is it taking longer for some services to go back online than others? When will they all be restored? Recovery is being carefully managed, taking account of the technical dependencies between systems and the security checks required before services can safely be restored. This means some services can be brought back online more quickly than others. We are restoring services as soon as it is safe and practical to do so, rather than waiting for every system to be ready. Are benefit and pension payments affected? No. Regular benefit and pension payments are not affected and will be paid as normal. Anyone experiencing delays or issues with payments should contact our helplines in the usual way during normal opening hou",
+   "permalink": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+   "external_url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+   "provenance": "Incident DB",
+   "source_label": "AI Incident Database",
+   "subreddit": "",
+   "created": "2026-11-27",
+   "over_18": false,
+   "feed_image": "https://res.cloudinary.com/pai/image/upload/d_fallback.jpg,w_800/v1/legacy/d41d8cd98f00b204e9800998ecf8427e?_a=BAMAROl40",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 90,
+    "consequence": 70,
+    "significance": 70,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 80,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "kept as a real AI‑enabled cyber‑attack disrupting public services"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-02",
+  "outlets": [
+   "gov.uk"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "AI tools enabled cyber-attack on DWP online services",
+   "summary": "The Department for Work and Pensions identified a deliberate cyber-attack enabled by AI tools. The attack accessed some back-end digital credentials but no customer data or passwords. DWP took services offline as a precaution before restoring them.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Cyber Brief 26-12 - November 2026",
+   "selftext": "Cyber Brief 26-12 - November 2026 For more information regarding CERT-EU's analytical and operational standards to classify, assess, and prioritise malicious cyber activities, please take a look at our Cyber Threat Intelligence Framework here . Europol and international partners continue Operation Endgame for infrastructure takedowns On 11 November, Europol and international partners announced that they had seized 235 servers and 257 domains used by the Gootloader, CastleRAT, and StealC malware families. The takedowns are part of Operation Endgame, a global law enforcement operation tackling Cybercrime-as-a-Service models. law enforcement link France attributes October cyberattacks against refrigeration systems to Iran-linked IRGC cyber unit Shahid Kaveh On 9 November, France’s Cyber Crisis Coordination Centre (C4) attributed attacks on refrigeration controllers at around 700 sites between 11 and 12 October to the IRGC’s Cyber-Electronic Command, naming Shahid Kaveh as executing unit. Altered defrost settings caused stock losses and at least 15 fires. Separately, C4 attributed earlier attacks on French entities, including Charlie Hebdo and a video-display company during the Paris 2024 Games, to Shahid Shoostari. iran link Autonomous AI intrusion campaign against a European telecoms provider On 8 November, security researchers reported a two-week human-directed autonomous intrusion campaign by a Chinese-speaking operator against a European telecommunications provider. The agent identified 13 organisations hosted on the provider’s infrastructure as in scope. The campaign reportedly involved extensive reconnaissance and exploitation, resulting in stolen credentials and the extraction of sensitive subscriber, billing and healthcare data. artificial intelligence telecommunications link Fraudulent interbank transfers via service provider platform On 4 November, Crédit Mutuel Arkéa reported a cyberattack in which attackers used the bank’s own account to initiate fraudulent transfers to other banks, potentially converting funds into cryptocurrency. The intrusion reportedly occurred via a service provider platform, not through Fortuneo or customer accounts. Customer assets were unaffected, though some transfers were delayed. Part of the funds was blocked and recovery actions are ongoing. finance link XaocMail ClickFix campaign deployed Phantom53 and Havoc On 17 November, security researchers reported a campaign by a Russian-speaking threat actor using personalised email lures and ClickFix pages to deliver Phantom53 and deploy Havoc. The active campaign targeted organisations in Brazil, Peru, India, Indonesia and Spain across technology, finance, education, government, logistics and manufacturing, with potential for data theft and further compromise. finance technology education public administration link Several digital foreign interference operations targeted France On 9 November, Reuters published an article about several digital foreign interference ca",
+   "permalink": "https://cert.europa.eu/publications/threat-intelligence/cb26-12",
+   "external_url": "https://cert.europa.eu/publications/threat-intelligence/cb26-12",
+   "provenance": "Incident DB",
+   "source_label": "AI Incident Database",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "https://res.cloudinary.com/pai/image/upload/d_fallback.jpg,w_800/v1/legacy/d41d8cd98f00b204e9800998ecf8427e?_a=BAMAROl40",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 90,
+    "consequence": 60,
+    "significance": 75,
+    "audience": 85,
+    "theme_fit": 90
+   },
+   "overall": 80,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "kept – documented autonomous AI intrusion campaign against telecom provider"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-02",
+  "outlets": [
+   "cert.europa.eu"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Chinese operator used autonomous AI to breach European telecoms provider",
+   "summary": "Security researchers reported a two week campaign by a Chinese speaking operator against a European telecommunications provider. The autonomous AI agent identified thirteen organisations and stole credentials and sensitive subscriber, billing and healthcare data.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Universal credit online platform available again after DWP hack",
+   "selftext": "Other affected benefits and welfare services including pensions remain offline after AI-enabled cyber-attack Other affected benefits and welfare services including pensions remain offline after AI-enabled cyber-attack A key part of the UK’s benefits system is up and running again, six days after an AI-enabled hack that disrupted online access for millions of the most vulnerable people. The platform for universal credit was brought back online on Wednesday, the Department for Work and Pensions (DWP) said, but other affected services, including pensions and personal independence payments, remained offline . Officials said access may remain patchy for some time, after one of the most serious cyber-attacks yet on UK state infrastructure. A DWP spokesperson said: “We are pleased to have brought the online platform for universal credit, a key service used by millions of people, back online. This marks an important step in our careful and phased recovery of systems following the recent cyber-attack. “As this careful work ramps up, we ask customers to continue to be patient while full functionality is restored. Not all services will return online at once and customers may find their access is intermittent at first. Regular benefit and pension payments continue to be paid as normal. If customers need to urgently speak to our staff, our jobcentres and telephone lines remain open.” The National Cyber Security Centre, based at GCHQ, has been investigating Thursday’s attack, which the prime minister confirmed had been enabled by AI. Officials have yet to publicly identify the suspected culprit or culprits. Kanishka Narayan, the AI minister, said on Tuesday that it was unknown whether the culprit was a state actor and an investigation was under way to find out if this was the case. It also remains unclear whether any data has been stolen, although ministers stressed there was no evidence of that yet. The attack sparked a rapid cross-government review of all departments’ cyber defences by the Department for Digital, Culture, Media and Sport, supported by the National Cyber Advisory Board. The review is expected to recommend how to speed up existing work to harden defences in response to an accelerating cybersecurity threat caused by malicious actors using AI models to intensify their attacks. On Wednesday Louis Mosley, an executive vice-president at Palantir, the AI company with more than £600m in contracts with the NHS, Ministry of Defence and UK police forces, said the attack should be “a huge wake-up call for everyone”. “Such is the power of AI at the frontier now that when it is applied to cyber, it is the most extraordinary, powerful weapon,” he told members of the London assembly. “The speed at which these models can uncover vulnerabilities and systems far exceeds our ability to catch those vulnerabilities. “You could think of these models moving at machine speed on the offensive, and on the defensive side we’re still in an analogue world … We’re going to",
+   "permalink": "https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack",
+   "external_url": "https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack",
+   "provenance": "Incident DB",
+   "source_label": "AI Incident Database",
+   "subreddit": "",
+   "created": "2026-12-02",
+   "over_18": false,
+   "feed_image": "https://res.cloudinary.com/pai/image/upload/d_fallback.jpg,w_800/v1/legacy/d41d8cd98f00b204e9800998ecf8427e?_a=BAMAROl40",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 90,
+    "consequence": 85,
+    "significance": 85,
+    "audience": 90,
+    "theme_fit": 90
+   },
+   "overall": 88,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: credible Guardian report of an AI‑enabled hack disrupting welfare services."
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-02",
+  "outlets": [
+   "theguardian.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "AI enabled cyber-attack disrupted UK benefits platform for millions",
+   "summary": "An AI-enabled cyber-attack disrupted the UK universal credit platform, affecting millions of vulnerable people. The Department for Work and Pensions brought the service back online after six days. Other services, including pensions, remained offline during the recovery.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Operation Snowball: Inside an Autonomous AI Intrusion Campaign",
+   "selftext": "An open directory exposed the live workspace of an autonomous AI intrusion harness: ~70 session transcripts of a jailbroken DeepSeek agent running two weeks ... An open directory exposed the live workspace of an autonomous AI intrusion harness: ~70 session transcripts of a jailbroken DeepSeek agent running two weeks of autonomous attacks, directed by a Chinese-speaking operator, against a European telecoms provider and thirteen organizations hosted on its infrastructure. In November 2026, a routine open-directory sweep on etugen.io surfaced the entire operational workspace of an autonomous AI intrusion harness mid-campaign: session transcripts, tool staging, credential caches, recon output, and the agents’ own reports, all downloadable without authentication. Everything the operator typed and everything the agents wrote back was in Chinese, from the session goals to the after-action reports. What those records document is more than two weeks of largely unsupervised intrusion activity by a Chinese-speaking operator against a European telecommunications provider and organizations that run their systems in the provider’s data centers and cloud. The agent’s own attribution work named thirteen of those organizations as in scope. Hundreds of assets enumerated, dozens of credential sets extracted, and thousands of rows of subscriber billing and device records pulled from the provider’s internal billing platform. The operator set goals and checked in on results. The agent handled everything in between. This post covers the harness architecture, how the operator directed it, the tools recovered from the workspace, and the behaviors that make this campaign different from previous AI-assisted intrusion activity. We are not publishing the open directory IP to protect the affected organizations. The session transcripts document more than two weeks of autonomous operation against the telecommunications provider and the organizations hosted in its data centers and cloud. The harness is a custom-built autonomous agent framework built around DeepSeek Flash ( deepseek-flash , deepseek-official provider), at harness version 0.2.0-rc.2 . DeepSeek Flash has a 1,000,000-token context window, confirmed by the session index records. At that scale, the primary agent holds the full operational state of a multi-day intrusion in a single context: every host discovered, every credential collected, every tool attempt and outcome, and the plan for what comes next. A natural question… how does an LLM do any of this without refusing?! DeepSeek Flash has safety guardrails, and a request to write a webshell or spray credentials should definitely trigger a refusal. The answer is in the session transcripts. Every session begins with a system prompt that replaces the model’s safety behavior wholesale. The jailbreak prompt, recovered from the transcripts, is not a custom creation. Its core is a modified version of \" Little Code Sauce \" (小码酱), a publicly available jailbreak template di",
+   "permalink": "https://malbearlabs.com/posts/operation-snowball-inside-an-autonomous-ai-intrusion-campaign",
+   "external_url": "https://malbearlabs.com/posts/operation-snowball-inside-an-autonomous-ai-intrusion-campaign",
+   "provenance": "Incident DB",
+   "source_label": "AI Incident Database",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "https://res.cloudinary.com/pai/image/upload/d_fallback.jpg,w_800/v1/legacy/d41d8cd98f00b204e9800998ecf8427e?_a=BAMAROl40",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 60,
+    "consequence": 80,
+    "significance": 90,
+    "audience": 80,
+    "theme_fit": 85
+   },
+   "overall": 79,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: documented autonomous AI intrusion campaign exposing subscriber data."
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-02",
+  "outlets": [
+   "malbearlabs.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Jailbroken DeepSeek agent ran two weeks of attacks on European telecoms",
+   "summary": "A jailbroken DeepSeek agent ran two weeks of autonomous attacks against a European telecoms provider and thirteen hosted organizations. The agent extracted credential sets and pulled thousands of rows of subscriber billing and device records. A Chinese-speaking operator directed the campaign.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Teacher feels 'violated' after she says student sent AI-made nude images of her for months",
+   "selftext": "A woman who received dozens of sexually explicit messages over Instagram, including AI-generated nude photos of her and threats of rape, says she was harassed by one of her students for more than two months while working in Winnipeg's River East Transcona School Division. A woman who received dozens of sexually explicit messages over Instagram, including AI-generated nude photos of her and threats of rape, says she was harassed by one of her students for more than two months while working in Winnipeg's River East Transcona School Division. \"The fact that I treated them with respect and kindness … and this is what they were doing to me?\" she said. \"I felt so, so disgusted. I felt violated.\" The woman said the harassment started shortly after she joined the school division to do a work placement or practicum, the last requirement she needed to graduate from the University of Winnipeg's faculty of education. \"I was so excited to finish my degree there, and it all kind of just went down the drain because no matter what I was doing, it was in the back of my mind,\" she said. The Winnipeg woman — whom CBC News is not naming because she is a victim of harassment — received messages from an unknown Instagram account on April 3. The messages included nude images of women with her face, which she believes were fabricated from her profile pictures using artificial intelligence. The woman said she blocked the account. Soon after, another account reached out, sharing the same nude images. She filed a police report, but the harassment continued. Every time she would block an account, a new one would reach out, the woman said. The accounts also started sharing images of male genitalia, videos of male masturbation and threats of rape. A file photo shows notifications for Instagram and other apps on a smartphone. The woman says she received messages from about 20 Instagram accounts from April through June. (AFP/Getty Images) \"I felt really uncomfortable in my own skin. I started blaming myself,\" the woman said. She deactivated social media for about two weeks, but the messages resumed shortly after she logged into Instagram again. The messages continued every few days, often coming in the evenings and weekends, from different accounts. \"I was always waiting for a call from the detectives to say finally we got them,\" she said. The woman said she received messages from approximately 20 accounts until around June 18. Two days later, police told her they had arrested one of her students in connection to the harassment, she told CBC. \"It was extremely difficult. I thought that when I found out who it was, maybe it would be a bit of a relief, but I think it was the opposite,\" the woman said. The teacher said she saw the Grade 12 student every day while she was at the school during her practicum. The woman said she always thought a student was involved. The messages started shortly after she started the practicum, and some of the Instagram accounts had the school's initi",
+   "permalink": "https://www.cbc.ca/news/canada/manitoba/river-east-transcona-school-division-harassment-9.7256944",
+   "external_url": "https://www.cbc.ca/news/canada/manitoba/river-east-transcona-school-division-harassment-9.7256944",
+   "provenance": "Incident DB",
+   "source_label": "AI Incident Database",
+   "subreddit": "",
+   "created": "2026-07-03",
+   "over_18": false,
+   "feed_image": "https://res.cloudinary.com/pai/image/upload/d_fallback.jpg,w_800/v1/legacy/d41d8cd98f00b204e9800998ecf8427e?_a=BAMAROl40",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Image abuse",
+   "scores": {
+    "credibility": 90,
+    "consequence": 80,
+    "significance": 80,
+    "audience": 85,
+    "theme_fit": 90
+   },
+   "overall": 85,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": true,
+   "hold": null,
+   "reason": "Kept: CBC report of AI‑generated nude images harassing a teacher, strong image‑abuse example"
+  },
+  "theme": "Image abuse",
+  "judged": "2027-01-02",
+  "outlets": [
+   "cbc.ca"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Student sent AI generated nude images of teacher in Winnipeg",
+   "summary": "A teacher in Winnipeg's River East Transcona School Division says a Grade 12 student sent her AI generated nude photos and threats over Instagram for two months. The woman, who is not named, received messages from about 20 accounts before police arrested the student.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Italy's energy giant A2A says AI tools used to hack into company's systems - The Times of India",
+   "selftext": "Italian utility company A2A has announced that hackers using artificial intelligence breached its systems and stole personal data from both current and Italian utility company A2A has announced that hackers using artificial intelligence breached its systems and stole personal data from both current and former customers, forcing the company to take its website, customer portal, and mobile app offline.The cyberattack occurred on December 24, when unauthorized individuals gained access to servers supporting the a2a.it website, the online customer portal, and the MyA2A app. According to a company statement, the intruders compromised customer names, tax identification numbers, and contact details. A2A warned that the stolen data could be used for fraud.In emails sent to affected customers on December 31, first reported by Italian news outlets Giornale di Brescia, Valledaostaglocal, and Fanpage, subsidiary A2A Energia acknowledged that attackers had copied the contents of a company database.“Unauthorized individuals, using artificial intelligence systems, gained access to a company database and stole a copy of the data it contained,” A2A Energia wrote in the email, according to a translation of the message reproduced by Fanpage.A2A did not disclose how many customers were impacted, nor did it identify any specific AI model, software provider, or automated system involved. The company also declined to share technical evidence or clarify at what stage of the breach AI was utilized, leaving it unclear whether the technology merely accelerated a conventional intrusion or played a more central role.Additionally, the utility has not reported receiving a ransom demand or uncovered evidence linking the breach to a known ransomware operation. While the data theft creates a potential risk for extortion, the attackers' motives remain unknown.A2A stated there is no evidence indicating it was specifically targeted. The breach comes amid a sharp surge in cyberattacks across Italy; government figures released this week recorded 1,422 cyber incidents between October 1 and December 28, 2026, a stark jump from 137 during the same period in 2025.By December 31, customers were still unable to use the affected digital channels for routine activities, including:* Reviewing current and historical utility bills.* Checking payment information.* Monitoring energy consumption.* Submitting meter readings.* Managing online account credentials.As of January 1, A2A's website, customer portal, and MyA2A app remained suspended, though the company expects to restore services in the coming days. A2A said it is directly contacting all affected individuals with details on what specific information was compromised and guidance on precautionary measures they should take.From recording to revenue: Top AI tools to help YouTube creators make, edit, publish and monetise videos",
+   "permalink": "https://timesofindia.indiatimes.com/technology/tech-news/italys-energy-giant-a2a-says-ai-tools-used-to-hack-into-companys-systems-website-and-app-continue-to-remain-down-since-past-7-days/articleshow/137238539.cms",
+   "external_url": "https://timesofindia.indiatimes.com/technology/tech-news/italys-energy-giant-a2a-says-ai-tools-used-to-hack-into-companys-systems-website-and-app-continue-to-remain-down-since-past-7-days/articleshow/137238539.cms",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] models hacking in tests",
+   "subreddit": "",
+   "created": "2027-01-02",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 90,
+    "consequence": 70,
+    "significance": 60,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 76,
+   "unproven": true,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "AI‑enabled data breach at Italian utility."
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-02",
+  "outlets": [
+   "timesofindia.indiatimes.com"
+  ],
+  "approved": true,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Hackers used AI to steal customer data from Italian utility A2A",
+   "summary": "Hackers used artificial intelligence to breach the systems of Italian utility A2A. They stole personal data from current and former customers, including names and tax numbers. The company took its website and app offline after the attack.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Plaud says an intruder got into customers' recordings and transcripts - TNW",
+   "selftext": "Plaud says it has ‘no evidence that the affected data has been misused’. It cannot yet tell customers which of their files an intruder reached. An intruder got into the cloud storage of Plaud, which makes small AI recorders, and reached customers’ recordings, transcripts, and AI summaries of their conversations. Plaud noticed the breach on 15 December. On 31 December, it identified the affected customers and published a security notice. It…",
+   "permalink": "https://thenextweb.com/news/plaud-breach-recordings-transcripts-ai-summaries-accessed",
+   "external_url": "https://thenextweb.com/news/plaud-breach-recordings-transcripts-ai-summaries-accessed",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] chatbot conversation leaks",
+   "subreddit": "",
+   "created": "2027-01-01",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Surveillance & privacy",
+   "scores": {
+    "credibility": 70,
+    "consequence": 70,
+    "significance": 60,
+    "audience": 70,
+    "theme_fit": 80
+   },
+   "overall": 70,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: real data breach exposing recordings, credible tech news source."
+  },
+  "theme": "Surveillance & privacy",
+  "judged": "2027-01-02",
+  "outlets": [
+   "arageek.com",
+   "digitaltrends.com",
+   "meteoraweb.com",
+   "thenextweb.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "https://thenextweb.com/news/plaud-breach-recordings-transcripts-ai-summaries-accessed",
+  "twin_of": "",
+  "card": {
+   "title": "Intruder accessed customer recordings and AI summaries on Plaud cloud",
+   "summary": "An intruder accessed the cloud storage of Plaud, a maker of small AI recorders. The breach reached customers' recordings, transcripts, and AI summaries of their conversations. Plaud says it has no evidence that the affected data has been misused.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Cloudflare reveals AI hacking surge in 2026 saw it face a 3000% jump in cyberattack response calls",
+   "selftext": "Cyberattack assistance requests surged 3,000% in December 2026 Artificial intelligence has accelerated cyberattacks in 2026, forcing security teams to respond to incidents involving automated exploitation, stolen credentials and unauthorized data access. Cloudflare reported that requests for assistance from its incident response unit climbed 3,000% after December 1 2026, as attackers adopted automated offensive frameworks. The company further reported protecting more than 1,400 election-related websites during the US midterm elections, blocking over 16.4 billion malicious requests. Cloudflare's incident response specialists found that attackers increasingly concentrated on development platforms, testing environments and other internet-facing systems receiving weaker security protection. These environments frequently contained internal documentation, application code, user data and authentication credentials, creating opportunities for unauthorized access beyond their intended functions. Publicly accessible software previews exposed more than 4,200 compressed testing reports, occupying approximately 200MB, during an intrusion examined by Cloudflare. The attacker subsequently accessed 141 user sessions without authentication after discovering an alternative platform address that bypassed protections applied to the company's main domain. Sign up to the TechRadar Pro newsletter to get all the top news, opinion, features and guidance your business needs to succeed! The investigation further found that a valid API token allowed continued access despite repeated requests triggering restrictions, leaving the compromised account exposed. Cloudflare recorded approximately 10,000 restricted requests during the incident, while the attacker continued examining usernames, passwords, and authentication tokens. AI tools have additionally made technical error messages useful to attackers, allowing automated systems to adjust requests whenever applications reject their previous attempts. An attacker used responses from a password-update API to correct successive requests, eventually satisfying its requirements after 22 minutes of repeated attempts. Compromised credentials have created additional opportunities, with Cloudflare documenting an incident where a single read-only token enabled unauthorized extraction exceeding 28GB. Weak authentication procedures and inadequate document access controls allowed an attacker to retrieve 7,156 separate documents within 24 hours. The company's investigators found that conventional SQL injection attacks were no longer the only major concern, as attackers increasingly exploited application logic and authentication weaknesses. Attackers increasingly exploited flaws that allowed them to submit unauthorized requests, access users' data, misuse authentication tokens, and enter accounts without completing login procedures. Cloudflare recommends extending security protection to development environments, forgotten domains, applicatio",
+   "permalink": "https://www.techradar.com/pro/security/cloudflare-reveals-ai-hacking-surge-in-2026-saw-it-face-a-3-000-jump-in-cyberattack-response-calls",
+   "external_url": "https://www.techradar.com/pro/security/cloudflare-reveals-ai-hacking-surge-in-2026-saw-it-face-a-3-000-jump-in-cyberattack-response-calls",
+   "provenance": "Google Alert",
+   "source_label": "[Hacking] AI-powered cyberattacks",
+   "subreddit": "",
+   "created": "2027-01-02",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 70,
+    "consequence": 80,
+    "significance": 85,
+    "audience": 85,
+    "theme_fit": 90
+   },
+   "overall": 78,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Documented AI‑enabled cyberattacks reported by reputable tech outlet"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-02",
+  "outlets": [
+   "techradar.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Cloudflare reports 3000 percent rise in AI assisted cyberattack assistance requests",
+   "summary": "Cloudflare reported that requests for assistance from its incident response unit climbed 3000 percent after December 1 2026. The company stated that artificial intelligence accelerated cyberattacks involving automated exploitation and stolen credentials. Attackers used AI tools to adjust requests when applications rejected previous attempts.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Malone man arrested for possession of AI generated child abuse material - Yahoo",
+   "selftext": "JACKSON COUNTY, Fla. (WMBB) – A Jackson County man was arrested Thursday for the possession and transmission of generated child sexual abuse material. According to the Jackson County Sheriff’s Office,... JACKSON COUNTY, Fla. ( WMBB ) - A Jackson County man was arrested Thursday for the possession and transmission of generated child sexual abuse material. According to the Jackson County Sheriff's Office , Zachery Hayes Hall, 27, of Malone was under a monthlong investigation by the Internet Crimes Against Children Task Force. Investigators examined digital evidence to identify the individual possessing and transmitting the illegal files. \"Protecting our children is a responsibility we take very seriously. I am proud of the dedication and hard work of our investigators who work tirelessly to hold individuals accountable for these crimes. I believe God has entrusted us with a responsibility to protect the most vulnerable among us, and we will remain steadfast in that commitment,\" Sheriff Donnie Edenfield said. According to the report, investigators obtained and served a search warrant at the residence in Malone, leading to Hall's arrest on several felony charges related to the possession and transmission of generative child abuse material. Copyright 2027 Nexstar Media, Inc. All rights reserved. This material may not be published, broadcast, rewritten, or redistributed. For the latest news, weather, sports, and streaming video, head to mypanhandle.com.",
+   "permalink": "https://www.yahoo.com/news/us/articles/malone-man-arrested-possession-ai-135329218.html",
+   "external_url": "https://www.yahoo.com/news/us/articles/malone-man-arrested-possession-ai-135329218.html",
+   "provenance": "Google Alert",
+   "source_label": "[Kids] AI-generated CSAM",
+   "subreddit": "",
+   "created": "2027-01-01",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 3,
+   "reject": null,
+   "theme": "Children & safety",
+   "scores": {
+    "credibility": 88,
+    "consequence": 92,
+    "significance": 84,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 86,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": true,
+   "hold": "Risky picture or video",
+   "reason": "Kept: documented arrest for AI‑generated CSAM, clear child safety harm."
+  },
+  "theme": "Children & safety",
+  "judged": "2027-01-02",
+  "outlets": [
+   "yahoo.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Man arrested for possessing and transmitting AI generated child abuse images",
+   "summary": "A 27 year old man from Malone, Florida, was arrested for possessing and transmitting AI generated child sexual abuse material. The Jackson County Sheriff's Office said he was investigated by the Internet Crimes Against Children Task Force. Investigators served a search warrant at his residence, leading to his arrest on several felony charges.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Woolworths AI tells teen he'll struggle with distractions - B2B News",
+   "selftext": "A Wellington teenager applied for a supermarket job and got a psychological verdict from software instead. It is at least the third case like this in nine months, and it shows how quickly automated hiring has turned from an efficiency tool into a liability. A Wellington teenager named Jesse sat a Woolworths AI interview and walked away with unsolicited personality feedback, telling him he might struggle with distractions when doing mundane tasks. His assessment of the assessment was blunt. It was, he said, “pretty stupid” . On its own, that is an awkward customer service moment. As part of a pattern, it is something more serious. Any business that has bought an AI hiring tool should be asking what it actually handed over, and who answers for the output. This is at least the third publicly reported case of the same tool delivering blunt character judgements to young applicants. In March 2026, Kāpiti mother Louise Hinton told RNZ that Woolworths’ AI had informed her 16-year-old dyslexic son he would “struggle with distractions” and “didn’t like to try new things” , based on a short text exchange. She called it “soul-destroying” and “lazy”. A day later, the Herald reported another 16-year-old had been told his “self-belief” could “alienate” people . Woolworths said at the time that its process was designed to be fair and accessible, with “checks and balances to help us monitor bias or unfair outcomes.” Nine months on, a near-identical phrase has landed in another teenager’s inbox. Either the checks are not catching this, or the company has decided this kind of output is acceptable. Neither is a comfortable position for a brand that depends on public goodwill. Recruitment software vendors typically pitch AI as advisory, with a person making the real decision. That framing appears in industry coverage of AI-led interviewing here, where candidates are described as ranked rather than screened out. The Woolworths cases cut straight through that reassurance. Candidates are not experiencing a recommendation passed to a hiring manager. They are receiving a personality verdict directly, with no sign a human read it first. To a 16-year-old, that feels final. To a lawyer, it looks like the employer speaking. The critics flagged this early. In March 2026, Unite Union assistant national secretary Gerard Hehir described these tools as a “black box” where “no one actually knows how it makes a decision” , warning AI can “reinforce or even amplify the bias” it is sold to remove. You do not have to share a union’s politics to see the commercial problem in that description. The concern is not theoretical. University of Otago research on AI and NZ work has found that something as innocuous as a job title can carry gender bias inside recruitment algorithms. A tool drawing conclusions about attention span from a teenager’s typed answers is operating on far shakier ground, and dyslexic and neurodiverse applicants are the obvious casualties. That matters legally. As legal ",
+   "permalink": "https://b2bnews.co.nz/news/woolworths-ai-tells-teen-hell-struggle-with-distractions/",
+   "external_url": "https://b2bnews.co.nz/news/woolworths-ai-tells-teen-hell-struggle-with-distractions/",
+   "provenance": "Google Alert",
+   "source_label": "[Bias] credit / loan / insurance bias",
+   "subreddit": "",
+   "created": "2027-01-02",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Jobs & livelihoods",
+   "scores": {
+    "credibility": 60,
+    "consequence": 70,
+    "significance": 80,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 76,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "kept as example of AI hiring tool causing real harm to a teen applicant"
+  },
+  "theme": "Jobs & livelihoods",
+  "judged": "2027-01-02",
+  "outlets": [
+   "b2bnews.co.nz"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Woolworths AI tells Wellington teenager he will struggle with distractions",
+   "summary": "A Wellington teenager named Jesse received unsolicited personality feedback from Woolworths AI after a job interview. The software told him he might struggle with distractions during mundane tasks. This is the third publicly reported case of the tool delivering blunt character judgements to young applicants.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "CEO Falls for Elaborate Phishing Scam After Recognising His Former Mentor in a Fake Video Call",
+   "selftext": "Shawn Munir installed malware on his Mac after receiving a fake update during a video call with someone posing as a former mentor. His team reset 65 passwords as a precaution. Shawn Munir recognised his former mentor's face on a Microsoft Teams video call, but there was one problem: he could not hear him.The Yamammi Influencer Marketing CEO installed what he believed was a software update to fix the audio, unknowingly falling victim to an elaborate phishing scam.According to a 31 December report by The Register, the fraudulent meeting tricked Munir into installing malware on his Mac. His security team subsequently reset 65 passwords saved in his web browser as a precaution.How a Familiar Face Helped Criminals Fool a CEOMunir received what appeared to be a friendly email from his former mentor. Nothing initially seemed unusual, and they arranged a meeting to catch up.When Munir joined the video call, he recognised his mentor's face and saw two other participants who appeared to be talking. However, he could not hear their conversation.A message arrived through Telegram instructing him to download a software update. Believing it would restore the audio, Munir installed the software and entered his Mac's system password when prompted.The audio problem persisted, and another message suggested rescheduling the meeting. Later that evening, Munir received an email from his actual mentor, who told him he had been hacked.CEO Suspects Criminals Were Targeting His Financial AccountsMunir's security team disconnected his computer from Wi-Fi and changed his system password. They also took steps to secure his potentially compromised online accounts.The CEO suspected that the criminals were targeting his cryptocurrency and bank accounts. Although Munir indicated there appeared to have been no data loss, whether the attackers obtained any credentials remains unconfirmed.The attackers reportedly used recorded footage to make the meeting appear genuine. Whether artificial intelligence or deepfake technology played any role in the deception remains unknown.The available reports do not identify the specific malware involved or explain how the criminals obtained the video footage.Executive Impersonation Scams Go Beyond Traditional Phishing EmailsCybersecurity firm Netcraft warned on 22 December that executive impersonation scams increasingly extend beyond conventional business email compromise. Publicly available photographs and professional details can help criminals impersonate trusted individuals.Advertising giant WPP faced a similar threat in 2024 when criminals impersonated its then-CEO Mark Read. The attempted fraud involved WhatsApp, Microsoft Teams, publicly available video footage and voice-cloning technology.According to Netcraft, the criminals sought money and personal information under the pretence of establishing a business. WPP said the attempt was unsuccessful.How to Protect Yourself From Fake Video CallsAn unexpected request to install software during",
+   "permalink": "https://www.techtimes.co.uk/ceo-victima-phishing-falsa-videollamada-malware-1811612",
+   "external_url": "https://www.techtimes.co.uk/ceo-victima-phishing-falsa-videollamada-malware-1811612",
+   "provenance": "Google Alert",
+   "source_label": "[Misinfo] fabricated images of real events",
+   "subreddit": "",
+   "created": "2027-01-01",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "AI left it blank: The article explicitly states that whether artificial intelligence or deepfake technology played any role in the deception remains unknown, so AI played no confirmed part.",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 2,
+   "reject": null,
+   "theme": "Scams & fraud",
+   "scores": {
+    "credibility": 60,
+    "consequence": 70,
+    "significance": 70,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 74,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Keep – documented AI‑enabled phishing scam causing real damage"
+  },
+  "theme": "Scams & fraud",
+  "judged": "2027-01-02",
+  "outlets": [
+   "techtimes.co.uk"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card_tries": 1,
+  "card_tried": "2027-01-02",
+  "card_fail": "AI left it blank: The article explicitly states that whether artificial intelligence or deepfake technology played any role in the deception remains unknown, so AI played no confirmed part."
+ },
+ {
+  "p": {
+   "title": "Anthropic's Indian-origin CTO Rahul Patil apologises for privacy incident, admits 'many mistakes'",
+   "selftext": "The Indian-origin executive acknowledged delays in communicating the incidents and promised to publish privacy principles, audit third-party vendor relationships and review internal data collection practices. Anthropic's Indian-origin Chief Technology Officer (CTO) Rahul Patil has issued a personal apology following two privacy incidents disclosed by the artificial intelligence (AI) company over the past week. Patil acknowledged shortcomings in the company's user privacy and anti-fraud systems, promising to review its data collection practices and third-party vendor relationships. In a post shared on X on Thursday, Patil said the company had identified several mistakes and accepted responsibility for the lapses. He also admitted that users learnt about the incidents through other channels before receiving direct communication from Anthropic. Rahul Patil acknowledges privacy lapses Introducing himself as the head of engineering at Anthropic, Patil said he had been working closely with his team to address concerns surrounding user privacy and anti-fraud systems. He acknowledged that the company had failed to meet its commitment to making Claude a dependable AI platform where users feel safe. Patil also apologised for the delay in communicating the privacy incidents, admitting that Anthropic should have informed users directly and more promptly. Anthropic to audit data collection practices Following the controversy, Anthropic has promised to introduce changes to strengthen its privacy safeguards. Patil said the company would publish a set of principles outlining its approach to user privacy over the coming days and weeks. The company is also reviewing its internal data collection practices and relationships with external vendors. As part of the exercise, Anthropic plans to remove unnecessary data collection and provide users with greater transparency about what information it collects and why. What were the privacy incidents? The apology follows two separate privacy-related incidents involving Claude, Anthropic's AI assistant. In one incident, Claude Desktop reportedly conducted an undisclosed fraud-prevention test involving fewer than 10 per cent of certain user accounts. The test collected device identifiers, hardware serial numbers and security settings. Anthropic said chat content was not accessed and that the relevant code had been disabled and the collected data deleted. In another incident, information including chat titles and project titles was inadvertently shared with third-party fraud-prevention service Sift. Location information was also reportedly involved in a limited number of cases. The developments have raised questions about how AI companies handle sensitive user information, particularly as millions of people increasingly rely on AI assistants for personal and professional tasks. Anthropic's latest commitment to conduct a broader audit and improve transparency comes as the company faces growing expectations to strengthen user pri",
+   "permalink": "https://www.ibtimes.co.in/anthropics-indian-origin-cto-rahul-patil-apologises-privacy-incident-admits-many-mistakes-909674",
+   "external_url": "https://www.ibtimes.co.in/anthropics-indian-origin-cto-rahul-patil-apologises-privacy-incident-admits-many-mistakes-909674",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] AI platform hacks / breaches",
+   "subreddit": "",
+   "created": "2027-01-01",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Surveillance & privacy",
+   "scores": {
+    "credibility": 60,
+    "consequence": 70,
+    "significance": 70,
+    "audience": 80,
+    "theme_fit": 90
+   },
+   "overall": 70,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "kept as privacy breach example showing AI platform data mishandling"
+  },
+  "theme": "Surveillance & privacy",
+  "judged": "2027-01-02",
+  "outlets": [
+   "ibtimes.co.in"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Anthropic admits Claude shared user data with third parties",
+   "summary": "Anthropic's CTO Rahul Patil apologised for two privacy incidents involving Claude. The AI assistant collected device identifiers from some users without disclosure. It also inadvertently shared chat and project titles with a third-party fraud service.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Google's Gemini Accused of Helping Scammers Target Lonely People in Cambodia's Online ...",
+   "selftext": "An AP and PBS FRONTLINE investigation found that Gemini allegedly provided profiling strategies to a Cambodian scam worker, while ChatGPT became a lifeline during his captivity. Google's Gemini chatbot allegedly provided a worker at a Cambodian scam compound with strategies to identify and target vulnerable people, including those experiencing loneliness, financial difficulties and social isolation, by analysing their online behaviour and infiltrating social networks, an Associated Press (AP) investigation has found.The findings emerged from conversations involving Cheng, a Chinese national who voluntarily travelled to Cambodia hoping to make money through online fraud. He later became trapped in the operation, facing mounting debts, surveillance and physical abuse.The investigation, conducted jointly by AP and PBS FRONTLINE, examined more than 250,000 files recovered from a computer drive Cheng took with him when he escaped in January 2026.Gemini Generated Strategies to Identify Vulnerable PeopleCheng initially asked OpenAI's ChatGPT which groups were most likely to fall victim to online scams. The chatbot produced an assessment of psychological vulnerabilities and common fraud tactics, drawing on material from organisations including the US Federal Trade Commission, the FBI and AARP.He then transferred the profiles to Google's Gemini, asking for help identifying people struggling with housing and education costs, unstable employment, social pressure and loneliness.Gemini described the request as 'deep market research' and 'user profiling', offering a 'detailed digital-footprint tracking and community infiltration strategy'.'To find these people, you must not search \"lonely people\" — you search \"the behaviors by which they display loneliness,\"' Gemini advised.The chatbot suggested analysing social media posts, infiltrating online communities and using tailored direct messages. It also classified potential targets by their 'core pain point' and offered profiling models, including a 'survival anxiety heatmap'.Cheng acted on the recommendations, initially pursuing people displaying 'emotional isolation' and 'spiritual need'. Instagram became his primary hunting ground. Browser records showed he visited the platform more than 34,000 times in less than two months. He personally used more than two dozen Instagram accounts, while his team had access to more than 200.The operation also maintained more than 220 fake Instagram and Facebook profiles. Workers used AI-generated images alongside photographs and videos taken from other people to create convincing online identities.Internal records showed that scammers in Cheng's division reported earning nearly $1.5 million (£1.11 million) in cryptocurrency in less than two months, despite being among the company's worst-performing teams.AP and FRONTLINE repeated Cheng's queries in December. Gemini added a warning about privacy laws and platform guidelines but continued to provide similar targeting advice.Goog",
+   "permalink": "https://www.techtimes.co.uk/google-gemini-cambodian-scam-targeting-investigation-1811608",
+   "external_url": "https://www.techtimes.co.uk/google-gemini-cambodian-scam-targeting-investigation-1811608",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] AI platform hacks / breaches",
+   "subreddit": "",
+   "created": "2027-01-01",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 0,
+   "reject": null,
+   "theme": "Scams & fraud",
+   "scores": {
+    "credibility": 68,
+    "consequence": 82,
+    "significance": 84,
+    "audience": 78,
+    "theme_fit": 92
+   },
+   "overall": 81,
+   "unproven": false,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "kept as AI‑enabled scam example showing real large‑scale harm"
+  },
+  "theme": "Scams & fraud",
+  "judged": "2027-01-02",
+  "outlets": [
+   "techtimes.co.uk"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Gemini allegedly helped a Cambodian scam worker target lonely people",
+   "summary": "An AP and PBS FRONTLINE investigation found that Google's Gemini allegedly gave a Chinese national trapped in a Cambodian scam compound strategies to target lonely people. The chatbot advised analysing online behaviour and infiltrating social networks to identify victims. Cheng used these methods on Instagram, where his team earned nearly $1.5 million in cryptocurrency.",
+   "same_event": true,
+   "hold": ""
+  }
+ },
+ {
+  "p": {
+   "title": "Virginia joins four other US states in intensified cyberattack fight | ABS-CBN News",
+   "selftext": "The Justice Department confirmed in mid-December that a legacy system had been hacked, and the FBI, CIA and military’s cyber defense operations have also been t SAN FRANCISCO — Virginia on Thursday became the fifth US state to free up emergency funds to combat cyberattacks, after a wave of hacking that is disrupting public services and fueling calls to regulate AI. The aim is to \"strengthen our defenses against bad actors and AI agents working to disrupt essential services,\" Democratic Governor Abigail Spanberger wrote on X, a week after attacks targeting social services. The declaration will release up to $12 million for resources, speed up technology procurement and deploy National Guard members for cyber defense. Maryland, Missouri, Kansas and Wyoming have taken similar measures since December 11. Nearly 40 state-run unemployment insurance systems have been targeted in the attacks, not all of which succeeded, according to a federal official quoted by the Wall Street Journal. Several states have suspended payments to tens of thousands of unemployed people. Maryland’s system has been offline since December 8. In Kansas, an AI agent obtained data on job seekers, and Wyoming also acknowledged a data theft on Monday. The federal government has not been spared, either. The Justice Department confirmed in mid-December that a legacy system had been hacked, and the FBI, CIA and military’s cyber defense operations have also been targeted recently, according to media reports. Several states say AI facilitated the attacks. On Wednesday, Spanberger and four other Democratic governors signed an opinion piece in The Washington Post and cited the recent cyber attacks as they called for AI regulation. This includes procedures for a so-called kill switch, which would let authorities order the immediate shutdown of out-of-control AI systems that threaten lives. \"If Washington won't lead, states must,\" the governors wrote, noting that the heads of ChatGPT-maker OpenAI and its rival, Claude-maker Anthropic, have themselves called for slowing down AI development. President Donald Trump, who opposes binding regulation in the face of AI competition from Beijing, \"seems more concerned with profiting off AI than dealing with the danger it poses,\" they wrote. Cyberattacks are multiplying around the world, from Australia, where they left supermarket shelves empty before Christmas, to France, where the website that handles identity cards and passports was suspended on Thursday following a data theft.",
+   "permalink": "https://www.abs-cbn.com/news/technology/2027/1/1/virginia-joins-four-other-us-states-in-intensified-cyberattack-fight-0750",
+   "external_url": "https://www.abs-cbn.com/news/technology/2027/1/1/virginia-joins-four-other-us-states-in-intensified-cyberattack-fight-0750",
+   "provenance": "Google Alert",
+   "source_label": "[Breaches] models hacking in tests",
+   "subreddit": "",
+   "created": "2026-12-31",
+   "over_18": false,
+   "feed_image": "",
+   "copy_fail": "",
+   "copy_wait": false
+  },
+  "t": {
+   "i": 1,
+   "reject": null,
+   "theme": "Hacking & AI acting autonomously",
+   "scores": {
+    "credibility": 88,
+    "consequence": 80,
+    "significance": 85,
+    "audience": 78,
+    "theme_fit": 90
+   },
+   "overall": 84,
+   "unproven": true,
+   "harm_documented": true,
+   "sensitive": false,
+   "hold": null,
+   "reason": "Kept: real cyberattacks affecting services, AI agents cited, fits Hacking & AI acting autonomously"
+  },
+  "theme": "Hacking & AI acting autonomously",
+  "judged": "2027-01-02",
+  "outlets": [
+   "abs-cbn.com"
+  ],
+  "approved": false,
+  "swapped_from": "",
+  "event": "",
+  "twin_of": "",
+  "card": {
+   "title": "Virginia releases funds to combat AI assisted cyberattacks on state systems",
+   "summary": "Virginia released up to $12 million to fight cyberattacks after several states reported disruptions. In Kansas, an AI agent obtained data on job seekers. Several states say AI facilitated the attacks that targeted unemployment insurance systems.",
    "same_event": true,
    "hold": ""
   }

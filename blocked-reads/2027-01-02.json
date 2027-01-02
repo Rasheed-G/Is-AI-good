@@ -1,0 +1,494 @@
+{
+ "reuters.com": [
+  2,
+  2
+ ],
+ "promptovna.cz": [
+  1,
+  0
+ ],
+ "nzherald.co.nz": [
+  1,
+  0
+ ],
+ "theregister.com": [
+  1,
+  0
+ ],
+ "cifraronline.com": [
+  1,
+  0
+ ],
+ "transluce.org": [
+  1,
+  0
+ ],
+ "indiatoday.in": [
+  1,
+  0
+ ],
+ "comicbookclique.com": [
+  1,
+  0
+ ],
+ "eldiario.es": [
+  1,
+  0
+ ],
+ "bild.de": [
+  1,
+  0
+ ],
+ "interior.gob.es": [
+  2,
+  2
+ ],
+ "transa.ch": [
+  1,
+  0
+ ],
+ "connect.securonix.com": [
+  1,
+  0
+ ],
+ "infosecurity-magazine.com": [
+  1,
+  0
+ ],
+ "boursorama.com": [
+  1,
+  0
+ ],
+ "mdr.de": [
+  1,
+  0
+ ],
+ "elpais.com": [
+  1,
+  1
+ ],
+ "leparisien.fr": [
+  1,
+  1
+ ],
+ "gov.uk": [
+  1,
+  0
+ ],
+ "committees.parliament.uk": [
+  1,
+  1
+ ],
+ "cert.europa.eu": [
+  1,
+  0
+ ],
+ "watson.ch": [
+  1,
+  0
+ ],
+ "live.euronext.com": [
+  1,
+  0
+ ],
+ "rogueaitracker.com": [
+  1,
+  0
+ ],
+ "cm-arkea.com": [
+  2,
+  1
+ ],
+ "theguardian.com": [
+  2,
+  0
+ ],
+ "3cat.cat": [
+  1,
+  0
+ ],
+ "malbearlabs.com": [
+  1,
+  0
+ ],
+ "bleepingcomputer.com": [
+  2,
+  0
+ ],
+ "winnipegfreepress.com": [
+  2,
+  0
+ ],
+ "cbc.ca": [
+  1,
+  0
+ ],
+ "arabnews.com": [
+  1,
+  1
+ ],
+ "cyberversicherung.ch": [
+  1,
+  0
+ ],
+ "frenchbreaches.com": [
+  1,
+  0
+ ],
+ "lavanguardia.com": [
+  1,
+  0
+ ],
+ "wsj.com": [
+  1,
+  1
+ ],
+ "straitstimes.com": [
+  1,
+  1
+ ],
+ "bbc.com": [
+  1,
+  0
+ ],
+ "fortune.com": [
+  1,
+  0
+ ],
+ "timesofindia.indiatimes.com": [
+  2,
+  1
+ ],
+ "cbsnews.com": [
+  2,
+  1
+ ],
+ "eqs-news.com": [
+  1,
+  0
+ ],
+ "thedailystar.net": [
+  1,
+  0
+ ],
+ "thenextweb.com": [
+  1,
+  0
+ ],
+ "larexitsolutions.ca": [
+  1,
+  0
+ ],
+ "yahoo.com": [
+  4,
+  0
+ ],
+ "newindianexpress.com": [
+  2,
+  0
+ ],
+ "the420.in": [
+  1,
+  0
+ ],
+ "newsbug.info": [
+  1,
+  0
+ ],
+ "neowin.net": [
+  1,
+  1
+ ],
+ "unn.ua": [
+  1,
+  0
+ ],
+ "legacynewspaper.com": [
+  1,
+  0
+ ],
+ "today.line.me": [
+  1,
+  0
+ ],
+ "techtimes.co.uk": [
+  10,
+  0
+ ],
+ "insight.tmcnet.com": [
+  1,
+  0
+ ],
+ "rickeystokesnews.com": [
+  2,
+  0
+ ],
+ "instagram.com": [
+  2,
+  2
+ ],
+ "zeroabuseproject.org": [
+  1,
+  1
+ ],
+ "techradar.com": [
+  1,
+  0
+ ],
+ "ullaw.ca": [
+  1,
+  0
+ ],
+ "crimeworld.com": [
+  2,
+  2
+ ],
+ "forbes.com": [
+  1,
+  1
+ ],
+ "borneobulletin.com.bn": [
+  1,
+  1
+ ],
+ "vietnam.vn": [
+  1,
+  0
+ ],
+ "newsmobile.in": [
+  3,
+  3
+ ],
+ "newpol.org": [
+  2,
+  0
+ ],
+ "newsbreak.com": [
+  2,
+  0
+ ],
+ "superpowerdaily.com": [
+  1,
+  0
+ ],
+ "bizjournals.com": [
+  1,
+  1
+ ],
+ "b2bnews.co.nz": [
+  1,
+  0
+ ],
+ "fresnobee.com": [
+  1,
+  1
+ ],
+ "finance.biggo.com": [
+  1,
+  0
+ ],
+ "modernghana.com": [
+  1,
+  0
+ ],
+ "herald.wales": [
+  1,
+  0
+ ],
+ "latintimes.com": [
+  1,
+  0
+ ],
+ "facebook.com": [
+  6,
+  6
+ ],
+ "startupfortune.com": [
+  1,
+  0
+ ],
+ "ibtimes.co.in": [
+  1,
+  0
+ ],
+ "dailymail.com": [
+  2,
+  0
+ ],
+ "devops.com": [
+  1,
+  1
+ ],
+ "newswav.com": [
+  2,
+  0
+ ],
+ "cryptobriefing.com": [
+  1,
+  0
+ ],
+ "thejournal.ie": [
+  1,
+  0
+ ],
+ "dailynigerian.com": [
+  1,
+  0
+ ],
+ "science20.com": [
+  1,
+  0
+ ],
+ "malaysia.news.yahoo.com": [
+  1,
+  0
+ ],
+ "jurist.org": [
+  1,
+  1
+ ],
+ "medium.com": [
+  1,
+  1
+ ],
+ "the-decoder.com": [
+  1,
+  0
+ ],
+ "demokratis.co.id": [
+  1,
+  1
+ ],
+ "ddnews.gov.in": [
+  1,
+  0
+ ],
+ "nbntv.co.kr": [
+  1,
+  0
+ ],
+ "united24media.com": [
+  1,
+  0
+ ],
+ "futurism.com": [
+  1,
+  0
+ ],
+ "ladbible.com": [
+  1,
+  0
+ ],
+ "ddindia.co.in": [
+  1,
+  1
+ ],
+ "legit.ng": [
+  1,
+  0
+ ],
+ "middleeastmonitor.com": [
+  1,
+  1
+ ],
+ "chronicleonline.com": [
+  1,
+  0
+ ],
+ "hackernoon.com": [
+  1,
+  0
+ ],
+ "abs-cbn.com": [
+  1,
+  0
+ ],
+ "justmobile.com.pk": [
+  1,
+  0
+ ],
+ "finance.yahoo.com": [
+  1,
+  0
+ ],
+ "everything-pr.com": [
+  1,
+  0
+ ],
+ "kens5.com": [
+  1,
+  1
+ ],
+ "explainx.ai": [
+  1,
+  0
+ ],
+ "nbcpalmsprings.com": [
+  1,
+  1
+ ],
+ "thirteen.org": [
+  1,
+  1
+ ],
+ "mid-day.com": [
+  1,
+  0
+ ],
+ "bizzbuzz.news": [
+  1,
+  0
+ ],
+ "eftsure.com": [
+  1,
+  1
+ ],
+ "firstpost.com": [
+  1,
+  1
+ ],
+ "artvoice.com": [
+  1,
+  0
+ ],
+ "pcgamer.com": [
+  1,
+  0
+ ],
+ "aol.co.uk": [
+  1,
+  0
+ ],
+ "siliconangle.com": [
+  1,
+  0
+ ],
+ "taxguru.in": [
+  1,
+  0
+ ],
+ "hoodline.com": [
+  1,
+  0
+ ],
+ "meduza.io": [
+  1,
+  0
+ ],
+ "brandequity.economictimes.indiatimes.com": [
+  1,
+  0
+ ],
+ "insurancejournal.com": [
+  1,
+  0
+ ],
+ "scroll.in": [
+  1,
+  0
+ ],
+ "rediff.com": [
+  1,
+  0
+ ]
+}
